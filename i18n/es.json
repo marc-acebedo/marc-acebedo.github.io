@@ -83,7 +83,7 @@
       "pregunta": "¿Qué herramientas piden de verdad las empresas en las ofertas de datos para perfiles junior en Barcelona?",
       "hallazgo": "**SQL, Power BI y Python dominan**: aparecen en el 40–46 % de las ofertas que nombran herramientas. Y SQL pasa del **29 %** en prácticas al **75 %** en puestos mid/senior.",
       "grafico": "Porcentaje de ofertas que piden cada herramienta, entre las que nombran alguna",
-      "datos": "261 ofertas · 184 empresas · 12 nov – 21 dic 2026",
+      "datos": "261 ofertas · 184 empresas · 12 nov – 21 dic 2026",
       "hice1": "Un pipeline automático en Google Apps Script que recoge ofertas cada día (alertas de empleo y una API de búsqueda) y elimina duplicados.",
       "hice2": "Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación, y las puntúo con reglas propias.",
       "hice3": "Los resultados van a Google Sheets y a un dashboard publicado.",

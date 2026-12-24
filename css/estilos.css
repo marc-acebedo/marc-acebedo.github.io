@@ -10,6 +10,9 @@
   src: url("../fonts/overpass.woff2") format("woff2");
   font-weight: 300 900;
   font-display: swap;
+  /* Todo menos el punto medio (U+00B7): en Overpass mide cero y se monta sobre
+     la letra siguiente. Ese signo lo pone la fuente del sistema. */
+  unicode-range: U+0000-00B6, U+00B8-FFFF;
 }
 @font-face {
   font-family: "Overpass Mono";
@@ -159,8 +162,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .ahora__lista { display: grid; gap: 1.25rem; }
 .ahora__lista dt { color: var(--texto-2); }
 .ahora__lista dd { font-weight: 500; line-height: 1.45; }
+.ahora__lista dd::first-letter { text-transform: uppercase; }
 .ahora + .fichas-dato { margin-top: 2rem; }
 
+@media (min-width: 600px) and (max-width: 899px) {
+  .hero__foto { width: 9rem; }
+  .hero__foto--hueco span { font-size: 3.25rem; }
+}
+@media (max-width: 479px) {
+  /* Los dos botones del hero, en una sola fila */
+  .hero .botones { gap: .5rem; }
+  .hero .boton { flex: 1 1 auto; padding-inline: .7rem; }
+}
 @media (min-width: 900px) {
   .hero__principal { grid-template-columns: 1fr clamp(16rem, 27vw, 22rem); column-gap: 4rem; }
   .hero__etiqueta { grid-column: 1; }
@@ -168,7 +181,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .hero__texto { grid-column: 1; }
   .hero__foto { grid-column: 2; grid-row: 1 / span 3; width: 100%; align-self: center; border-radius: 14px; }
   .hero__foto--hueco span { font-size: 7rem; }
-  .ahora { display: grid; grid-template-columns: 10rem 1fr; }
+  .ahora { display: grid; grid-template-columns: 10rem 1fr; align-items: baseline; }
   .ahora__lista { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 }
 
@@ -268,7 +281,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* Gráfico de barras */
 .grafico { margin-top: 2rem; }
-.grafico figcaption { margin-bottom: 1rem; color: var(--texto-2); font-size: .9375rem; line-height: 1.45; }
+.grafico figcaption { margin-bottom: 1rem; color: var(--texto-2); font-size: .9375rem; line-height: 1.45; text-wrap: balance; }
 .grafico dl { display: grid; gap: .6rem; }
 .grafico dl > div { display: grid; grid-template-columns: 5rem 1fr; align-items: center; }
 .grafico dt { font-weight: 600; }
