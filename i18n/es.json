@@ -1,0 +1,144 @@
+{
+  "pagina": {
+    "titulo": "Marc Acebedo | Análisis de datos en Barcelona",
+    "descripcion": "Vengo de la logística y uso los datos para entender cómo funciona un negocio. Busco prácticas en análisis de datos en Barcelona desde febrero de 2027."
+  },
+  "comun": {
+    "cv": {
+      "archivo": "assets/CV_Marc_Acebedo_ES_web.pdf",
+      "nombre": "CV_Marc_Acebedo_ES.pdf"
+    },
+    "descargarCv": "Descargar CV"
+  },
+  "barra": {
+    "saltar": "Saltar al contenido",
+    "menu": "Menú",
+    "secciones": "Secciones",
+    "trayectoria": "Trayectoria",
+    "proyectos": "Proyectos",
+    "trabajo": "Cómo trabajo",
+    "herramientas": "Herramientas",
+    "contacto": "Contacto",
+    "idioma": "Idioma",
+    "cerrar": "Cerrar",
+    "proximamente": "Disponible próximamente"
+  },
+  "hero": {
+    "etiqueta": "Barcelona · Disponible para prácticas desde febrero de 2027",
+    "saludo": "Hola, soy",
+    "frase": "Vengo de la logística y uso los datos para entender cómo funciona un negocio.",
+    "parrafo": "Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.",
+    "verProyectos": "Ver proyectos",
+    "datos": "Datos rápidos",
+    "ingles": "Inglés B2 (C1 oral)",
+    "lenguas": "Español y catalán nativos",
+    "disponibilidad": "Disponibilidad de mañanas"
+  },
+  "ahora": {
+    "titulo": "Ahora mismo",
+    "estudio": "Estudio",
+    "estudioTexto": "Máster en Data Analytics for Business (UPF-BSM)",
+    "publico": "Acabo de publicar",
+    "publicoTexto": "una app para practicar SQL y Python, en español e inglés",
+    "analizo": "Analizo",
+    "analizoTexto": "el transporte como obstáculo para las empresas españolas (datos del Banco Mundial)"
+  },
+  "trayectoria": {
+    "titulo": "Trayectoria",
+    "ventas": {
+      "fecha": "nov 2023 – sep 2025",
+      "texto": "Gestión de la base de datos del CRM (Microsoft Dynamics), análisis de requisitos de licitaciones y herramientas de Excel para el equipo."
+    },
+    "viaTrabajo": "Trabajo",
+    "grado": {
+      "fecha": "2024 – 2026",
+      "titulo": "Grado en Business Management",
+      "texto": "Título de London Metropolitan University."
+    },
+    "viaEstudios": "Estudios",
+    "erasmus": {
+      "fecha": "sep 2025 – feb 2026",
+      "titulo": "Erasmus en Londres",
+      "texto": "Intercambio de 5 meses durante el grado."
+    },
+    "licitaciones": {
+      "fecha": "feb 2026 – actualidad",
+      "lugar": "DSV (logística), Rubí",
+      "texto": "Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel."
+    },
+    "master": {
+      "titulo": "Máster en Data Analytics for Business",
+      "texto": "Itinerario de Business Intelligence."
+    },
+    "siguiente": {
+      "fecha": "desde feb 2027",
+      "titulo": "Siguiente: prácticas en datos",
+      "texto": "En Barcelona, con disponibilidad de mañanas."
+    }
+  },
+  "proyectos": {
+    "titulo": "Proyectos",
+    "ofertas": {
+      "titulo": "Qué piden las empresas en las ofertas de datos junior de Barcelona",
+      "pregunta": "¿Qué herramientas piden de verdad las empresas en las ofertas de datos para perfiles junior en Barcelona?",
+      "hallazgo": "**SQL, Power BI y Python dominan**: aparecen en el 40–46 % de las ofertas que nombran herramientas. Y SQL pasa del **29 %** en prácticas al **75 %** en puestos mid/senior.",
+      "grafico": "Porcentaje de ofertas que piden cada herramienta, entre las que nombran alguna",
+      "datos": "261 ofertas · 184 empresas · 12 nov – 21 dic 2026",
+      "hice1": "Un pipeline automático en Google Apps Script que recoge ofertas cada día (alertas de empleo y una API de búsqueda) y elimina duplicados.",
+      "hice2": "Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación, y las puntúo con reglas propias.",
+      "hice3": "Los resultados van a Google Sheets y a un dashboard publicado.",
+      "limites": "Son seis semanas de ofertas y solo 95 nombran herramientas: es una foto del momento, no una tendencia.",
+      "verDemo": "Ver dashboard"
+    },
+    "publicado": "Publicado",
+    "hallazgo": "Hallazgo",
+    "queHice": "Qué hice",
+    "limites": "Límites",
+    "herramientas": "Herramientas",
+    "verCodigo": "Ver código",
+    "app": {
+      "titulo": "Una app para practicar SQL y Python con corrección automática",
+      "pregunta": "¿Cómo practicar el temario del máster con ejercicios que te corrijan al momento y te expliquen el error?",
+      "resultado": "**50 temas y 584 ejercicios**, en español e inglés, con unas **5.100 pruebas automáticas** que comprueban que cada ejercicio se corrige bien, probadas en Chrome, Firefox y Safari.",
+      "limites": "La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.",
+      "hice1": "Una web que ejecuta PostgreSQL y Python directamente en el navegador, sin instalar nada.",
+      "hice2": "Temas con explicaciones cortas, ejercicios de escribir código desde cero y una corrección que compara tu resultado con el esperado.",
+      "hice3": "Progreso guardado y repaso de lo que te costó.",
+      "verDemo": "Probar la app"
+    },
+    "resultado": "Resultado"
+  },
+  "trabajo": {
+    "titulo": "Cómo trabajo",
+    "idea1": {
+      "titulo": "Primero la pregunta.",
+      "texto": "Antes de abrir los datos, quiero saber qué decisión van a ayudar a tomar."
+    },
+    "idea2": {
+      "titulo": "Automatizo lo repetitivo.",
+      "texto": "En DSV lo hago con Power Automate y Power Query; en mis proyectos, con Apps Script y Python."
+    },
+    "idea3": {
+      "titulo": "Digo los límites.",
+      "texto": "Una cifra sin contexto confunde. Siempre explico de dónde salen los datos y qué no se puede concluir con ellos."
+    },
+    "idea4": {
+      "titulo": "Uso la IA como herramienta, no como piloto automático.",
+      "texto": "Trabajo con Claude Code y Gemini, y reviso lo que hacen."
+    }
+  },
+  "herramientas": {
+    "titulo": "Herramientas",
+    "trabajo": "Uso en el trabajo",
+    "aprendiendo": "Aprendiendo en el máster y en mis proyectos",
+    "git": "Git y GitHub",
+    "certificacion": "Certificación"
+  },
+  "contacto": {
+    "titulo": "¿Hablamos?",
+    "texto": "Busco prácticas en análisis de datos en Barcelona a partir de febrero de 2027. Si tu equipo trabaja con datos, me encantará saber cómo.",
+    "copiar": "Copiar correo",
+    "copiado": "Correo copiado",
+    "copiarAMano": "No se ha podido copiar. Este es mi correo:"
+  }
+}
