@@ -4,6 +4,7 @@
      data-i18n="hero.frase"       -> texto normal
      data-i18n-rico="..."         -> texto con **negritas**
      data-i18n-aria="..."         -> etiqueta para lectores de pantalla
+     data-i18n-alt="..."          -> descripción de una imagen
 
    El HTML ya trae los textos en español, así que la página se lee
    aunque falle la carga del JSON o se abra con doble clic. */
@@ -15,7 +16,7 @@ const CLAVE_GUARDADA = 'idioma';
 let textos = {
   // Mínimo necesario si no se puede leer el JSON
   barra: { menu: 'Menú', cerrar: 'Cerrar', proximamente: 'Disponible próximamente' },
-  contacto: { copiado: 'Correo copiado', copiarAMano: 'No se ha podido copiar. Este es mi correo:' },
+  contacto: { copiado: 'Correo copiado', copiarAMano: 'No se ha podido copiar: selecciona el correo de arriba.' },
 };
 
 // texto('hero.frase') busca dentro del JSON: textos.hero.frase
@@ -62,6 +63,10 @@ function ponerTextos() {
   document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
     const valor = texto(el.dataset.i18nAria);
     if (valor) el.setAttribute('aria-label', valor);
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const valor = texto(el.dataset.i18nAlt);
+    if (valor) el.alt = valor;
   });
   document.querySelectorAll('[data-cv]').forEach((enlace) => {
     enlace.href = texto('comun.cv.archivo');

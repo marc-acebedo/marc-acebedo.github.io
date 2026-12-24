@@ -41,7 +41,7 @@
           <ul class="barra__enlaces">
             <li><a href="#trayectoria" data-i18n="barra.trayectoria">Trayectoria</a></li>
             <li><a href="#proyectos" data-i18n="barra.proyectos">Proyectos</a></li>
-            <li><a href="#como-trabajo" data-i18n="barra.trabajo">Cómo trabajo</a></li>
+            <li><a href="#sobre-mi" data-i18n="barra.sobreMi">Sobre mí</a></li>
             <li><a href="#herramientas" data-i18n="barra.herramientas">Herramientas</a></li>
             <li><a href="#contacto" data-i18n="barra.contacto">Contacto</a></li>
           </ul>
@@ -65,8 +65,10 @@
           <span class="hero__saludo" data-i18n="hero.saludo">Hola, soy</span>
           <span class="hero__marc">Marc.</span>
         </h1>
-        <!-- Foto: cuando exista assets/foto, sustituir este hueco por <img class="hero__foto" ...> -->
-        <div class="hero__foto hero__foto--hueco" aria-hidden="true"><span>MA</span></div>
+        <picture class="hero__foto">
+          <source srcset="assets/foto-web.webp" type="image/webp">
+          <img src="assets/foto-web.jpg" width="1000" height="1161" alt="Marc Acebedo, sonriente, con americana azul marino y camisa blanca" data-i18n-alt="hero.fotoAlt" fetchpriority="high">
+        </picture>
         <div class="hero__texto">
           <p class="hero__frase" data-i18n="hero.frase">Vengo de la logística y uso los datos para entender cómo funciona un negocio.</p>
           <p class="hero__parrafo" data-i18n="hero.parrafo">Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.</p>
@@ -89,8 +91,8 @@
             <dd data-i18n="ahora.publicoTexto">una app para practicar SQL y Python, en español e inglés</dd>
           </div>
           <div>
-            <dt data-i18n="ahora.analizo">Analizo</dt>
-            <dd data-i18n="ahora.analizoTexto">el transporte como obstáculo para las empresas españolas (datos del Banco Mundial)</dd>
+            <dt data-i18n="ahora.preparo">Preparo</dt>
+            <dd data-i18n="ahora.preparoTexto">un análisis con datos del Banco Mundial sobre la logística en España</dd>
           </div>
         </dl>
       </div>
@@ -279,28 +281,66 @@
       </article>
     </section>
 
-    <!-- ========== 03 Cómo trabajo ========== -->
-    <section class="seccion seccion--lateral ancho" id="como-trabajo" aria-labelledby="titulo-trabajo">
+    <!-- ========== 03 Sobre mí ========== -->
+    <section class="seccion ancho" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
       <header class="seccion__cabecera">
         <span class="seccion__numero" aria-hidden="true">03</span>
-        <h2 id="titulo-trabajo" data-i18n="trabajo.titulo">Cómo trabajo</h2>
+        <h2 id="titulo-sobre-mi" data-i18n="sobreMi.titulo">Sobre mí</h2>
       </header>
-      <div class="ideas">
-        <div>
-          <h3 data-i18n="trabajo.idea1.titulo">Primero la pregunta.</h3>
-          <p data-i18n="trabajo.idea1.texto">Antes de abrir los datos, quiero saber qué decisión van a ayudar a tomar.</p>
+
+      <div class="sobre">
+        <div class="sobre__bloque">
+          <h3 data-i18n="sobreMi.dia.titulo">Mi día a día</h3>
+          <p data-i18n="sobreMi.dia.texto1">Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.</p>
+          <p data-i18n="sobreMi.dia.texto2">Desde 2023 compagino trabajo y estudios, Erasmus incluido.</p>
         </div>
-        <div>
-          <h3 data-i18n="trabajo.idea2.titulo">Automatizo lo repetitivo.</h3>
-          <p data-i18n="trabajo.idea2.texto">En DSV lo hago con Power Automate y Power Query; en mis proyectos, con Apps Script y Python.</p>
+        <div class="sobre__bloque">
+          <h3 data-i18n="sobreMi.master.titulo">Qué hago en el máster</h3>
+          <p data-i18n="sobreMi.master.texto1">Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos.</p>
+          <p data-i18n="sobreMi.master.texto2">Lo que veo en clase lo practico en mis propios proyectos, como la app.</p>
         </div>
-        <div>
-          <h3 data-i18n="trabajo.idea3.titulo">Digo los límites.</h3>
-          <p data-i18n="trabajo.idea3.texto">Una cifra sin contexto confunde. Siempre explico de dónde salen los datos y qué no se puede concluir con ellos.</p>
+
+        <div class="sobre__panel">
+          <h3 data-i18n="sobreMi.trabajando">Cómo soy trabajando</h3>
+          <!-- Cada rasgo con su prueba -->
+          <dl class="rasgos">
+          <div>
+            <dt data-i18n="sobreMi.constante.titulo">Constante</dt>
+            <dd data-i18n="sobreMi.constante.texto">Tres años compaginando trabajo y estudios.</dd>
+          </div>
+          <div>
+            <dt data-i18n="sobreMi.adapto.titulo">Me adapto</dt>
+            <dd data-i18n="sobreMi.adapto.texto">Cambié de puesto en DSV y viví cinco meses en Londres.</dd>
+          </div>
+          <div>
+            <dt data-i18n="sobreMi.hablo.titulo">Hablo con todo el mundo</dt>
+            <dd data-i18n="sobreMi.hablo.texto">En las licitaciones trabajo con varios equipos: ventas, operaciones y precios.</dd>
+          </div>
+          </dl>
+          <dl class="rasgos rasgos--ideas">
+          <div>
+            <dt data-i18n="sobreMi.pregunta.titulo">Primero la pregunta</dt>
+            <dd data-i18n="sobreMi.pregunta.texto">Quiero saber qué decisión van a ayudar a tomar los datos.</dd>
+          </div>
+          <div>
+            <dt data-i18n="sobreMi.automatizo.titulo">Automatizo lo repetitivo</dt>
+            <dd data-i18n="sobreMi.automatizo.texto">Con Power Automate en DSV; con Apps Script y Python en mis proyectos.</dd>
+          </div>
+          <div>
+            <dt data-i18n="sobreMi.limites.titulo">Digo los límites</dt>
+            <dd data-i18n="sobreMi.limites.texto">De dónde salen los datos y qué no se puede concluir.</dd>
+          </div>
+          <div>
+            <dt data-i18n="sobreMi.ia.titulo">Uso la IA y la reviso</dt>
+            <dd data-i18n="sobreMi.ia.texto">Trabajo con Claude Code y Gemini, y compruebo lo que hacen.</dd>
+          </div>
+          </dl>
         </div>
-        <div>
-          <h3 data-i18n="trabajo.idea4.titulo">Uso la IA como herramienta, no como piloto automático.</h3>
-          <p data-i18n="trabajo.idea4.texto">Trabajo con Claude Code y Gemini, y reviso lo que hacen.</p>
+
+        <div class="sobre__bloque sobre__fuera">
+          <h3 data-i18n="sobreMi.fuera.titulo">Fuera del trabajo</h3>
+          <p data-i18n="sobreMi.fuera.texto1">Pádel, senderismo y cocinar.</p>
+          <p data-i18n="sobreMi.fuera.texto2">Los cuchillos japoneses: me gusta la artesanía y el afilado.</p>
         </div>
       </div>
     </section>
@@ -315,13 +355,22 @@
         <div>
           <h3 data-i18n="herramientas.trabajo">Uso en el trabajo</h3>
           <ul>
-            <li>Excel</li><li>Power Query</li><li>Power Automate</li><li>Power Apps</li>
+            <li><span>Excel</span> <span class="equipaje__donde">DSV</span></li>
+            <li><span>Power Query</span> <span class="equipaje__donde">DSV</span></li>
+            <li><span>Power Automate</span> <span class="equipaje__donde">DSV</span></li>
+            <li><span>Power Apps</span> <span class="equipaje__donde">DSV</span></li>
           </ul>
         </div>
         <div>
           <h3 data-i18n="herramientas.aprendiendo">Aprendiendo en el máster y en mis proyectos</h3>
           <ul>
-            <li>SQL</li><li>Python (pandas)</li><li>Power BI</li><li>Google Apps Script</li><li>Gemini API</li><li data-i18n="herramientas.git">Git y GitHub</li><li>Claude Code</li>
+            <li><span>SQL</span> <span class="equipaje__donde" data-i18n="herramientas.donde.masterApp">máster y app</span></li>
+            <li><span>Python (pandas)</span> <span class="equipaje__donde" data-i18n="herramientas.donde.masterApp">máster y app</span></li>
+            <li><span>Power BI</span> <span class="equipaje__donde" data-i18n="herramientas.donde.masterPipeline">máster y pipeline</span></li>
+            <li><span>Google Apps Script</span> <span class="equipaje__donde" data-i18n="herramientas.donde.pipeline">pipeline</span></li>
+            <li><span>Gemini API</span> <span class="equipaje__donde" data-i18n="herramientas.donde.pipeline">pipeline</span></li>
+            <li><span data-i18n="herramientas.git">Git y GitHub</span> <span class="equipaje__donde" data-i18n="herramientas.donde.todos">pipeline, app y web</span></li>
+            <li><span>Claude Code</span> <span class="equipaje__donde" data-i18n="herramientas.donde.appWeb">app y web</span></li>
           </ul>
         </div>
         <p class="equipaje__certificado"><span data-i18n="herramientas.certificacion">Certificación</span>: HackerRank SQL (Intermediate)</p>
@@ -335,13 +384,13 @@
         <h2 id="titulo-contacto" data-i18n="contacto.titulo">¿Hablamos?</h2>
       </header>
       <p class="contacto__texto" data-i18n="contacto.texto">Busco prácticas en análisis de datos en Barcelona a partir de febrero de 2027. Si tu equipo trabaja con datos, me encantará saber cómo.</p>
+      <p class="contacto__correo"><a id="correo" href="mailto:marcaceboix@gmail.com">marcaceboix@gmail.com</a></p>
       <div class="botones">
         <button class="boton boton--principal" id="copiar-correo" type="button" data-i18n="contacto.copiar">Copiar correo</button>
         <a class="boton" href="https://www.linkedin.com/in/marc-acebedo" target="_blank" rel="noopener">LinkedIn<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
         <a class="boton" href="https://github.com/marc-acebedo" target="_blank" rel="noopener">GitHub<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
         <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
       </div>
-      <!-- El correo solo aparece aquí al pulsar "Copiar correo" -->
       <p class="contacto__aviso" id="aviso-correo" role="status"></p>
     </section>
   </main>

@@ -26,16 +26,15 @@ document.addEventListener('click', (evento) => {
 });
 
 // ---------- Copiar correo ----------
-// La dirección va en dos trozos para que no la recojan los robots de spam
-const correo = ['marcaceboix', 'gmail.com'].join('@');
+// La dirección se lee del enlace de la página, para tenerla escrita en un solo sitio
+const correo = document.getElementById('correo').textContent;
 const aviso = document.getElementById('aviso-correo');
 
 document.getElementById('copiar-correo').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(correo);
-    aviso.textContent = `${texto('contacto.copiado')}: ${correo}`;
+    aviso.textContent = texto('contacto.copiado');
   } catch {
-    // Si el navegador no permite copiar, al menos se muestra para copiarlo a mano
-    aviso.textContent = `${texto('contacto.copiarAMano')} ${correo}`;
+    aviso.textContent = texto('contacto.copiarAMano');
   }
 });

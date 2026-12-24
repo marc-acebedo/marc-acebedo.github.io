@@ -1,6 +1,9 @@
 # Notas internas: el repositorio será público y esto no forma parte de la web
 contenido-web.md
 
+# Foto original: la web usa foto-web.webp y foto-web.jpg
+assets/foto.jpg
+
 # Capturas y restos del sistema
 capturas/
 Thumbs.db

@@ -16,7 +16,7 @@
     "secciones": "Secciones",
     "trayectoria": "Trayectoria",
     "proyectos": "Proyectos",
-    "trabajo": "Cómo trabajo",
+    "sobreMi": "Sobre mí",
     "herramientas": "Herramientas",
     "contacto": "Contacto",
     "idioma": "Idioma",
@@ -26,6 +26,7 @@
   "hero": {
     "etiqueta": "Barcelona · Disponible para prácticas desde febrero de 2027",
     "saludo": "Hola, soy",
+    "fotoAlt": "Marc Acebedo, sonriente, con americana azul marino y camisa blanca",
     "frase": "Vengo de la logística y uso los datos para entender cómo funciona un negocio.",
     "parrafo": "Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.",
     "verProyectos": "Ver proyectos",
@@ -40,8 +41,8 @@
     "estudioTexto": "Máster en Data Analytics for Business (UPF-BSM)",
     "publico": "Acabo de publicar",
     "publicoTexto": "una app para practicar SQL y Python, en español e inglés",
-    "analizo": "Analizo",
-    "analizoTexto": "el transporte como obstáculo para las empresas españolas (datos del Banco Mundial)"
+    "preparo": "Preparo",
+    "preparoTexto": "un análisis con datos del Banco Mundial sobre la logística en España"
   },
   "trayectoria": {
     "titulo": "Trayectoria",
@@ -108,29 +109,64 @@
     },
     "resultado": "Resultado"
   },
-  "trabajo": {
-    "titulo": "Cómo trabajo",
-    "idea1": {
-      "titulo": "Primero la pregunta.",
-      "texto": "Antes de abrir los datos, quiero saber qué decisión van a ayudar a tomar."
+  "sobreMi": {
+    "titulo": "Sobre mí",
+    "dia": {
+      "titulo": "Mi día a día",
+      "texto1": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.",
+      "texto2": "Desde 2023 compagino trabajo y estudios, Erasmus incluido."
     },
-    "idea2": {
-      "titulo": "Automatizo lo repetitivo.",
-      "texto": "En DSV lo hago con Power Automate y Power Query; en mis proyectos, con Apps Script y Python."
+    "master": {
+      "titulo": "Qué hago en el máster",
+      "texto1": "Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos.",
+      "texto2": "Lo que veo en clase lo practico en mis propios proyectos, como la app."
     },
-    "idea3": {
-      "titulo": "Digo los límites.",
-      "texto": "Una cifra sin contexto confunde. Siempre explico de dónde salen los datos y qué no se puede concluir con ellos."
+    "trabajando": "Cómo soy trabajando",
+    "constante": {
+      "titulo": "Constante",
+      "texto": "Tres años compaginando trabajo y estudios."
     },
-    "idea4": {
-      "titulo": "Uso la IA como herramienta, no como piloto automático.",
-      "texto": "Trabajo con Claude Code y Gemini, y reviso lo que hacen."
+    "adapto": {
+      "titulo": "Me adapto",
+      "texto": "Cambié de puesto en DSV y viví cinco meses en Londres."
+    },
+    "hablo": {
+      "titulo": "Hablo con todo el mundo",
+      "texto": "En las licitaciones trabajo con varios equipos: ventas, operaciones y precios."
+    },
+    "pregunta": {
+      "titulo": "Primero la pregunta",
+      "texto": "Quiero saber qué decisión van a ayudar a tomar los datos."
+    },
+    "automatizo": {
+      "titulo": "Automatizo lo repetitivo",
+      "texto": "Con Power Automate en DSV; con Apps Script y Python en mis proyectos."
+    },
+    "limites": {
+      "titulo": "Digo los límites",
+      "texto": "De dónde salen los datos y qué no se puede concluir."
+    },
+    "ia": {
+      "titulo": "Uso la IA y la reviso",
+      "texto": "Trabajo con Claude Code y Gemini, y compruebo lo que hacen."
+    },
+    "fuera": {
+      "titulo": "Fuera del trabajo",
+      "texto1": "Pádel, senderismo y cocinar.",
+      "texto2": "Los cuchillos japoneses: me gusta la artesanía y el afilado."
     }
   },
   "herramientas": {
     "titulo": "Herramientas",
     "trabajo": "Uso en el trabajo",
     "aprendiendo": "Aprendiendo en el máster y en mis proyectos",
+    "donde": {
+      "masterApp": "máster y app",
+      "masterPipeline": "máster y pipeline",
+      "pipeline": "pipeline",
+      "todos": "pipeline, app y web",
+      "appWeb": "app y web"
+    },
     "git": "Git y GitHub",
     "certificacion": "Certificación"
   },
@@ -139,6 +175,6 @@
     "texto": "Busco prácticas en análisis de datos en Barcelona a partir de febrero de 2027. Si tu equipo trabaja con datos, me encantará saber cómo.",
     "copiar": "Copiar correo",
     "copiado": "Correo copiado",
-    "copiarAMano": "No se ha podido copiar. Este es mi correo:"
+    "copiarAMano": "No se ha podido copiar: selecciona el correo de arriba."
   }
 }

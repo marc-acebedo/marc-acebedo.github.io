@@ -153,9 +153,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero__frase { max-width: 25ch; font-size: clamp(1.625rem, 3.2vw, 2.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
 .hero__parrafo { max-width: 62ch; margin: 1.25rem 0 2rem; color: var(--texto-2); font-size: 1.125rem; }
 
-.hero__foto { align-self: end; width: 5.5rem; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; }
-.hero__foto--hueco { display: grid; place-items: center; background: var(--superficie); border: 1px solid var(--linea); }
-.hero__foto--hueco span { font-size: 2rem; font-weight: 900; letter-spacing: -.04em; line-height: 1; color: var(--texto-2); }
+/* Foto: marco fino en los tonos de la web. El velo multiplica el blanco del
+   estudio por un gris azulado muy claro, para que no deslumbre sobre el fondo. */
+.hero__foto {
+  position: relative; display: block; align-self: end; overflow: hidden;
+  width: 7rem; aspect-ratio: 4 / 5;
+  border: 1px solid var(--linea); border-radius: 12px;
+  box-shadow: 0 0 0 5px var(--superficie);
+}
+.hero__foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.hero__foto::after { content: ""; position: absolute; inset: 0; background: #DDE2EC; mix-blend-mode: multiply; }
+@media (max-width: 599px) {
+  /* En pequeño se acerca a la cara */
+  .hero__foto img { transform: scale(1.55); transform-origin: 56% 14%; }
+}
 
 .ahora { margin-top: clamp(3rem, 6vw, 4.5rem); padding-top: 1.75rem; border-top: 1px solid var(--linea); }
 .ahora__titulo { margin-bottom: 1.25rem; font-size: 1.25rem; }
@@ -166,8 +177,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .ahora + .fichas-dato { margin-top: 2rem; }
 
 @media (min-width: 600px) and (max-width: 899px) {
-  .hero__foto { width: 9rem; }
-  .hero__foto--hueco span { font-size: 3.25rem; }
+  .hero__foto { width: 10rem; }
 }
 @media (max-width: 479px) {
   /* Los dos botones del hero, en una sola fila */
@@ -180,7 +190,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .hero__nombre { grid-column: 1; }
   .hero__texto { grid-column: 1; }
   .hero__foto { grid-column: 2; grid-row: 1 / span 3; width: 100%; align-self: center; border-radius: 14px; }
-  .hero__foto--hueco span { font-size: 7rem; }
   .ahora { display: grid; grid-template-columns: 10rem 1fr; align-items: baseline; }
   .ahora__lista { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 }
@@ -297,24 +306,46 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 900px) {
   .seccion--lateral { display: grid; grid-template-columns: 1fr 2fr; column-gap: 4rem; align-items: start; }
 }
-.ideas { display: grid; gap: 2.5rem 4rem; }
-.ideas h3 { margin-bottom: .6rem; font-size: 1.5rem; line-height: 1.25; }
-.ideas p { max-width: 46ch; color: var(--texto-2); }
-@media (min-width: 700px) { .ideas { grid-template-columns: 1fr 1fr; row-gap: 3.5rem; } }
+/* Sobre mí: dos bloques, un panel con los rasgos y un cierre */
+.sobre { display: grid; gap: clamp(2.5rem, 5vw, 4rem); }
+.sobre h3 { margin-bottom: .75rem; font-size: 1.5rem; }
+.sobre__bloque p { max-width: 50ch; color: var(--texto-2); }
+.sobre__bloque p + p { margin-top: .6rem; }
+.sobre__panel { padding: clamp(1.5rem, 4.5vw, 3.5rem); background: var(--superficie); border-radius: 14px; }
+.sobre__panel h3 { margin-bottom: 1.75rem; }
+.rasgos { display: grid; gap: 1.5rem 2.5rem; }
+.rasgos dt { font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.rasgos dd { margin-top: .35rem; color: var(--texto-2); line-height: 1.5; }
+.rasgos--ideas { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--linea); }
+.rasgos--ideas dt { font-size: 1.0625rem; }
+.rasgos--ideas dd { font-size: 1rem; }
+@media (max-width: 599px) { .sobre__panel { margin-inline: -.5rem; } }
+@media (min-width: 700px) {
+  .sobre { grid-template-columns: 1fr 1fr; }
+  .sobre__panel, .sobre__fuera { grid-column: 1 / -1; }
+  .rasgos { grid-template-columns: repeat(3, 1fr); }
+  .rasgos--ideas { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1000px) { .rasgos--ideas { grid-template-columns: repeat(4, 1fr); } }
 
+/* Herramientas: nombre y, en gris, dónde la uso */
 .equipaje { display: grid; gap: 2.5rem 4rem; }
-.equipaje h3 { margin-bottom: 1rem; font-size: 1.0625rem; font-weight: 500; line-height: 1.45; color: var(--texto-2); }
-.equipaje li { font-size: clamp(1.375rem, 2.4vw, 1.75rem); font-weight: 700; line-height: 1.5; }
-.equipaje__certificado { padding-top: 1.5rem; border-top: 1px solid var(--linea); color: var(--texto-2); }
+.equipaje h3 { margin-bottom: .75rem; font-size: 1.0625rem; line-height: 1.45; }
+.equipaje li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: .45rem 0; border-top: 1px solid var(--superficie); font-weight: 500; }
+.equipaje__donde { color: var(--texto-2); font-weight: 400; }
+.equipaje__certificado { color: var(--texto-2); }
 @media (min-width: 700px) {
   .equipaje { grid-template-columns: 1fr 1fr; }
-  .equipaje h3 { min-height: 2.9em; }
+  .equipaje h3 { display: flex; align-items: end; min-height: 2.9em; }
   .equipaje__certificado { grid-column: 1 / -1; }
 }
 
 .contacto .seccion__cabecera { margin-bottom: 1.25rem; }
 .contacto h2 { font-size: clamp(3.25rem, 11vw, 8rem); font-weight: 900; letter-spacing: -.04em; line-height: 1; }
 .contacto__texto { max-width: 48ch; margin-bottom: 2rem; font-size: clamp(1.1875rem, 2vw, 1.4375rem); line-height: 1.5; }
+.contacto__correo { margin-bottom: 1.5rem; font-size: clamp(1.1875rem, 2vw, 1.4375rem); font-weight: 600; overflow-wrap: anywhere; }
+.contacto__correo a { text-decoration-color: var(--acento); text-decoration-thickness: 2px; text-underline-offset: .25em; }
+.contacto__correo a:hover { color: var(--acento); }
 .contacto__aviso { min-height: 1.6em; margin-top: 1rem; font-weight: 600; overflow-wrap: anywhere; }
 
 .pie {
