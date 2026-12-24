@@ -30,9 +30,9 @@ document.querySelectorAll('main > section').forEach((s) => vigilaSecciones.obser
 // ---------- 2. Línea de tiempo ----------
 const ruta = document.getElementById('ruta');
 const hitos = [...ruta.querySelectorAll('.hito')];
-const ALTURA_DE_RELLENO = 0.72; // la línea ámbar llega hasta el 72 % de la altura de la pantalla
+const ALTURA_DE_RELLENO = 0.72; // el color llega hasta el 72 % de la altura de la pantalla
 
-// Dos copias iguales de las vías: la gris siempre visible y la ámbar dentro de
+// Dos copias iguales de las vías: la gris siempre visible y la de color dentro de
 // una "ventana" que baja. Mover la ventana es mucho más barato que redibujar.
 const lineas = document.createElement('div');
 lineas.className = 'ruta__lineas';
@@ -44,7 +44,7 @@ const contenidoVentana = ventana.firstElementChild;
 
 let puntos = [];       // altura de cada hito dentro de la línea
 let altoRuta = 0;
-let relleno = 0;       // hasta dónde ha llegado el ámbar (nunca retrocede)
+let relleno = 0;       // hasta dónde ha llegado el color (nunca retrocede)
 
 function dibujarVias() {
   const marco = ruta.getBoundingClientRect();
@@ -52,32 +52,32 @@ function dibujarVias() {
   const pos = {};
   puntos = hitos.map((hito) => {
     const punto = hito.querySelector('.hito__punto');
-    const x = punto.offsetLeft + punto.offsetWidth / 2 - lineas.offsetLeft;
-    const y = hito.offsetTop + punto.offsetTop + punto.offsetHeight / 2;
+    const x = punto.offsetLeft - lineas.offsetLeft; // left y top ya son el centro del punto
+    const y = hito.offsetTop + punto.offsetTop;
     pos[hito.dataset.hito] = { x, y };
     return y;
   });
 
   const trabajo = pos.mediamarkt.x;
   const estudios = pos.cfgm.x;
+  const final = pos.siguiente.x;
   const y = (nombre) => pos[nombre].y;
-  // Curva en S de una vía a la otra que llega a la altura y2, sin pasar del hito anterior
-  const cruce = (x1, x2, anterior, y2) => {
-    const y1 = y2 - Math.min(110, (y2 - y(anterior)) * 0.6);
-    const medio = (y1 + y2) / 2;
-    return `${y1} C ${x1} ${medio}, ${x2} ${medio}, ${x2} ${y2}`;
-  };
   const llegada = y('siguiente') - 14; // se para justo encima del último punto
+  const giro = llegada - Math.min(110, (llegada - y('master')) * 0.6); // aquí empiezan a juntarse
+  const medio = (giro + llegada) / 2;
+  const union = (x) => `V ${giro} C ${x} ${medio}, ${final} ${medio}, ${final} ${llegada}`;
 
-  // Estudios baja seguida y al final se une a trabajo. Trabajo sale de ella en
-  // MediaMarkt y lleva puntos en los periodos sin trabajar.
+  // Las prácticas acabaron en julio de 2022, poco antes de empezar el CFGS (septiembre)
+  const finPracticas = y('mediamarkt') + (y('cfgs') - y('mediamarkt')) * 0.6;
+
+  // Estudios baja seguida. Trabajo lleva puntos en los periodos sin trabajar.
   const dibujo = `
-    <path d="M ${estudios} ${y('cfgm')} V ${cruce(estudios, trabajo, 'master', llegada)}"/>
-    <path d="M ${estudios} ${cruce(estudios, trabajo, 'cfgm', y('mediamarkt'))}"/>
-    <path class="pausa" d="M ${trabajo} ${y('mediamarkt') + 14} V ${y('dsv-ventas') - 14}"/>
-    <path d="M ${trabajo} ${y('dsv-ventas')} V ${y('erasmus')}"/>
-    <path class="pausa" d="M ${trabajo} ${y('erasmus') + 11} V ${y('dsv-licitaciones') - 14}"/>
-    <path d="M ${trabajo} ${y('dsv-licitaciones')} V ${llegada}"/>`;
+    <path data-via="estudios" d="M ${estudios} ${y('cfgm')} ${union(estudios)}"/>
+    <path data-via="trabajo" d="M ${trabajo} ${y('mediamarkt')} V ${finPracticas}"/>
+    <path data-via="trabajo" class="pausa" d="M ${trabajo} ${finPracticas + 11} V ${y('dsv-ventas') - 14}"/>
+    <path data-via="trabajo" d="M ${trabajo} ${y('dsv-ventas')} V ${y('erasmus')}"/>
+    <path data-via="trabajo" class="pausa" d="M ${trabajo} ${y('erasmus') + 11} V ${y('dsv-licitaciones') - 14}"/>
+    <path data-via="trabajo" d="M ${trabajo} ${y('dsv-licitaciones')} ${union(trabajo)}"/>`;
   lineas.querySelectorAll('svg').forEach((svg) => { svg.innerHTML = dibujo; });
   pintarRuta();
 }

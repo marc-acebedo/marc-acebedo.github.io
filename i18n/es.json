@@ -1,7 +1,7 @@
 {
   "pagina": {
     "titulo": "Marc Acebedo | Análisis de datos en Barcelona",
-    "descripcion": "Vengo de la logística y uso los datos para entender cómo funciona un negocio."
+    "descripcion": "Trabajo en logística y uso los datos para entender cómo funciona un negocio."
   },
   "comun": {
     "cv": {
@@ -27,8 +27,8 @@
     "etiqueta": "Barcelona · Logística y datos",
     "saludo": "Hola, soy",
     "fotoAlt": "Marc Acebedo, sonriente, con americana azul marino y camisa blanca",
-    "frase": "Vengo de la logística y uso los datos para entender cómo funciona un negocio.",
-    "parrafo": "Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.",
+    "frase": "Trabajo en logística y uso los datos para entender cómo funciona un negocio.",
+    "parrafo": "Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos sigo el mismo camino: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.",
     "verProyectos": "Ver proyectos",
     "datos": "Datos rápidos",
     "ingles": "Inglés B2 (C1 oral)",
@@ -45,17 +45,17 @@
   },
   "trayectoria": {
     "titulo": "Trayectoria",
+    "viaTrabajo": "Trabajo",
+    "viaEstudios": "Estudios",
     "cfgm": {
       "fecha": "sep 2020 – jun 2022",
       "titulo": "CFGM Actividades Comerciales"
     },
-    "viaEstudios": "Estudios",
     "mediamarkt": {
       "fecha": "abr 2022 – jul 2022",
       "titulo": "Prácticas de dependiente",
       "texto": "Atención al cliente en informática y videojuegos, reposición y control de stock."
     },
-    "viaTrabajo": "Trabajo",
     "cfgs": {
       "fecha": "sep 2022 – may 2024",
       "titulo": "CFGS Comercio Internacional"
@@ -77,7 +77,7 @@
     "licitaciones": {
       "fecha": "feb 2026 – actualidad",
       "lugar": "DSV (logística), Rubí",
-      "texto": "Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel."
+      "texto": "Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel. También recopilo, limpio y estructuro datos de costes y operativos."
     },
     "master": {
       "fecha": "sep 2026 – jul 2027",
@@ -86,7 +86,7 @@
     },
     "siguiente": {
       "titulo": "Lo siguiente: trabajar con datos",
-      "fecha": "Desde febrero de 2027"
+      "texto": "Busco mi primera experiencia en un equipo de datos."
     }
   },
   "proyectos": {
@@ -196,7 +196,7 @@
   },
   "contacto": {
     "titulo": "¿Hablamos?",
-    "texto": "Si tu equipo trabaja con datos, me encantará saber cómo. A partir de febrero de 2027 busco prácticas en análisis de datos en Barcelona.",
+    "texto": "Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027.",
     "copiar": "Copiar correo",
     "copiado": "Correo copiado",
     "copiarAMano": "No se ha podido copiar: selecciona el correo de arriba."

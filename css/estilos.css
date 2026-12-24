@@ -28,7 +28,8 @@
   --linea: #3A4560;
   --texto: #E8EAEE;
   --texto-2: #A3AEC2;
-  --acento: #E0AC5A;
+  --acento: #E0AC5A;   /* también la vía de trabajo */
+  --estudios: #94B4DE; /* solo la vía de estudios */
 
   --sans: "Overpass", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Overpass Mono", ui-monospace, Consolas, monospace;
@@ -67,6 +68,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding-inline: var(--margen);
 }
 .oculto-svg { position: absolute; }
+.solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .saltar {
   position: fixed; z-index: 30; top: .75rem; left: var(--margen);
   padding: .5rem 1rem; border-radius: 6px;
@@ -194,43 +196,60 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .ahora__lista { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 }
 
-/* ---------- 01 Trayectoria: dos vías ----------
-   --x1 es la vía de trabajo y --x2 la de estudios, medidas desde el borde
-   izquierdo de la columna de vías. scroll.js lee la posición de cada punto
-   y dibuja las líneas detrás. */
+/* ---------- 01 Trayectoria ----------
+   Dos vías: trabajo (ámbar) y estudios (azul). --color es el de cada una.
+   En móvil van juntas a la izquierda; en ordenador, por el centro, con cada
+   hito a su lado. js/scroll.js mide dónde caen los puntos y dibuja las líneas. */
 .ruta {
-  --col-fecha: 0rem;
-  --col-vias: 4.25rem;
-  --x1: .75rem;
-  --x2: 2.5rem;
+  --inicio: 0rem;      /* dónde empieza la franja de las vías */
+  --col-vias: 4.25rem; /* cuánto ocupa */
+  --x1: .75rem;        /* trabajo, dentro de la franja */
+  --x2: 2.5rem;        /* estudios */
   position: relative;
 }
+[data-via="trabajo"], .hito--siguiente { --color: var(--acento); }
+[data-via="estudios"] { --color: var(--estudios); }
+
+.ruta__vias { display: flex; gap: 2rem; margin-bottom: 2rem; }
+.ruta__via { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.125rem; line-height: 1.4; color: var(--color); }
+.ruta__via::before { content: ""; width: 1.75rem; height: 4px; border-radius: 2px; background: currentColor; }
+
 .hito {
+  --letra: clamp(1.375rem, 2.6vw, 1.875rem);
+  --cabeza: 1.6125rem; /* lo que ocupa la fecha encima del título */
   position: relative;
   padding-left: var(--col-vias);
-  padding-bottom: clamp(3.5rem, 9vh, 5.5rem);
+  padding-bottom: clamp(3rem, 8vh, 4.5rem);
 }
 .hito:last-child { padding-bottom: 0; }
 .hito__punto {
   position: absolute; z-index: 2;
-  left: calc(var(--col-fecha) + var(--x1)); top: 2.3rem;
-  width: 1.25rem; height: 1.25rem; margin: -.625rem 0 0 -.625rem;
-  border: 4px solid var(--linea); border-radius: 50%; background: var(--fondo);
+  left: calc(var(--inicio) + var(--x1)); top: calc(var(--cabeza) + var(--letra) * .565); /* centrado con el título */
+  width: 1.25rem; height: 1.25rem; translate: -50% -50%;
+  border: 4px solid var(--color); border-radius: 50%; background: var(--fondo);
 }
-.hito[data-via="estudios"] .hito__punto { left: calc(var(--col-fecha) + var(--x2)); }
-.hito__cuando { display: flex; gap: .75rem; align-items: baseline; margin-bottom: .3rem; line-height: 1.4; }
-.hito__fecha { font: 500 .9375rem/1.4 var(--mono); color: var(--texto); }
-.hito__via { font-size: .9375rem; color: var(--texto-2); }
-.hito h3 { font-size: clamp(1.375rem, 2.6vw, 1.875rem); letter-spacing: -.01em; }
+.hito[data-via="estudios"] .hito__punto { left: calc(var(--inicio) + var(--x2)); }
+.hito__cuando { margin-bottom: .3rem; }
+.hito__fecha { font: 500 .9375rem/1.4 var(--mono); color: var(--color); }
+.hito h3 { font-size: var(--letra); letter-spacing: -.01em; }
 .hito__lugar { margin-top: .2rem; font-weight: 600; }
 .hito__que > p:last-child:not(.hito__lugar) { max-width: 52ch; margin-top: .5rem; color: var(--texto-2); }
 
 /* 2020–2022: más pequeños, para que el peso esté en lo que viene después */
-.hito--breve { padding-bottom: 2.25rem; }
-.hito--breve h3 { font-size: 1.0625rem; font-weight: 600; letter-spacing: 0; }
-.hito--breve .hito__cuando > p { font-size: .875rem; color: var(--texto-2); }
+.hito--breve { --letra: 1.0625rem; --cabeza: 1.525rem; padding-bottom: 2.25rem; }
+.hito--breve h3 { font-weight: 600; letter-spacing: 0; }
+.hito--breve .hito__fecha { font-size: .875rem; }
 .hito--breve .hito__que > p { margin-top: .1rem; font-size: .9375rem; font-weight: 400; color: var(--texto-2); }
-.hito--breve .hito__punto { top: 2.15rem; width: .875rem; height: .875rem; margin: -.4375rem 0 0 -.4375rem; border-width: 3px; }
+.hito--breve .hito__punto { width: .875rem; height: .875rem; border-width: 3px; }
+
+/* El último, donde se unen las dos vías */
+.hito--siguiente { --letra: clamp(1.75rem, 4vw, 2.75rem); --cabeza: 0rem; }
+.hito--siguiente h3 { color: var(--acento); font-weight: 800; }
+.hito--siguiente .hito__punto { left: calc(var(--inicio) + (var(--x1) + var(--x2)) / 2); width: 1.75rem; height: 1.75rem; }
+.hito--siguiente .hito__punto::after {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%;
+  border: 3px solid var(--acento); opacity: 0;
+}
 
 /* Miniatura de un hito y su versión ampliada */
 .hito__foto { display: block; width: 6rem; margin-top: 1rem; border-radius: 12px; border: 1px solid var(--linea); overflow: hidden; transition: border-color .15s; }
@@ -243,37 +262,34 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .visor .boton { display: flex; margin: 1rem auto 0; background: var(--fondo); }
 html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
 
-.hito--siguiente { --letra: clamp(1.75rem, 4vw, 2.75rem); }
-.hito--siguiente h3 { color: var(--acento); font-size: var(--letra); font-weight: 800; }
-.hito--siguiente .hito__punto { top: calc(var(--letra) * .565); width: 1.75rem; height: 1.75rem; margin: -.875rem 0 0 -.875rem; border-color: var(--acento); }
-.hito--siguiente .hito__punto::after {
-  content: ""; position: absolute; inset: -4px; border-radius: 50%;
-  border: 3px solid var(--acento); opacity: 0;
-}
-
-/* Las líneas: una copia gris debajo y otra ámbar que se destapa con el scroll */
+/* Las líneas: una copia gris debajo y otra en color que se destapa con el scroll */
 .ruta__lineas, .ruta__relleno, .ruta__relleno > div {
   position: absolute; top: 0; bottom: 0; width: var(--col-vias);
 }
-.ruta__lineas { left: var(--col-fecha); pointer-events: none; }
+.ruta__lineas { left: var(--inicio); pointer-events: none; }
 .ruta__relleno { left: 0; overflow: hidden; }
 .ruta__relleno > div { left: 0; }
 .ruta__lineas svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--linea); stroke-width: 4; stroke-linecap: round; }
-.ruta__relleno svg { stroke: var(--acento); }
+.ruta__relleno path { stroke: var(--color); }
 .ruta__lineas .pausa { stroke-dasharray: .1 11; }
-.hito__punto { border-color: var(--acento); }
 
-@media (min-width: 760px) {
-  .ruta { --col-fecha: 14rem; --col-vias: 9rem; --x1: 2.5rem; --x2: 5.5rem; }
-  .hito { padding-left: calc(var(--col-fecha) + var(--col-vias)); padding-bottom: clamp(5rem, 13vh, 7.5rem); }
-  .hito__cuando { position: absolute; left: 0; top: .3rem; width: var(--col-fecha); display: block; text-align: right; }
-  .hito__punto { top: calc(clamp(1.375rem, 2.6vw, 1.875rem) * .565); } /* centrado con el título */
-  .hito--breve { padding-bottom: 3rem; }
-  .hito--breve .hito__cuando { top: 0; }
-  .hito--breve .hito__punto { top: .62rem; }
-  .hito:has(.hito__foto) { display: flex; gap: 2.5rem; align-items: flex-start; }
-  .hito:has(.hito__foto) .hito__que { flex: 0 1 30rem; }
-  .hito__foto { flex: none; width: 7.5rem; margin-top: .3rem; }
+@media (min-width: 900px) {
+  .ruta { --col-vias: 8rem; --inicio: calc(50% - 4rem); --x1: 2.75rem; --x2: 5.25rem; }
+  .ruta__vias { display: grid; grid-template-columns: 1fr 1fr; gap: var(--col-vias); }
+  .ruta__via { font-size: 1.375rem; }
+  .ruta__via[data-via="trabajo"] { flex-direction: row-reverse; }
+
+  .hito[data-via="trabajo"] { padding: 0 calc(50% + 4rem) 3.5rem 0; text-align: right; }
+  .hito[data-via="trabajo"] .hito__que > p { margin-left: auto; text-wrap: balance; }
+  .hito[data-via="estudios"] { padding: 0 0 3.5rem calc(50% + 4rem); }
+  .hito.hito--breve { padding-bottom: 1.25rem; }
+  .hito--siguiente { padding: 3.25rem 0 0; text-align: center; }
+  .hito--siguiente .hito__punto { top: .875rem; }
+  .hito--siguiente .hito__que > p:last-child { margin-inline: auto; }
+}
+@media (min-width: 1100px) {
+  .hito:has(.hito__foto) { display: grid; grid-template: auto 1fr / 1fr auto; column-gap: 2rem; }
+  .hito__foto { grid-area: 1 / 2 / span 2; align-self: start; width: 7.5rem; margin-top: .3rem; }
 }
 
 /* ---------- 02 Proyectos ---------- */
@@ -360,6 +376,9 @@ html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .certificados li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; align-items: baseline; }
 .certificados li, .certificados__quien { color: var(--texto-2); font-weight: 400; }
 .certificados__que { color: var(--texto); font-weight: 500; }
+a.certificados__que { justify-self: start; text-decoration-color: var(--linea); text-underline-offset: .25em; }
+a.certificados__que:hover { text-decoration-color: currentColor; }
+a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; color: var(--texto-2); }
 .certificados__quien { grid-row: 2; grid-column: 1 / -1; font-size: .9375rem; }
 .certificados__quien span::before { content: " · "; }
 .certificados__fecha { font: 500 .875rem/1.4 var(--mono); }
@@ -406,7 +425,7 @@ html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .con-movimiento .hito.visto .hito__cuando,
 .con-movimiento .hito.visto .hito__foto,
 .con-movimiento .hito.visto .hito__que { opacity: 1; transform: none; }
-.con-movimiento .hito.visto .hito__punto { border-color: var(--acento); }
+.con-movimiento .hito.visto .hito__punto { border-color: var(--color); }
 .con-movimiento .hito--siguiente.visto .hito__punto::after { animation: latir 2.6s ease-out infinite; }
 @keyframes latir { 0% { opacity: .7; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(2.1); } }
 

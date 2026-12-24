@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marc Acebedo | Análisis de datos en Barcelona</title>
-  <meta name="description" content="Vengo de la logística y uso los datos para entender cómo funciona un negocio.">
+  <meta name="description" content="Trabajo en logística y uso los datos para entender cómo funciona un negocio.">
   <meta name="theme-color" content="#1C2230">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
@@ -70,8 +70,8 @@
           <img src="assets/foto-web.jpg" width="1000" height="1161" alt="Marc Acebedo, sonriente, con americana azul marino y camisa blanca" data-i18n-alt="hero.fotoAlt" fetchpriority="high">
         </picture>
         <div class="hero__texto">
-          <p class="hero__frase" data-i18n="hero.frase">Vengo de la logística y uso los datos para entender cómo funciona un negocio.</p>
-          <p class="hero__parrafo" data-i18n="hero.parrafo">Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.</p>
+          <p class="hero__frase" data-i18n="hero.frase">Trabajo en logística y uso los datos para entender cómo funciona un negocio.</p>
+          <p class="hero__parrafo" data-i18n="hero.parrafo">Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos sigo el mismo camino: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.</p>
           <div class="botones">
             <a class="boton boton--principal" href="#proyectos"><span data-i18n="hero.verProyectos">Ver proyectos</span><svg class="icono" aria-hidden="true"><use href="#i-abajo"/></svg></a>
             <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
@@ -114,13 +114,18 @@
         <h2 id="titulo-trayectoria" data-i18n="trayectoria.titulo">Trayectoria</h2>
       </header>
 
-      <!-- data-via dice por qué vía pasa cada hito. Las líneas las dibuja js/scroll.js -->
+      <!-- data-via dice de qué vía es cada hito: decide su color y, en ordenador, su lado.
+           Las líneas las dibuja js/scroll.js -->
       <div class="ruta" id="ruta">
+        <div class="ruta__vias" aria-hidden="true">
+          <p class="ruta__via" data-via="trabajo" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+          <p class="ruta__via" data-via="estudios" data-i18n="trayectoria.viaEstudios">Estudios</p>
+        </div>
         <ol class="ruta__hitos">
           <li class="hito hito--breve" data-via="estudios" data-hito="cfgm">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.cfgm.fecha">sep 2020 – jun 2022</p>
-              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaEstudios">Estudios</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -131,7 +136,7 @@
           <li class="hito hito--breve" data-via="trabajo" data-hito="mediamarkt">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.mediamarkt.fecha">abr 2022 – jul 2022</p>
-              <p class="hito__via" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -143,7 +148,7 @@
           <li class="hito" data-via="estudios" data-hito="cfgs">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.cfgs.fecha">sep 2022 – may 2024</p>
-              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaEstudios">Estudios</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -154,7 +159,7 @@
           <li class="hito" data-via="trabajo" data-hito="dsv-ventas">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.ventas.fecha">nov 2023 – sep 2025</p>
-              <p class="hito__via" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -166,7 +171,7 @@
           <li class="hito" data-via="estudios" data-hito="grado">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.grado.fecha">oct 2024 – may 2026</p>
-              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaEstudios">Estudios</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -181,7 +186,7 @@
           <li class="hito" data-via="estudios" data-hito="erasmus">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.erasmus.fecha">sep 2025 – feb 2026</p>
-              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaEstudios">Estudios</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -195,19 +200,19 @@
           <li class="hito" data-via="trabajo" data-hito="dsv-licitaciones">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.licitaciones.fecha">feb 2026 – actualidad</p>
-              <p class="hito__via" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
               <h3>Tender Specialist</h3>
               <p class="hito__lugar" data-i18n="trayectoria.licitaciones.lugar">DSV (logística), Rubí</p>
-              <p data-i18n="trayectoria.licitaciones.texto">Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel.</p>
+              <p data-i18n="trayectoria.licitaciones.texto">Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel. También recopilo, limpio y estructuro datos de costes y operativos.</p>
             </div>
           </li>
           <li class="hito" data-via="estudios" data-hito="master">
             <div class="hito__cuando">
               <p class="hito__fecha" data-i18n="trayectoria.master.fecha">sep 2026 – jul 2027</p>
-              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+              <p class="hito__via solo-lectores" data-i18n="trayectoria.viaEstudios">Estudios</p>
             </div>
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
@@ -216,11 +221,11 @@
               <p data-i18n="trayectoria.master.texto">Itinerario de Business Intelligence.</p>
             </div>
           </li>
-          <li class="hito hito--siguiente" data-via="trabajo" data-hito="siguiente">
+          <li class="hito hito--siguiente" data-hito="siguiente">
             <span class="hito__punto" aria-hidden="true"></span>
             <div class="hito__que">
               <h3 data-i18n="trayectoria.siguiente.titulo">Lo siguiente: trabajar con datos</h3>
-              <p class="hito__fecha" data-i18n="trayectoria.siguiente.fecha">Desde febrero de 2027</p>
+              <p data-i18n="trayectoria.siguiente.texto">Busco mi primera experiencia en un equipo de datos.</p>
             </div>
           </li>
         </ol>
@@ -414,12 +419,12 @@
           <h3 data-i18n="certificaciones.titulo">Certificaciones</h3>
           <ul>
             <li>
-              <span class="certificados__que">Claude Code 101</span>
+              <a class="certificados__que" href="https://academy.claude.com/verify/1624d64bb5daccce5b9cfb56a60ec526" target="_blank" rel="noopener">Claude Code 101<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
               <span class="certificados__quien">Anthropic</span>
               <span class="certificados__fecha" data-i18n="certificaciones.claude.fecha">dic 2026</span>
             </li>
             <li>
-              <span class="certificados__que">SQL (Intermediate)</span>
+              <a class="certificados__que" href="https://www.hackerrank.com/certificates/fc1db68508ed" target="_blank" rel="noopener">SQL (Intermediate)<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
               <span class="certificados__quien">HackerRank</span>
               <span class="certificados__fecha" data-i18n="certificaciones.sql.fecha">nov 2026</span>
             </li>
@@ -439,7 +444,7 @@
         <span class="seccion__numero" aria-hidden="true">05</span>
         <h2 id="titulo-contacto" data-i18n="contacto.titulo">¿Hablamos?</h2>
       </header>
-      <p class="contacto__texto" data-i18n="contacto.texto">Si tu equipo trabaja con datos, me encantará saber cómo. A partir de febrero de 2027 busco prácticas en análisis de datos en Barcelona.</p>
+      <p class="contacto__texto" data-i18n="contacto.texto">Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027.</p>
       <p class="contacto__correo"><a id="correo" href="mailto:marcaceboix@gmail.com">marcaceboix@gmail.com</a></p>
       <div class="botones">
         <button class="boton boton--principal" id="copiar-correo" type="button" data-i18n="contacto.copiar">Copiar correo</button>
