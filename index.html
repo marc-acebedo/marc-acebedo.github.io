@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marc Acebedo | Análisis de datos en Barcelona</title>
+  <meta name="description" content="Vengo de la logística y uso los datos para entender cómo funciona un negocio. Busco prácticas en análisis de datos en Barcelona desde febrero de 2027.">
+  <meta name="theme-color" content="#1C2230">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>
+    // Solo activamos las animaciones si el visitante no ha pedido reducir el movimiento.
+    // Sin esta clase (o sin JavaScript) toda la página se ve completa desde el principio.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('con-movimiento');
+    }
+  </script>
+  <script src="js/idiomas.js" defer></script>
+  <script src="js/interfaz.js" defer></script>
+  <script src="js/scroll.js" defer></script>
+</head>
+<body>
+
+  <!-- Iconos de flecha, definidos una vez y reutilizados con <use> -->
+  <svg width="0" height="0" class="oculto-svg" aria-hidden="true">
+    <symbol id="i-fuera" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></symbol>
+    <symbol id="i-abajo" viewBox="0 0 16 16"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></symbol>
+  </svg>
+
+  <a class="saltar" href="#contenido" data-i18n="barra.saltar">Saltar al contenido</a>
+
+  <!-- ========== Barra superior ========== -->
+  <header class="barra" id="barra">
+    <div class="progreso" id="progreso" aria-hidden="true"></div>
+    <div class="ancho barra__fila">
+      <a class="barra__marca" href="#inicio">Marc Acebedo</a>
+      <button class="barra__menu" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu" data-i18n="barra.menu">Menú</button>
+      <div class="barra__panel" id="menu">
+        <nav data-i18n-aria="barra.secciones" aria-label="Secciones">
+          <ul class="barra__enlaces">
+            <li><a href="#trayectoria" data-i18n="barra.trayectoria">Trayectoria</a></li>
+            <li><a href="#proyectos" data-i18n="barra.proyectos">Proyectos</a></li>
+            <li><a href="#como-trabajo" data-i18n="barra.trabajo">Cómo trabajo</a></li>
+            <li><a href="#herramientas" data-i18n="barra.herramientas">Herramientas</a></li>
+            <li><a href="#contacto" data-i18n="barra.contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="idiomas" role="group" data-i18n-aria="barra.idioma" aria-label="Idioma">
+          <button type="button" data-idioma="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <button type="button" data-idioma="ca" lang="ca" aria-label="Català" aria-pressed="false">CA</button>
+          <button type="button" data-idioma="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ========== Hero ========== -->
+    <section class="hero ancho" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero__principal">
+        <p class="hero__etiqueta" data-i18n="hero.etiqueta">Barcelona · Disponible para prácticas desde febrero de 2027</p>
+        <h1 class="hero__nombre" id="titulo-hero">
+          <span class="hero__saludo" data-i18n="hero.saludo">Hola, soy</span>
+          <span class="hero__marc">Marc.</span>
+        </h1>
+        <!-- Foto: cuando exista assets/foto, sustituir este hueco por <img class="hero__foto" ...> -->
+        <div class="hero__foto hero__foto--hueco" aria-hidden="true"><span>MA</span></div>
+        <div class="hero__texto">
+          <p class="hero__frase" data-i18n="hero.frase">Vengo de la logística y uso los datos para entender cómo funciona un negocio.</p>
+          <p class="hero__parrafo" data-i18n="hero.parrafo">Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos hago lo que me gustaría hacer en un equipo de datos: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.</p>
+          <div class="botones">
+            <a class="boton boton--principal" href="#proyectos"><span data-i18n="hero.verProyectos">Ver proyectos</span><svg class="icono" aria-hidden="true"><use href="#i-abajo"/></svg></a>
+            <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ahora">
+        <h2 class="ahora__titulo" data-i18n="ahora.titulo">Ahora mismo</h2>
+        <dl class="ahora__lista">
+          <div>
+            <dt data-i18n="ahora.estudio">Estudio</dt>
+            <dd data-i18n="ahora.estudioTexto">Máster en Data Analytics for Business (UPF-BSM)</dd>
+          </div>
+          <div>
+            <dt data-i18n="ahora.publico">Acabo de publicar</dt>
+            <dd data-i18n="ahora.publicoTexto">una app para practicar SQL y Python, en español e inglés</dd>
+          </div>
+          <div>
+            <dt data-i18n="ahora.analizo">Analizo</dt>
+            <dd data-i18n="ahora.analizoTexto">el transporte como obstáculo para las empresas españolas (datos del Banco Mundial)</dd>
+          </div>
+        </dl>
+      </div>
+
+      <ul class="fichas-dato" data-i18n-aria="hero.datos" aria-label="Datos rápidos">
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Power BI</li>
+        <li>Power Platform</li>
+        <li data-i18n="hero.ingles">Inglés B2 (C1 oral)</li>
+        <li data-i18n="hero.lenguas">Español y catalán nativos</li>
+        <li data-i18n="hero.disponibilidad">Disponibilidad de mañanas</li>
+      </ul>
+    </section>
+
+    <!-- ========== 01 Trayectoria ========== -->
+    <section class="seccion ancho" id="trayectoria" aria-labelledby="titulo-trayectoria">
+      <header class="seccion__cabecera">
+        <span class="seccion__numero" aria-hidden="true">01</span>
+        <h2 id="titulo-trayectoria" data-i18n="trayectoria.titulo">Trayectoria</h2>
+      </header>
+
+      <!-- data-via dice por qué vía pasa cada hito. Las líneas las dibuja js/scroll.js -->
+      <div class="ruta" id="ruta">
+        <ol class="ruta__hitos">
+          <li class="hito" data-via="trabajo" data-hito="dsv-ventas">
+            <div class="hito__cuando">
+              <p class="hito__fecha" data-i18n="trayectoria.ventas.fecha">nov 2023 – sep 2025</p>
+              <p class="hito__via" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3>Sales Advisor</h3>
+              <p class="hito__lugar">DSV</p>
+              <p data-i18n="trayectoria.ventas.texto">Gestión de la base de datos del CRM (Microsoft Dynamics), análisis de requisitos de licitaciones y herramientas de Excel para el equipo.</p>
+            </div>
+          </li>
+          <li class="hito" data-via="estudios" data-hito="grado">
+            <div class="hito__cuando">
+              <p class="hito__fecha" data-i18n="trayectoria.grado.fecha">2024 – 2026</p>
+              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3 data-i18n="trayectoria.grado.titulo">Grado en Business Management</h3>
+              <p class="hito__lugar">Sant Cugat Escola Superior de Negocis</p>
+              <p data-i18n="trayectoria.grado.texto">Título de London Metropolitan University.</p>
+            </div>
+          </li>
+          <li class="hito" data-via="estudios" data-hito="erasmus">
+            <div class="hito__cuando">
+              <p class="hito__fecha" data-i18n="trayectoria.erasmus.fecha">sep 2025 – feb 2026</p>
+              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3 data-i18n="trayectoria.erasmus.titulo">Erasmus en Londres</h3>
+              <p data-i18n="trayectoria.erasmus.texto">Intercambio de 5 meses durante el grado.</p>
+            </div>
+          </li>
+          <li class="hito" data-via="trabajo" data-hito="dsv-licitaciones">
+            <div class="hito__cuando">
+              <p class="hito__fecha" data-i18n="trayectoria.licitaciones.fecha">feb 2026 – actualidad</p>
+              <p class="hito__via" data-i18n="trayectoria.viaTrabajo">Trabajo</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3>Tender Specialist</h3>
+              <p class="hito__lugar" data-i18n="trayectoria.licitaciones.lugar">DSV (logística), Rubí</p>
+              <p data-i18n="trayectoria.licitaciones.texto">Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel.</p>
+            </div>
+          </li>
+          <li class="hito" data-via="estudios" data-hito="master">
+            <div class="hito__cuando">
+              <p class="hito__fecha">2026 – 2027</p>
+              <p class="hito__via" data-i18n="trayectoria.viaEstudios">Estudios</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3 data-i18n="trayectoria.master.titulo">Máster en Data Analytics for Business</h3>
+              <p class="hito__lugar">UPF Barcelona School of Management</p>
+              <p data-i18n="trayectoria.master.texto">Itinerario de Business Intelligence.</p>
+            </div>
+          </li>
+          <li class="hito hito--siguiente" data-via="trabajo" data-hito="siguiente">
+            <div class="hito__cuando">
+              <p class="hito__fecha" data-i18n="trayectoria.siguiente.fecha">desde feb 2027</p>
+            </div>
+            <span class="hito__punto" aria-hidden="true"></span>
+            <div class="hito__que">
+              <h3 data-i18n="trayectoria.siguiente.titulo">Siguiente: prácticas en datos</h3>
+              <p data-i18n="trayectoria.siguiente.texto">En Barcelona, con disponibilidad de mañanas.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 02 Proyectos ========== -->
+    <section class="seccion ancho" id="proyectos" aria-labelledby="titulo-proyectos">
+      <header class="seccion__cabecera">
+        <span class="seccion__numero" aria-hidden="true">02</span>
+        <h2 id="titulo-proyectos" data-i18n="proyectos.titulo">Proyectos</h2>
+      </header>
+
+      <article class="proyecto" aria-labelledby="titulo-p1">
+        <div class="proyecto__cabecera">
+          <h3 id="titulo-p1" data-i18n="proyectos.ofertas.titulo">Qué piden las empresas en las ofertas de datos junior de Barcelona</h3>
+          <p class="estado" data-i18n="proyectos.publicado">Publicado</p>
+        </div>
+        <p class="proyecto__pregunta" data-i18n="proyectos.ofertas.pregunta">¿Qué herramientas piden de verdad las empresas en las ofertas de datos para perfiles junior en Barcelona?</p>
+
+        <div class="proyecto__cuerpo">
+          <div class="proyecto__resultado">
+            <h4 data-i18n="proyectos.hallazgo">Hallazgo</h4>
+            <p class="proyecto__clave" data-i18n-rico="proyectos.ofertas.hallazgo"><strong>SQL, Power BI y Python dominan</strong>: aparecen en el 40–46&nbsp;% de las ofertas que nombran herramientas. Y SQL pasa del <strong>29&nbsp;%</strong> en prácticas al <strong>75&nbsp;%</strong> en puestos mid/senior.</p>
+
+            <figure class="grafico" id="grafico">
+              <figcaption data-i18n="proyectos.ofertas.grafico">Porcentaje de ofertas que piden cada herramienta, entre las que nombran alguna</figcaption>
+              <!-- --v es el valor en %: la barra mide exactamente ese porcentaje del ancho -->
+              <dl>
+                <div style="--v:46"><dt>SQL</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">46</span>&nbsp;%</span></dd></div>
+                <div style="--v:44"><dt>Power BI</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">44</span>&nbsp;%</span></dd></div>
+                <div style="--v:40"><dt>Python</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">40</span>&nbsp;%</span></dd></div>
+                <div style="--v:20" class="grafico__resto"><dt>Excel</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">20</span>&nbsp;%</span></dd></div>
+              </dl>
+              <p class="grafico__datos" data-i18n="proyectos.ofertas.datos">261 ofertas · 184 empresas · 12 nov – 21 dic 2026</p>
+            </figure>
+          </div>
+
+          <div class="proyecto__detalle">
+            <h4 data-i18n="proyectos.queHice">Qué hice</h4>
+            <ul class="lista">
+              <li data-i18n="proyectos.ofertas.hice1">Un pipeline automático en Google Apps Script que recoge ofertas cada día (alertas de empleo y una API de búsqueda) y elimina duplicados.</li>
+              <li data-i18n="proyectos.ofertas.hice2">Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación, y las puntúo con reglas propias.</li>
+              <li data-i18n="proyectos.ofertas.hice3">Los resultados van a Google Sheets y a un dashboard publicado.</li>
+            </ul>
+            <h4 data-i18n="proyectos.limites">Límites</h4>
+            <p data-i18n="proyectos.ofertas.limites">Son seis semanas de ofertas y solo 95 nombran herramientas: es una foto del momento, no una tendencia.</p>
+            <h4 data-i18n="proyectos.herramientas">Herramientas</h4>
+            <ul class="fichas-dato">
+              <li>Google Apps Script</li><li>Gemini API</li><li>Google Sheets</li><li>HTML/SVG</li><li>GitHub Pages</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="botones">
+          <a class="boton boton--principal" href="https://marc-acebedo.github.io/job-market-analytics-pipeline/" target="_blank" rel="noopener"><span data-i18n="proyectos.ofertas.verDemo">Ver dashboard</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+          <a class="boton" href="https://github.com/marc-acebedo/job-market-analytics-pipeline" target="_blank" rel="noopener"><span data-i18n="proyectos.verCodigo">Ver código</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+        </div>
+      </article>
+
+      <article class="proyecto" aria-labelledby="titulo-p2">
+        <div class="proyecto__cabecera">
+          <h3 id="titulo-p2" data-i18n="proyectos.app.titulo">Una app para practicar SQL y Python con corrección automática</h3>
+          <p class="estado" data-i18n="proyectos.publicado">Publicado</p>
+        </div>
+        <p class="proyecto__pregunta" data-i18n="proyectos.app.pregunta">¿Cómo practicar el temario del máster con ejercicios que te corrijan al momento y te expliquen el error?</p>
+
+        <div class="proyecto__cuerpo">
+          <div class="proyecto__resultado">
+            <h4 data-i18n="proyectos.resultado">Resultado</h4>
+            <p class="proyecto__clave" data-i18n-rico="proyectos.app.resultado"><strong>50 temas y 584 ejercicios</strong>, en español e inglés, con unas <strong>5.100 pruebas automáticas</strong> que comprueban que cada ejercicio se corrige bien, probadas en Chrome, Firefox y Safari.</p>
+            <h4 data-i18n="proyectos.limites">Límites</h4>
+            <p data-i18n="proyectos.app.limites">La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.</p>
+          </div>
+
+          <div class="proyecto__detalle">
+            <h4 data-i18n="proyectos.queHice">Qué hice</h4>
+            <ul class="lista">
+              <li data-i18n="proyectos.app.hice1">Una web que ejecuta PostgreSQL y Python directamente en el navegador, sin instalar nada.</li>
+              <li data-i18n="proyectos.app.hice2">Temas con explicaciones cortas, ejercicios de escribir código desde cero y una corrección que compara tu resultado con el esperado.</li>
+              <li data-i18n="proyectos.app.hice3">Progreso guardado y repaso de lo que te costó.</li>
+            </ul>
+            <h4 data-i18n="proyectos.herramientas">Herramientas</h4>
+            <ul class="fichas-dato">
+              <li>SQL (PostgreSQL)</li><li>Python</li><li>JavaScript</li><li>PGlite</li><li>Pyodide</li><li>Claude Code</li><li>Git</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="botones">
+          <a class="boton boton--principal" href="https://marc-acebedo.github.io/sql-python-practice/" target="_blank" rel="noopener"><span data-i18n="proyectos.app.verDemo">Probar la app</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+          <a class="boton" href="https://github.com/marc-acebedo/sql-python-practice" target="_blank" rel="noopener"><span data-i18n="proyectos.verCodigo">Ver código</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== 03 Cómo trabajo ========== -->
+    <section class="seccion seccion--lateral ancho" id="como-trabajo" aria-labelledby="titulo-trabajo">
+      <header class="seccion__cabecera">
+        <span class="seccion__numero" aria-hidden="true">03</span>
+        <h2 id="titulo-trabajo" data-i18n="trabajo.titulo">Cómo trabajo</h2>
+      </header>
+      <div class="ideas">
+        <div>
+          <h3 data-i18n="trabajo.idea1.titulo">Primero la pregunta.</h3>
+          <p data-i18n="trabajo.idea1.texto">Antes de abrir los datos, quiero saber qué decisión van a ayudar a tomar.</p>
+        </div>
+        <div>
+          <h3 data-i18n="trabajo.idea2.titulo">Automatizo lo repetitivo.</h3>
+          <p data-i18n="trabajo.idea2.texto">En DSV lo hago con Power Automate y Power Query; en mis proyectos, con Apps Script y Python.</p>
+        </div>
+        <div>
+          <h3 data-i18n="trabajo.idea3.titulo">Digo los límites.</h3>
+          <p data-i18n="trabajo.idea3.texto">Una cifra sin contexto confunde. Siempre explico de dónde salen los datos y qué no se puede concluir con ellos.</p>
+        </div>
+        <div>
+          <h3 data-i18n="trabajo.idea4.titulo">Uso la IA como herramienta, no como piloto automático.</h3>
+          <p data-i18n="trabajo.idea4.texto">Trabajo con Claude Code y Gemini, y reviso lo que hacen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 04 Herramientas ========== -->
+    <section class="seccion seccion--lateral ancho" id="herramientas" aria-labelledby="titulo-herramientas">
+      <header class="seccion__cabecera">
+        <span class="seccion__numero" aria-hidden="true">04</span>
+        <h2 id="titulo-herramientas" data-i18n="herramientas.titulo">Herramientas</h2>
+      </header>
+      <div class="equipaje">
+        <div>
+          <h3 data-i18n="herramientas.trabajo">Uso en el trabajo</h3>
+          <ul>
+            <li>Excel</li><li>Power Query</li><li>Power Automate</li><li>Power Apps</li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="herramientas.aprendiendo">Aprendiendo en el máster y en mis proyectos</h3>
+          <ul>
+            <li>SQL</li><li>Python (pandas)</li><li>Power BI</li><li>Google Apps Script</li><li>Gemini API</li><li data-i18n="herramientas.git">Git y GitHub</li><li>Claude Code</li>
+          </ul>
+        </div>
+        <p class="equipaje__certificado"><span data-i18n="herramientas.certificacion">Certificación</span>: HackerRank SQL (Intermediate)</p>
+      </div>
+    </section>
+
+    <!-- ========== 05 Contacto ========== -->
+    <section class="seccion contacto ancho" id="contacto" aria-labelledby="titulo-contacto">
+      <header class="seccion__cabecera">
+        <span class="seccion__numero" aria-hidden="true">05</span>
+        <h2 id="titulo-contacto" data-i18n="contacto.titulo">¿Hablamos?</h2>
+      </header>
+      <p class="contacto__texto" data-i18n="contacto.texto">Busco prácticas en análisis de datos en Barcelona a partir de febrero de 2027. Si tu equipo trabaja con datos, me encantará saber cómo.</p>
+      <div class="botones">
+        <button class="boton boton--principal" id="copiar-correo" type="button" data-i18n="contacto.copiar">Copiar correo</button>
+        <a class="boton" href="https://www.linkedin.com/in/marc-acebedo" target="_blank" rel="noopener">LinkedIn<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+        <a class="boton" href="https://github.com/marc-acebedo" target="_blank" rel="noopener">GitHub<svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+        <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+      </div>
+      <!-- El correo solo aparece aquí al pulsar "Copiar correo" -->
+      <p class="contacto__aviso" id="aviso-correo" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="pie ancho">
+    <p>© 2026 Marc Acebedo</p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/marc-acebedo" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/marc-acebedo" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

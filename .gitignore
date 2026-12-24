@@ -1,0 +1,7 @@
+# Notas internas: el repositorio será público y esto no forma parte de la web
+contenido-web.md
+
+# Capturas y restos del sistema
+capturas/
+Thumbs.db
+.DS_Store
