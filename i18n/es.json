@@ -1,7 +1,7 @@
 {
   "pagina": {
     "titulo": "Marc Acebedo | Análisis de datos en Barcelona",
-    "descripcion": "Vengo de la logística y uso los datos para entender cómo funciona un negocio. Busco prácticas en análisis de datos en Barcelona desde febrero de 2027."
+    "descripcion": "Vengo de la logística y uso los datos para entender cómo funciona un negocio."
   },
   "comun": {
     "cv": {
@@ -24,7 +24,7 @@
     "proximamente": "Disponible próximamente"
   },
   "hero": {
-    "etiqueta": "Barcelona · Disponible para prácticas desde febrero de 2027",
+    "etiqueta": "Barcelona · Logística y datos",
     "saludo": "Hola, soy",
     "fotoAlt": "Marc Acebedo, sonriente, con americana azul marino y camisa blanca",
     "frase": "Vengo de la logística y uso los datos para entender cómo funciona un negocio.",
@@ -32,8 +32,7 @@
     "verProyectos": "Ver proyectos",
     "datos": "Datos rápidos",
     "ingles": "Inglés B2 (C1 oral)",
-    "lenguas": "Español y catalán nativos",
-    "disponibilidad": "Disponibilidad de mañanas"
+    "lenguas": "Español y catalán nativos"
   },
   "ahora": {
     "titulo": "Ahora mismo",
@@ -72,9 +71,8 @@
       "texto": "Itinerario de Business Intelligence."
     },
     "siguiente": {
-      "fecha": "desde feb 2027",
-      "titulo": "Siguiente: prácticas en datos",
-      "texto": "En Barcelona, con disponibilidad de mañanas."
+      "titulo": "Lo siguiente: trabajar con datos",
+      "fecha": "Desde febrero de 2027"
     }
   },
   "proyectos": {
@@ -114,7 +112,7 @@
     "dia": {
       "titulo": "Mi día a día",
       "texto1": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.",
-      "texto2": "Desde 2023 compagino trabajo y estudios, Erasmus incluido."
+      "texto2": "Desde 2024 compagino trabajo y estudios, con un Erasmus en medio."
     },
     "master": {
       "titulo": "Qué hago en el máster",
@@ -124,7 +122,7 @@
     "trabajando": "Cómo soy trabajando",
     "constante": {
       "titulo": "Constante",
-      "texto": "Tres años compaginando trabajo y estudios."
+      "texto": "Más de dos años compaginando trabajo y estudios."
     },
     "adapto": {
       "titulo": "Me adapto",
@@ -162,7 +160,7 @@
     "aprendiendo": "Aprendiendo en el máster y en mis proyectos",
     "donde": {
       "masterApp": "máster y app",
-      "masterPipeline": "máster y pipeline",
+      "master": "máster",
       "pipeline": "pipeline",
       "todos": "pipeline, app y web",
       "appWeb": "app y web"
@@ -172,7 +170,7 @@
   },
   "contacto": {
     "titulo": "¿Hablamos?",
-    "texto": "Busco prácticas en análisis de datos en Barcelona a partir de febrero de 2027. Si tu equipo trabaja con datos, me encantará saber cómo.",
+    "texto": "Si tu equipo trabaja con datos, me encantará saber cómo. A partir de febrero de 2027 busco prácticas en análisis de datos en Barcelona.",
     "copiar": "Copiar correo",
     "copiado": "Correo copiado",
     "copiarAMano": "No se ha podido copiar: selecciona el correo de arriba."
