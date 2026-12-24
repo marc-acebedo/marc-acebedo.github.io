@@ -45,17 +45,30 @@
   },
   "trayectoria": {
     "titulo": "Trayectoria",
+    "cfgm": {
+      "fecha": "sep 2020 – jun 2022",
+      "titulo": "CFGM Actividades Comerciales"
+    },
+    "viaEstudios": "Estudios",
+    "mediamarkt": {
+      "fecha": "abr 2022 – jul 2022",
+      "titulo": "Prácticas de dependiente",
+      "texto": "Atención al cliente en informática y videojuegos, reposición y control de stock."
+    },
+    "viaTrabajo": "Trabajo",
+    "cfgs": {
+      "fecha": "sep 2022 – may 2024",
+      "titulo": "CFGS Comercio Internacional"
+    },
     "ventas": {
       "fecha": "nov 2023 – sep 2025",
       "texto": "Gestión de la base de datos del CRM (Microsoft Dynamics), análisis de requisitos de licitaciones y herramientas de Excel para el equipo."
     },
-    "viaTrabajo": "Trabajo",
     "grado": {
-      "fecha": "2024 – 2026",
+      "fecha": "oct 2024 – may 2026",
       "titulo": "Grado en Business Management",
       "texto": "Título de London Metropolitan University."
     },
-    "viaEstudios": "Estudios",
     "erasmus": {
       "fecha": "sep 2025 – feb 2026",
       "titulo": "Erasmus en Londres",
@@ -67,6 +80,7 @@
       "texto": "Preparo licitaciones para clientes de logística: análisis de requisitos, apoyo en precios y propuestas comerciales. Automatizo reporting y tareas con Power Platform, Power Query y Excel."
     },
     "master": {
+      "fecha": "sep 2026 – jul 2027",
       "titulo": "Máster en Data Analytics for Business",
       "texto": "Itinerario de Business Intelligence."
     },
@@ -112,7 +126,7 @@
     "dia": {
       "titulo": "Mi día a día",
       "texto1": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.",
-      "texto2": "Desde 2024 compagino trabajo y estudios, con un Erasmus en medio."
+      "texto2": "Desde 2023 compagino trabajo y estudios, con un Erasmus en medio."
     },
     "master": {
       "titulo": "Qué hago en el máster",
@@ -165,8 +179,20 @@
       "todos": "pipeline, app y web",
       "appWeb": "app y web"
     },
-    "git": "Git y GitHub",
-    "certificacion": "Certificación"
+    "git": "Git y GitHub"
+  },
+  "certificaciones": {
+    "titulo": "Certificaciones",
+    "claude": {
+      "fecha": "dic 2026"
+    },
+    "sql": {
+      "fecha": "nov 2026"
+    },
+    "cambridge": {
+      "nota": "177, nivel B2; C1 en comprensión y expresión oral",
+      "fecha": "jul 2025"
+    }
   },
   "contacto": {
     "titulo": "¿Hablamos?",

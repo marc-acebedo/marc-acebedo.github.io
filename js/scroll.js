@@ -58,25 +58,26 @@ function dibujarVias() {
     return y;
   });
 
-  const trabajo = pos['dsv-ventas'].x;
-  const estudios = pos.grado.x;
+  const trabajo = pos.mediamarkt.x;
+  const estudios = pos.cfgm.x;
   const y = (nombre) => pos[nombre].y;
-  // Curva en S de una vía a otra, entre dos alturas
-  const cruce = (x1, y1, x2, y2) => {
+  // Curva en S de una vía a la otra que llega a la altura y2, sin pasar del hito anterior
+  const cruce = (x1, x2, anterior, y2) => {
+    const y1 = y2 - Math.min(110, (y2 - y(anterior)) * 0.6);
     const medio = (y1 + y2) / 2;
-    return `C ${x1} ${medio}, ${x2} ${medio}, ${x2} ${y2}`;
+    return `${y1} C ${x1} ${medio}, ${x2} ${medio}, ${x2} ${y2}`;
   };
-  const largoCruce = Math.min(110, (y('grado') - y('dsv-ventas')) * 0.6);
-  const salida = y('grado') - largoCruce;
   const llegada = y('siguiente') - 14; // se para justo encima del último punto
-  const vuelta = llegada - largoCruce;
 
+  // Estudios baja seguida y al final se une a trabajo. Trabajo sale de ella en
+  // MediaMarkt y lleva puntos en los periodos sin trabajar.
   const dibujo = `
+    <path d="M ${estudios} ${y('cfgm')} V ${cruce(estudios, trabajo, 'master', llegada)}"/>
+    <path d="M ${estudios} ${cruce(estudios, trabajo, 'cfgm', y('mediamarkt'))}"/>
+    <path class="pausa" d="M ${trabajo} ${y('mediamarkt') + 14} V ${y('dsv-ventas') - 14}"/>
     <path d="M ${trabajo} ${y('dsv-ventas')} V ${y('erasmus')}"/>
     <path class="pausa" d="M ${trabajo} ${y('erasmus') + 11} V ${y('dsv-licitaciones') - 14}"/>
-    <path d="M ${trabajo} ${y('dsv-licitaciones')} V ${llegada}"/>
-    <path d="M ${trabajo} ${salida} ${cruce(trabajo, salida, estudios, y('grado'))}
-             V ${vuelta} ${cruce(estudios, vuelta, trabajo, llegada)}"/>`;
+    <path d="M ${trabajo} ${y('dsv-licitaciones')} V ${llegada}"/>`;
   lineas.querySelectorAll('svg').forEach((svg) => { svg.innerHTML = dibujo; });
   pintarRuta();
 }
