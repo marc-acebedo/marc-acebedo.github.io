@@ -218,7 +218,7 @@
             <div class="hito__que">
               <h3 data-i18n="trayectoria.master.titulo">Máster en Data Analytics for Business</h3>
               <p class="hito__lugar">UPF Barcelona School of Management</p>
-              <p data-i18n="trayectoria.master.texto">Itinerario de Business Intelligence.</p>
+              <p data-i18n="trayectoria.master.texto">Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos.</p>
             </div>
           </li>
           <li class="hito hito--siguiente" data-hito="siguiente">
@@ -330,58 +330,76 @@
       </header>
 
       <div class="sobre">
-        <div class="sobre__bloque">
-          <h3 data-i18n="sobreMi.dia.titulo">Mi día a día</h3>
-          <p data-i18n="sobreMi.dia.texto1">Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.</p>
-          <p data-i18n="sobreMi.dia.texto2">Desde 2023 compagino trabajo y estudios, con un Erasmus en medio.</p>
-        </div>
-        <div class="sobre__bloque">
-          <h3 data-i18n="sobreMi.master.titulo">Qué hago en el máster</h3>
-          <p data-i18n="sobreMi.master.texto1">Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos.</p>
-          <p data-i18n="sobreMi.master.texto2">Lo que veo en clase lo practico en mis propios proyectos, como la app.</p>
+        <p class="sobre__entrada" data-i18n="sobreMi.entrada">Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, voy al máster.</p>
+
+        <div class="sobre__fila">
+          <h3 data-i18n="sobreMi.gusta.titulo">Lo que más me gusta</h3>
+          <p data-i18n="sobreMi.gusta.texto">Ver algo que no acaba de funcionar, pensar cómo mejorarlo y ponerme a montarlo. A la primera no suele salir.</p>
         </div>
 
-        <div class="sobre__panel">
+        <!-- Destacado: sin clientes, precios ni capturas de DSV -->
+        <div class="sobre__fila sobre__panel">
+          <h3 data-i18n="sobreMi.ejemplo.titulo">Un ejemplo: la app para cotizar</h3>
+          <div class="sobre__parrafos">
+            <p data-i18n="sobreMi.ejemplo.texto1">En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.</p>
+            <p data-i18n="sobreMi.ejemplo.texto2">Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.</p>
+            <p data-i18n="sobreMi.ejemplo.texto3">Lo difícil fue justo esa conversión: los cálculos salían mal y me tocó rehacerlos.</p>
+            <p class="sobre__cierre" data-i18n="sobreMi.ejemplo.cierre">Hoy la usa el equipo.</p>
+          </div>
+        </div>
+
+        <div class="sobre__fila">
+          <h3 data-i18n="sobreMi.datos.titulo">Por qué los datos</h3>
+          <p data-i18n="sobreMi.datos.texto">Montando herramientas como esa vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster.</p>
+        </div>
+
+        <div class="sobre__fila">
           <h3 data-i18n="sobreMi.trabajando">Cómo soy trabajando</h3>
-          <!-- Cada rasgo con su prueba -->
           <dl class="rasgos">
-          <div>
-            <dt data-i18n="sobreMi.constante.titulo">Constante</dt>
-            <dd data-i18n="sobreMi.constante.texto">Más de dos años compaginando trabajo y estudios.</dd>
-          </div>
-          <div>
-            <dt data-i18n="sobreMi.adapto.titulo">Me adapto</dt>
-            <dd data-i18n="sobreMi.adapto.texto">Cambié de puesto en DSV y viví cinco meses en Londres.</dd>
-          </div>
-          <div>
-            <dt data-i18n="sobreMi.hablo.titulo">Hablo con todo el mundo</dt>
-            <dd data-i18n="sobreMi.hablo.texto">En las licitaciones trabajo con varios equipos: ventas, operaciones y precios.</dd>
-          </div>
-          </dl>
-          <dl class="rasgos rasgos--ideas">
-          <div>
-            <dt data-i18n="sobreMi.pregunta.titulo">Primero la pregunta</dt>
-            <dd data-i18n="sobreMi.pregunta.texto">Quiero saber qué decisión van a ayudar a tomar los datos.</dd>
-          </div>
-          <div>
-            <dt data-i18n="sobreMi.automatizo.titulo">Automatizo lo repetitivo</dt>
-            <dd data-i18n="sobreMi.automatizo.texto">Con Power Automate en DSV; con Apps Script y Python en mis proyectos.</dd>
-          </div>
-          <div>
-            <dt data-i18n="sobreMi.limites.titulo">Digo los límites</dt>
-            <dd data-i18n="sobreMi.limites.texto">De dónde salen los datos y qué no se puede concluir.</dd>
-          </div>
-          <div>
-            <dt data-i18n="sobreMi.ia.titulo">Uso la IA y la reviso</dt>
-            <dd data-i18n="sobreMi.ia.texto">Trabajo con Claude Code y Gemini, y compruebo lo que hacen.</dd>
-          </div>
+            <div>
+              <dt data-i18n="sobreMi.equipo.titulo">En equipo</dt>
+              <dd data-i18n="sobreMi.equipo.texto">Si alguien del equipo necesita una mano, se la echo.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.bien.titulo">Se me da bien</dt>
+              <dd data-i18n="sobreMi.bien.texto">Hablar en público y SQL.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.cuesta.titulo">Me cuesta más</dt>
+              <dd data-i18n="sobreMi.cuesta.texto">Python. Lo estoy reforzando en el máster y con mi app de ejercicios.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.aprendo.titulo">Cómo aprendo</dt>
+              <dd data-i18n="sobreMi.aprendo.texto">Primero, que alguien me lo enseñe, en vídeo o en persona. Después practico hasta que me sale con fluidez.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.ia.titulo">Con la IA</dt>
+              <dd data-i18n="sobreMi.ia.texto">Trabajo con Claude Code y Gemini, y compruebo lo que hacen.</dd>
+            </div>
           </dl>
         </div>
 
-        <div class="sobre__bloque sobre__fuera">
+        <div class="sobre__fila">
+          <h3 data-i18n="sobreMi.veo.titulo">Dónde me veo</h3>
+          <p data-i18n="sobreMi.veo.texto">En una empresa grande o internacional, con varios equipos y gente de la que aprender. Primero quiero una base sólida en SQL, Python y Power BI; después, especializarme.</p>
+        </div>
+
+        <div class="sobre__fila">
           <h3 data-i18n="sobreMi.fuera.titulo">Fuera del trabajo</h3>
-          <p data-i18n="sobreMi.fuera.texto1">Pádel, senderismo y cocinar.</p>
-          <p data-i18n="sobreMi.fuera.texto2">Los cuchillos japoneses: me gusta la artesanía y el afilado.</p>
+          <dl class="rasgos">
+            <div>
+              <dt data-i18n="sobreMi.padel.titulo">Pádel</dt>
+              <dd data-i18n="sobreMi.padel.texto">Juego desde pequeño, a temporadas. Partidos con amigos y alguna americana. Prefiero la izquierda, pero me adapto.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.senderismo.titulo">Senderismo</dt>
+              <dd data-i18n="sobreMi.senderismo.texto">Cuando hace bueno, mi pareja y yo buscamos una ruta de varias horas para el finde.</dd>
+            </div>
+            <div>
+              <dt data-i18n="sobreMi.cocina.titulo">Cocina</dt>
+              <dd data-i18n="sobreMi.cocina.texto">Sobre todo repostería. Sigo muchas recetas y creo que me quedan bien.</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>

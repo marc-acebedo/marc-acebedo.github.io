@@ -82,7 +82,7 @@
     "master": {
       "fecha": "sep 2026 – jul 2027",
       "titulo": "Máster en Data Analytics for Business",
-      "texto": "Itinerario de Business Intelligence."
+      "texto": "Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos."
     },
     "siguiente": {
       "titulo": "Lo siguiente: trabajar con datos",
@@ -123,49 +123,61 @@
   },
   "sobreMi": {
     "titulo": "Sobre mí",
-    "dia": {
-      "titulo": "Mi día a día",
-      "texto1": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, el máster.",
-      "texto2": "Desde 2023 compagino trabajo y estudios, con un Erasmus en medio."
+    "entrada": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, voy al máster.",
+    "gusta": {
+      "titulo": "Lo que más me gusta",
+      "texto": "Ver algo que no acaba de funcionar, pensar cómo mejorarlo y ponerme a montarlo. A la primera no suele salir."
     },
-    "master": {
-      "titulo": "Qué hago en el máster",
-      "texto1": "Itinerario de Business Intelligence: SQL (PostgreSQL), Python con pandas, análisis exploratorio, Power BI y diseño de bases de datos.",
-      "texto2": "Lo que veo en clase lo practico en mis propios proyectos, como la app."
+    "ejemplo": {
+      "titulo": "Un ejemplo: la app para cotizar",
+      "texto1": "En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.",
+      "texto2": "Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.",
+      "texto3": "Lo difícil fue justo esa conversión: los cálculos salían mal y me tocó rehacerlos.",
+      "cierre": "Hoy la usa el equipo."
+    },
+    "datos": {
+      "titulo": "Por qué los datos",
+      "texto": "Montando herramientas como esa vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster."
     },
     "trabajando": "Cómo soy trabajando",
-    "constante": {
-      "titulo": "Constante",
-      "texto": "Más de dos años compaginando trabajo y estudios."
+    "equipo": {
+      "titulo": "En equipo",
+      "texto": "Si alguien del equipo necesita una mano, se la echo."
     },
-    "adapto": {
-      "titulo": "Me adapto",
-      "texto": "Cambié de puesto en DSV y viví cinco meses en Londres."
+    "bien": {
+      "titulo": "Se me da bien",
+      "texto": "Hablar en público y SQL."
     },
-    "hablo": {
-      "titulo": "Hablo con todo el mundo",
-      "texto": "En las licitaciones trabajo con varios equipos: ventas, operaciones y precios."
+    "cuesta": {
+      "titulo": "Me cuesta más",
+      "texto": "Python. Lo estoy reforzando en el máster y con mi app de ejercicios."
     },
-    "pregunta": {
-      "titulo": "Primero la pregunta",
-      "texto": "Quiero saber qué decisión van a ayudar a tomar los datos."
-    },
-    "automatizo": {
-      "titulo": "Automatizo lo repetitivo",
-      "texto": "Con Power Automate en DSV; con Apps Script y Python en mis proyectos."
-    },
-    "limites": {
-      "titulo": "Digo los límites",
-      "texto": "De dónde salen los datos y qué no se puede concluir."
+    "aprendo": {
+      "titulo": "Cómo aprendo",
+      "texto": "Primero, que alguien me lo enseñe, en vídeo o en persona. Después practico hasta que me sale con fluidez."
     },
     "ia": {
-      "titulo": "Uso la IA y la reviso",
+      "titulo": "Con la IA",
       "texto": "Trabajo con Claude Code y Gemini, y compruebo lo que hacen."
     },
+    "veo": {
+      "titulo": "Dónde me veo",
+      "texto": "En una empresa grande o internacional, con varios equipos y gente de la que aprender. Primero quiero una base sólida en SQL, Python y Power BI; después, especializarme."
+    },
     "fuera": {
-      "titulo": "Fuera del trabajo",
-      "texto1": "Pádel, senderismo y cocinar.",
-      "texto2": "Los cuchillos japoneses: me gusta la artesanía y el afilado."
+      "titulo": "Fuera del trabajo"
+    },
+    "padel": {
+      "titulo": "Pádel",
+      "texto": "Juego desde pequeño, a temporadas. Partidos con amigos y alguna americana. Prefiero la izquierda, pero me adapto."
+    },
+    "senderismo": {
+      "titulo": "Senderismo",
+      "texto": "Cuando hace bueno, mi pareja y yo buscamos una ruta de varias horas para el finde."
+    },
+    "cocina": {
+      "titulo": "Cocina",
+      "texto": "Sobre todo repostería. Sigo muchas recetas y creo que me quedan bien."
     }
   },
   "herramientas": {
