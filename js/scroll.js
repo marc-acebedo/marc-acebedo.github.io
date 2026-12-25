@@ -164,7 +164,7 @@ function contarCifras(parrafo) {
 }
 
 if (conMovimiento) {
-  alVer(document.querySelectorAll('.proyecto'), 12, (el) => el.classList.add('visto'));
+  alVer(document.querySelectorAll('.proyecto, .pasos'), 12, (el) => el.classList.add('visto'));
   alVer(document.querySelectorAll('.proyecto__clave'), 15, contarCifras);
   alVer(document.querySelectorAll('.grafico'), 25, (grafico) => {
     grafico.classList.add('visto');

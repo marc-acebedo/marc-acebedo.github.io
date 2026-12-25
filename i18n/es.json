@@ -8,7 +8,8 @@
       "archivo": "assets/CV_Marc_Acebedo_ES_web.pdf",
       "nombre": "CV_Marc_Acebedo_ES.pdf"
     },
-    "descargarCv": "Descargar CV"
+    "descargarCv": "Descargar CV",
+    "porciento": " %"
   },
   "barra": {
     "saltar": "Saltar al contenido",
@@ -20,11 +21,10 @@
     "herramientas": "Herramientas",
     "contacto": "Contacto",
     "idioma": "Idioma",
-    "cerrar": "Cerrar",
-    "proximamente": "Disponible próximamente"
+    "cerrar": "Cerrar"
   },
   "hero": {
-    "etiqueta": "Barcelona · Logística y datos",
+    "etiqueta": "Barcelona · SQL, Power BI y Power Platform · 2 proyectos publicados",
     "saludo": "Hola, soy",
     "fotoAlt": "Marc Acebedo, sonriente, con americana azul marino y camisa blanca",
     "frase": "Trabajo en logística y uso los datos para entender cómo funciona un negocio.",
@@ -64,7 +64,7 @@
     },
     "busco": {
       "titulo": "Qué busco",
-      "texto": "Mi primera experiencia en un equipo de datos, en Barcelona."
+      "texto": "Busco prácticas en análisis de datos desde febrero de 2027. Sería mi primera experiencia en un equipo de datos, en Barcelona."
     }
   },
   "ahora": {
@@ -129,9 +129,22 @@
       "pregunta": "¿Qué herramientas piden de verdad las empresas en las ofertas de datos para perfiles junior en Barcelona?",
       "hallazgo": "**SQL, Power BI y Python dominan**: aparecen en el 40–46 % de las ofertas que nombran herramientas. Y SQL pasa del **29 %** en prácticas al **75 %** en puestos mid/senior.",
       "grafico": "Porcentaje de ofertas que piden cada herramienta, entre las que nombran alguna",
+      "nivel": {
+        "titulo": "Nivel de la oferta",
+        "todas": "Todas",
+        "practicas": "Prácticas",
+        "junior": "Junior o sin indicar",
+        "senior": "Mid/senior"
+      },
+      "base": {
+        "todas": "Base: 95 ofertas que nombran herramientas",
+        "practicas": "Base: 34 ofertas de prácticas, una muestra pequeña",
+        "junior": "Base: 45 ofertas junior o sin nivel indicado, una muestra pequeña",
+        "senior": "Base: solo 16 ofertas mid/senior, tómalo con cautela"
+      },
       "datos": "261 ofertas · 184 empresas · 12 nov – 21 dic 2026",
       "hice1": "Un pipeline automático en Google Apps Script que recoge ofertas cada día (alertas de empleo y una API de búsqueda) y elimina duplicados.",
-      "hice2": "Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación, y las puntúo con reglas propias.",
+      "hice2": "Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación. Después puntúo cada oferta con reglas propias.",
       "hice3": "Los resultados van a Google Sheets y a un dashboard publicado.",
       "limites": "Son seis semanas de ofertas y solo 95 nombran herramientas: es una foto del momento, no una tendencia.",
       "verDemo": "Ver dashboard"
@@ -146,6 +159,11 @@
       "titulo": "Una app para practicar SQL y Python con corrección automática",
       "pregunta": "¿Cómo practicar el temario del máster con ejercicios que te corrijan al momento y te expliquen el error?",
       "resultado": "**50 temas y 584 ejercicios**, en español e inglés, con unas **5.100 pruebas automáticas** que comprueban que cada ejercicio se corrige bien, probadas en Chrome, Firefox y Safari.",
+      "captura": {
+        "archivo": "assets/app-es.webp",
+        "alt": "Ejercicio de la app sobre pedidos que salen tarde del almacén: la consulta SQL usa >= 20 en lugar de > 20 y la app avisa de que la columna no tiene los datos esperados y compara los dos resultados fila a fila",
+        "pie": "Un ejercicio de pedidos lentos: la app dice qué falla y enseña las filas que no cuadran."
+      },
       "limites": "La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.",
       "hice1": "Una web que ejecuta PostgreSQL y Python directamente en el navegador, sin instalar nada.",
       "hice2": "Temas con explicaciones cortas, ejercicios de escribir código desde cero y una corrección que compara tu resultado con el esperado.",
@@ -163,6 +181,12 @@
     },
     "ejemplo": {
       "titulo": "Un ejemplo: la app para cotizar",
+      "paso1": "Varios Excel de costes",
+      "paso1Nota": "en bruto, según la modalidad",
+      "paso2": "La app hace los cálculos",
+      "paso2Nota": "con Power Apps, Power Automate y macros",
+      "paso3": "El formato que piden",
+      "paso3Nota": "distinto en cada licitación",
       "texto1": "En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.",
       "texto2": "Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.",
       "texto3": "Lo difícil fue justo esa conversión: los cálculos salían mal y me tocó rehacerlos.",
@@ -182,8 +206,8 @@
       "texto": "Hablar en público y SQL."
     },
     "cuesta": {
-      "titulo": "Me cuesta más",
-      "texto": "Python. Lo estoy reforzando en el máster y con mi app de ejercicios."
+      "titulo": "Estoy reforzando",
+      "texto": "Python, en el máster y con mi app de ejercicios."
     },
     "aprendo": {
       "titulo": "Cómo aprendo",
@@ -241,7 +265,7 @@
   },
   "contacto": {
     "titulo": "¿Hablamos?",
-    "texto": "Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027.",
+    "texto": "Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027. Con convenio de prácticas de la UPF Barcelona School of Management.",
     "copiar": "Copiar correo",
     "copiado": "Correo copiado",
     "copiarAMano": "No se ha podido copiar: selecciona el correo de arriba."

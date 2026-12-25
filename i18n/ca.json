@@ -1,0 +1,273 @@
+{
+  "pagina": {
+    "titulo": "Marc Acebedo | Anàlisi de dades a Barcelona",
+    "descripcion": "Treballo en logística i faig servir les dades per entendre com funciona un negoci."
+  },
+  "comun": {
+    "cv": {
+      "archivo": "assets/CV_Marc_Acebedo_ES_web.pdf",
+      "nombre": "CV_Marc_Acebedo_ES.pdf"
+    },
+    "descargarCv": "Descarregar CV",
+    "porciento": " %"
+  },
+  "barra": {
+    "saltar": "Saltar al contingut",
+    "menu": "Menú",
+    "secciones": "Seccions",
+    "trayectoria": "Trajectòria",
+    "proyectos": "Projectes",
+    "sobreMi": "Sobre mi",
+    "herramientas": "Eines",
+    "contacto": "Contacte",
+    "idioma": "Idioma",
+    "cerrar": "Tancar"
+  },
+  "hero": {
+    "etiqueta": "Barcelona · SQL, Power BI i Power Platform · 2 projectes publicats",
+    "saludo": "Hola, soc",
+    "fotoAlt": "Marc Acebedo, somrient, amb americana blau marí i camisa blanca",
+    "frase": "Treballo en logística i faig servir les dades per entendre com funciona un negoci.",
+    "parrafo": "Preparo licitacions a DSV i estudio el Màster en Data Analytics for Business a la UPF Barcelona School of Management. En els meus projectes segueixo el mateix camí: plantejar-me una pregunta, buscar les dades, automatitzar el que és repetitiu i explicar què en surt, amb els seus límits.",
+    "verProyectos": "Veure projectes",
+    "datos": "Dades ràpides",
+    "ingles": "Anglès B2 (C1 oral)",
+    "lenguas": "Castellà i català natius"
+  },
+  "cifras": {
+    "titulo": "En xifres",
+    "proyectos": "projectes publicats",
+    "ofertas": "ofertes analitzades",
+    "ejercicios": "exercicis",
+    "desde": "Des del",
+    "dsv": "a DSV"
+  },
+  "resumen": {
+    "titulo": "Resum en 30 segons",
+    "corto": "Resum en 30 s",
+    "soy": {
+      "titulo": "Qui soc",
+      "texto": "Marc Acebedo. Treballo en logística i estudio el Màster en Data Analytics for Business (UPF-BSM)."
+    },
+    "dsv": {
+      "titulo": "A DSV",
+      "texto": "Preparo licitacions i munto eines per a l'equip, com una app que adapta els costos al format que demana cadascuna."
+    },
+    "datos": {
+      "titulo": "Amb dades sé",
+      "texto": "Netejar-les i analitzar-les amb Excel, Power Query i SQL, i automatitzar tasques amb Power Automate i Apps Script. Amb Python i Power BI continuo aprenent al màster."
+    },
+    "proyectos": {
+      "titulo": "Els meus projectes",
+      "ofertas": "Radar d'ofertes de dades",
+      "app": "App per practicar SQL i Python"
+    },
+    "busco": {
+      "titulo": "Què busco",
+      "texto": "Busco pràctiques en anàlisi de dades a partir del febrer de 2027. Seria la meva primera experiència en un equip de dades, a Barcelona."
+    }
+  },
+  "ahora": {
+    "titulo": "Ara mateix",
+    "estudio": "Estudio",
+    "estudioTexto": "Màster en Data Analytics for Business (UPF-BSM)",
+    "publico": "Acabo de publicar",
+    "publicoTexto": "una app per practicar SQL i Python, en castellà i anglès",
+    "preparo": "Preparo",
+    "preparoTexto": "una anàlisi amb dades del Banc Mundial sobre la logística a Espanya"
+  },
+  "trayectoria": {
+    "titulo": "Trajectòria",
+    "viaTrabajo": "Feina",
+    "viaEstudios": "Estudis",
+    "cfgm": {
+      "fecha": "set 2020 – juny 2022",
+      "titulo": "CFGM Activitats Comercials"
+    },
+    "mediamarkt": {
+      "fecha": "abr 2022 – jul 2022",
+      "titulo": "Pràctiques de dependent",
+      "texto": "Atenció al client a informàtica i videojocs, reposició i control d'estoc."
+    },
+    "cfgs": {
+      "fecha": "set 2022 – maig 2024",
+      "titulo": "CFGS Comerç Internacional"
+    },
+    "ventas": {
+      "fecha": "nov 2023 – set 2025",
+      "texto": "Gestió de la base de dades del CRM (Microsoft Dynamics), anàlisi de requisits de licitacions i eines d'Excel per a l'equip."
+    },
+    "grado": {
+      "fecha": "oct 2024 – maig 2026",
+      "titulo": "Grau en Business Management",
+      "texto": "Títol de London Metropolitan University."
+    },
+    "erasmus": {
+      "fecha": "set 2025 – febr 2026",
+      "titulo": "Erasmus a Londres",
+      "texto": "Intercanvi de 5 mesos durant el grau."
+    },
+    "licitaciones": {
+      "fecha": "febr 2026 – actualitat",
+      "lugar": "DSV (logística), Rubí",
+      "texto": "Preparo licitacions per a clients de logística: anàlisi de requisits, suport en preus i propostes comercials. Automatitzo reporting i tasques amb Power Platform, Power Query i Excel. També recopilo, netejo i estructuro dades de costos i operatives."
+    },
+    "master": {
+      "fecha": "set 2026 – jul 2027",
+      "titulo": "Màster en Data Analytics for Business",
+      "texto": "Itinerari de Business Intelligence: SQL (PostgreSQL), Python amb pandas, anàlisi exploratòria, Power BI i disseny de bases de dades."
+    },
+    "siguiente": {
+      "titulo": "El següent pas: treballar amb dades",
+      "texto": "Busco la meva primera experiència en un equip de dades."
+    }
+  },
+  "proyectos": {
+    "titulo": "Projectes",
+    "ofertas": {
+      "titulo": "Què demanen les empreses a les ofertes de dades junior de Barcelona",
+      "pregunta": "Quines eines demanen de debò les empreses a les ofertes de dades per a perfils junior a Barcelona?",
+      "hallazgo": "**SQL, Power BI i Python dominen**: apareixen en el 40–46 % de les ofertes que esmenten eines. I SQL passa del **29 %** a les pràctiques al **75 %** als llocs mid/senior.",
+      "grafico": "Percentatge d'ofertes que demanen cada eina, entre les que n'esmenten alguna",
+      "nivel": {
+        "titulo": "Nivell de l'oferta",
+        "todas": "Totes",
+        "practicas": "Pràctiques",
+        "junior": "Junior o sense indicar",
+        "senior": "Mid/senior"
+      },
+      "base": {
+        "todas": "Base: 95 ofertes que esmenten eines",
+        "practicas": "Base: 34 ofertes de pràctiques, una mostra petita",
+        "junior": "Base: 45 ofertes junior o sense nivell indicat, una mostra petita",
+        "senior": "Base: només 16 ofertes mid/senior, interpreta-ho amb prudència"
+      },
+      "datos": "261 ofertes · 184 empreses · 12 nov – 21 des 2026",
+      "hice1": "Un pipeline automàtic a Google Apps Script que recull ofertes cada dia (alertes de feina i una API de cerca) i elimina duplicats.",
+      "hice2": "Faig servir l'API de Gemini per extreure de cada oferta les eines, el nivell i la ubicació. Després puntuo cada oferta amb regles pròpies.",
+      "hice3": "Els resultats van a Google Sheets i a un dashboard publicat.",
+      "limites": "Són sis setmanes d'ofertes i només 95 esmenten eines: és una foto del moment, no una tendència.",
+      "verDemo": "Veure dashboard"
+    },
+    "publicado": "Publicat",
+    "hallazgo": "Troballa",
+    "queHice": "Què vaig fer",
+    "limites": "Límits",
+    "herramientas": "Eines",
+    "verCodigo": "Veure codi",
+    "app": {
+      "titulo": "Una app per practicar SQL i Python amb correcció automàtica",
+      "pregunta": "Com es pot practicar el temari del màster amb exercicis que et corregeixin a l'instant i t'expliquin l'error?",
+      "resultado": "**50 temes i 584 exercicis**, en castellà i anglès, amb unes **5.100 proves automàtiques** que comproven que cada exercici es corregeix bé, provades a Chrome, Firefox i Safari.",
+      "captura": {
+        "archivo": "assets/app-es.webp",
+        "alt": "Exercici de l'app sobre comandes que surten tard del magatzem: la consulta SQL fa servir >= 20 en lloc de > 20 i l'app avisa que la columna no té les dades esperades i compara els dos resultats fila a fila",
+        "pie": "Un exercici de comandes lentes: l'app diu què falla i ensenya les files que no quadren."
+      },
+      "limites": "L'he construïda amb Claude Code. Jo decideixo el contingut, l'estructura i la revisió; bona part del codi l'escriu la IA.",
+      "hice1": "Una web que executa PostgreSQL i Python directament al navegador, sense instal·lar res.",
+      "hice2": "Temes amb explicacions curtes, exercicis d'escriure codi des de zero i una correcció que compara el teu resultat amb l'esperat.",
+      "hice3": "Progrés desat i repàs del que et va costar.",
+      "verDemo": "Provar l'app"
+    },
+    "resultado": "Resultat"
+  },
+  "sobreMi": {
+    "titulo": "Sobre mi",
+    "entrada": "Al matí preparo licitacions a DSV; a la tarda, de dilluns a dijous, vaig al màster.",
+    "gusta": {
+      "titulo": "El que més m'agrada",
+      "texto": "Veure alguna cosa que no acaba de funcionar, pensar com millorar-la i posar-me a muntar-la. A la primera no sol sortir."
+    },
+    "ejemplo": {
+      "titulo": "Un exemple: l'app per cotitzar",
+      "paso1": "Diversos Excel de costos",
+      "paso1Nota": "en brut, segons la modalitat",
+      "paso2": "L'app fa els càlculs",
+      "paso2Nota": "amb Power Apps, Power Automate i macros",
+      "paso3": "El format que demanen",
+      "paso3Nota": "diferent a cada licitació",
+      "texto1": "A DSV tenim els costos en diversos Excel, segons la modalitat, i cada licitació demana els preus en un format diferent. Calia pensar cada vegada com encaixar una cosa amb l'altra.",
+      "texto2": "Vaig muntar una app amb Power Apps, Power Automate, Excel i macros. Agafa els Excel en brut, fa els càlculs i els adapta al format que demanen.",
+      "texto3": "El més difícil va ser justament aquesta conversió: els càlculs sortien malament i els vaig haver de refer.",
+      "cierre": "Avui la fa servir l'equip."
+    },
+    "datos": {
+      "titulo": "Per què les dades",
+      "texto": "Muntant eines com aquesta vaig veure que el que m'agradava era el que hi ha a dins: revisar les dades, trobar què falla i buscar-hi solució. M'hi vull dedicar amb eines millors, com SQL i Python. Per això faig el màster."
+    },
+    "trabajando": "Com soc treballant",
+    "equipo": {
+      "titulo": "En equip",
+      "texto": "Si algú de l'equip necessita un cop de mà, l'hi dono."
+    },
+    "bien": {
+      "titulo": "Em surt bé",
+      "texto": "Parlar en públic i SQL."
+    },
+    "cuesta": {
+      "titulo": "Estic reforçant",
+      "texto": "Python, al màster i amb la meva app d'exercicis."
+    },
+    "aprendo": {
+      "titulo": "Com aprenc",
+      "texto": "Primer, que algú m'ho ensenyi, en vídeo o en persona. Després practico fins que em surt amb fluïdesa."
+    },
+    "ia": {
+      "titulo": "Amb la IA",
+      "texto": "Treballo amb Claude Code i Gemini, i comprovo el que fan."
+    },
+    "veo": {
+      "titulo": "On em veig",
+      "texto": "En una empresa gran o internacional, amb diversos equips i gent de qui aprendre. Primer vull una base sòlida en SQL, Python i Power BI; després, especialitzar-me."
+    },
+    "fuera": {
+      "titulo": "Fora de la feina"
+    },
+    "padel": {
+      "titulo": "Pàdel",
+      "texto": "Hi jugo des de petit, a temporades. Partits amb amics i alguna americana. Prefereixo l'esquerra, però m'adapto."
+    },
+    "senderismo": {
+      "titulo": "Senderisme",
+      "texto": "Quan fa bon temps, la meva parella i jo busquem una ruta de diverses hores per al cap de setmana."
+    },
+    "cocina": {
+      "titulo": "Cuina",
+      "texto": "Sobretot rebosteria. Segueixo moltes receptes i crec que em queden bé."
+    }
+  },
+  "herramientas": {
+    "titulo": "Eines",
+    "trabajo": "Faig servir a la feina",
+    "aprendiendo": "Aprenent al màster i als meus projectes",
+    "donde": {
+      "masterApp": "màster i app",
+      "master": "màster",
+      "pipeline": "pipeline",
+      "todos": "pipeline, app i web",
+      "appWeb": "app i web"
+    },
+    "git": "Git i GitHub"
+  },
+  "certificaciones": {
+    "titulo": "Certificacions",
+    "claude": {
+      "fecha": "des 2026"
+    },
+    "sql": {
+      "fecha": "nov 2026"
+    },
+    "cambridge": {
+      "nota": "177, nivell B2; C1 en comprensió i expressió oral",
+      "fecha": "jul 2025"
+    }
+  },
+  "contacto": {
+    "titulo": "En parlem?",
+    "texto": "Si el teu equip treballa amb dades, m'encantarà saber com. Busco pràctiques en anàlisi de dades a Barcelona, amb incorporació al febrer de 2027. Amb conveni de pràctiques de la UPF Barcelona School of Management.",
+    "copiar": "Copiar correu",
+    "copiado": "Correu copiat",
+    "copiarAMano": "No s'ha pogut copiar: selecciona el correu de dalt."
+  }
+}

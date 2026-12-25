@@ -1,4 +1,4 @@
-/* Interfaz: menú del móvil, resumen, fotos ampliadas y botón "Copiar correo". */
+/* Interfaz: menú del móvil, resumen, captura ampliada y botón "Copiar correo". */
 
 // ---------- Menú del móvil ----------
 const botonMenu = document.getElementById('boton-menu');
@@ -25,8 +25,15 @@ document.addEventListener('click', (evento) => {
   if (menuAbierto() && !evento.target.closest('#barra')) abrirMenu(false);
 });
 
+// Al cambiar de idioma con el menú abierto, el botón debe seguir diciendo "Cerrar",
+// y el aviso de "Correo copiado" se borra porque estaba en el idioma anterior
+document.addEventListener('idioma', () => {
+  if (menuAbierto()) botonMenu.textContent = texto('barra.cerrar');
+  aviso.textContent = '';
+});
+
 // ---------- Resumen en 30 segundos ----------
-// Igual que el visor de fotos: <dialog> se encarga de Esc, del tabulador y de devolver el foco
+// <dialog> se encarga de Esc, del tabulador y de devolver el foco
 const resumen = document.getElementById('resumen');
 
 document.querySelectorAll('[data-resumen]').forEach((boton) => {
@@ -48,21 +55,21 @@ resumen.addEventListener('click', (evento) => {
   if (fuera || evento.target.closest('[data-cerrar]')) resumen.close();
 });
 
-// ---------- Fotos ampliadas ----------
+// ---------- Captura ampliada ----------
 // <dialog> ya trae lo difícil: Esc cierra, el tabulador no se sale y el foco vuelve a la miniatura
 const visor = document.getElementById('visor');
-const fotoVisor = visor.querySelector('img');
+const imagenVisor = visor.querySelector('img');
 
 document.querySelectorAll('[data-ampliar]').forEach((miniatura) => {
   miniatura.addEventListener('click', (evento) => {
-    evento.preventDefault(); // sin JavaScript, el enlace abre la foto tal cual
-    fotoVisor.src = miniatura.href;
-    fotoVisor.alt = miniatura.querySelector('img').alt;
+    evento.preventDefault(); // sin JavaScript, el enlace abre la imagen tal cual
+    imagenVisor.src = miniatura.href;
+    imagenVisor.alt = miniatura.querySelector('img').alt;
     visor.showModal();
   });
 });
 visor.addEventListener('click', (evento) => {
-  if (evento.target !== fotoVisor) visor.close(); // fuera de la foto o en "Cerrar"
+  if (evento.target !== imagenVisor) visor.close(); // fuera de la imagen o en "Cerrar"
 });
 
 // ---------- Copiar correo ----------

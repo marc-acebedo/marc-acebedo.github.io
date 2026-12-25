@@ -193,7 +193,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .cifras dt { color: var(--texto-2); font-size: .9375rem; line-height: 1.4; }
 .cifras dd { font: 600 clamp(2.25rem, 4.6vw, 3.5rem)/1.1 var(--mono); letter-spacing: -.04em; white-space: nowrap; }
 .cifras dd { word-spacing: -.35em; } /* el espacio de la mono es muy ancho */
-.cifras dd span { font: 500 .9375rem/1 var(--sans); letter-spacing: 0; color: var(--texto-2); }
+.cifras dd span { font: 500 .9375rem/1 var(--sans); letter-spacing: 0; word-spacing: 0; color: var(--texto-2); }
 @media (min-width: 700px) { .cifras { grid-template-columns: repeat(4, auto); justify-content: space-between; } }
 
 .ahora { margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.75rem; border-top: 1px solid var(--linea); }
@@ -209,8 +209,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (max-width: 479px) {
   /* Los dos primeros botones, en una fila; el resumen, debajo a todo el ancho */
-  .hero .botones { gap: .5rem; }
-  .hero .boton { flex: 1 1 auto; padding-inline: .7rem; }
+  .hero .botones { gap: .4rem; }
+  .hero .boton { flex: 1 1 auto; gap: .35rem; padding-inline: .45rem; }
 }
 @media (min-width: 900px) {
   .hero__principal { grid-template-columns: 1fr clamp(16rem, 27vw, 22rem); column-gap: 4rem; }
@@ -277,11 +277,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border: 3px solid var(--acento); opacity: 0;
 }
 
-/* Miniatura de un hito y su versión ampliada */
-.hito__foto { display: block; width: 6rem; margin-top: 1rem; border-radius: 12px; border: 1px solid var(--linea); overflow: hidden; transition: border-color .15s; }
-.hito__foto:hover { border-color: var(--texto-2); }
-.hito__foto:focus-visible { border-radius: 12px; }
-.hito__foto img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+/* Captura ampliada */
 .visor { margin: auto; padding: 0; overflow: visible; border: 0; background: none; color: var(--texto); max-width: none; max-height: none; }
 .visor::backdrop { background: rgb(18 22 32 / .88); }
 .visor img { display: block; max-width: min(92vw, 60rem); max-height: 80vh; border-radius: 12px; }
@@ -312,10 +308,6 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .hito--siguiente { padding: 3.25rem 0 0; text-align: center; }
   .hito--siguiente .hito__punto { top: .875rem; }
   .hito--siguiente .hito__que > p:last-child { margin-inline: auto; }
-}
-@media (min-width: 1100px) {
-  .hito:has(.hito__foto) { display: grid; grid-template: auto 1fr / 1fr auto; column-gap: 2rem; }
-  .hito__foto { grid-area: 1 / 2 / span 2; align-self: start; width: 7.5rem; margin-top: .3rem; }
 }
 
 /* ---------- 02 Proyectos ---------- */
@@ -359,13 +351,34 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .grafico dl { display: grid; gap: .6rem; }
 .grafico dl > div { display: grid; grid-template-columns: 5rem 1fr; align-items: center; }
 .grafico dt { font-weight: 600; }
-/* El 50 % llena el ancho disponible; el hueco de 4rem es para la cifra */
+/* La escala llega al 80 %, para que quepa el 75 % de mid/senior; el hueco de 4rem es para la cifra */
 .grafico dd { display: flex; align-items: center; padding-right: 4rem; }
-.barra-dato { flex: none; width: calc(var(--v) * 2%); height: 1.625rem; border-radius: 0 4px 4px 0; background: var(--acento); transform-origin: left; }
-.grafico__resto .barra-dato { background: #66748F; }
+.barra-dato { flex: none; width: calc(var(--v) * 1.25%); height: 1.625rem; border-radius: 0 4px 4px 0; background: var(--acento); transform-origin: left; }
 .grafico__valor { flex: none; padding-left: .6rem; font-weight: 700; white-space: nowrap; }
-.grafico__datos { margin-top: 1rem; color: var(--texto-2); font-size: .9375rem; }
-.num { font-variant-numeric: tabular-nums; }
+.grafico__base { margin-top: 1rem; font-size: .9375rem; font-weight: 500; }
+.grafico__datos { color: var(--texto-2); font-size: .9375rem; }
+.filtro { min-width: 0; margin: 0 0 1.5rem; padding: 0; border: 0; }
+.filtro:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filtro legend { float: left; width: 100%; margin-bottom: .1rem; padding: 0; font-weight: 600; font-size: .9375rem; }
+.filtro label { position: relative; cursor: pointer; }
+.filtro input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.filtro span {
+  display: flex; align-items: center; min-height: 2.75rem; padding: .3rem .85rem;
+  border: 2px solid #4C5978; border-radius: 8px;
+  font-size: .9375rem; font-weight: 600; line-height: 1.2; color: var(--texto-2);
+  transition: border-color .15s, color .15s;
+}
+.filtro label:hover span { border-color: var(--texto-2); color: var(--texto); }
+.filtro input:checked + span { border-color: var(--acento); color: var(--texto); }
+.filtro input:focus-visible + span { outline: 3px solid var(--acento); outline-offset: 3px; }
+
+/* Captura de la app */
+.captura { margin-top: 2rem; }
+.captura a { display: block; overflow: hidden; border: 1px solid #4C5978; border-radius: 12px; transition: border-color .15s; }
+.captura a:hover { border-color: var(--texto-2); }
+.captura a:focus-visible { border-radius: 12px; }
+.captura img { display: block; width: 100%; height: auto; }
+.captura figcaption { margin-top: .75rem; color: var(--texto-2); font-size: .9375rem; line-height: 1.45; }
 
 /* ---------- 03, 04 y 05 ---------- */
 @media (min-width: 900px) {
@@ -390,6 +403,21 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   /* La columna de texto del panel, alineada con las de fuera */
   .sobre__panel { grid-template-columns: calc((100% + 2 * var(--aire) - 4rem) / 3 - var(--aire)) 1fr; }
   .sobre h3 { margin-bottom: 0; }
+}
+
+/* Los tres pasos de la app de DSV, con el mismo dibujo que la línea de tiempo */
+.pasos { display: grid; gap: 1.25rem; margin: 1.5rem 0 2rem; }
+.pasos li { position: relative; padding-left: 2rem; line-height: 1.4; }
+.pasos strong, .pasos span { display: block; }
+.pasos span { color: var(--texto-2); font-size: .9375rem; }
+.pasos li::before {
+  content: ""; position: absolute; left: 0; top: .2em; z-index: 1;
+  width: 1rem; height: 1rem; border: 3px solid var(--acento); border-radius: 50%; background: var(--superficie);
+}
+.pasos li:last-child::before { background: var(--acento); }
+.pasos li:not(:last-child)::after {
+  content: ""; position: absolute; left: calc(.5rem - 1.5px); top: .9em; bottom: -1.6rem;
+  width: 3px; background: var(--acento); transform-origin: top;
 }
 
 /* Herramientas: nombre y, en gris, dónde la uso */
@@ -457,8 +485,11 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 
 /* ---------- Animaciones ----------
    Todo cuelga de .con-movimiento, que el <head> solo pone si el visitante
-   no ha pedido reducir el movimiento. Únicamente se animan transform y opacity. */
+   no ha pedido reducir el movimiento. Solo se animan transform y opacity, salvo
+   el ancho de las barras al filtrar (cuatro elementos y solo al pulsar). */
 .con-movimiento { scroll-behavior: smooth; }
+/* Otro idioma: un instante en blanco en vez de un parpadeo en español (ver <head>) */
+.cargando-idioma body { visibility: hidden; }
 
 .con-movimiento .hero__nombre,
 .con-movimiento .hero__foto,
@@ -468,11 +499,9 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 @keyframes entrar { from { opacity: 0; transform: translateY(16px); } }
 
 .con-movimiento .hito__cuando,
-.con-movimiento .hito__foto,
 .con-movimiento .hito__que { opacity: 0; transform: translateY(14px); transition: opacity .45s, transform .45s cubic-bezier(.2, .7, .2, 1); }
 .con-movimiento .hito__punto { border-color: var(--linea); transition: border-color .25s; }
 .con-movimiento .hito.visto .hito__cuando,
-.con-movimiento .hito.visto .hito__foto,
 .con-movimiento .hito.visto .hito__que { opacity: 1; transform: none; }
 .con-movimiento .hito.visto .hito__punto { border-color: var(--color); }
 .con-movimiento .hito--siguiente.visto .hito__punto::after { animation: latir 2.6s ease-out infinite; }
@@ -481,16 +510,26 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 .con-movimiento .proyecto { opacity: 0; transform: translateY(28px); transition: opacity .55s, transform .55s cubic-bezier(.2, .7, .2, 1); }
 .con-movimiento .proyecto.visto { opacity: 1; transform: none; }
 
-.con-movimiento .barra-dato { transform: scaleX(0); transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.con-movimiento .barra-dato { transform: scaleX(0); transition: transform .9s cubic-bezier(.2, .7, .2, 1), width .35s cubic-bezier(.2, .7, .2, 1); }
 .con-movimiento .grafico.visto .barra-dato { transform: none; }
-.con-movimiento .grafico dl > div:nth-child(2) .barra-dato { transition-delay: .08s; }
-.con-movimiento .grafico dl > div:nth-child(3) .barra-dato { transition-delay: .16s; }
-.con-movimiento .grafico dl > div:nth-child(4) .barra-dato { transition-delay: .24s; }
+.con-movimiento .grafico dl > div:nth-child(2) .barra-dato { transition-delay: .08s, 0s; }
+.con-movimiento .grafico dl > div:nth-child(3) .barra-dato { transition-delay: .16s, 0s; }
+.con-movimiento .grafico dl > div:nth-child(4) .barra-dato { transition-delay: .24s, 0s; }
+
+.con-movimiento .pasos li::after { transform: scaleY(0); transition: transform .5s ease-out; }
+.con-movimiento .pasos li:nth-child(2)::after { transition-delay: .45s; }
+.con-movimiento .pasos.visto li::after { transform: none; }
 
 .con-movimiento .resumen[open], .con-movimiento .resumen[open]::backdrop { animation: aparecer .2s ease-out; }
 @keyframes aparecer { from { opacity: 0; } }
 
 @media print {
   .barra { position: static; }
-  .hito__cuando, .hito__que, .proyecto, .barra-dato { opacity: 1 !important; transform: none !important; }
+  .hito__cuando, .hito__que, .proyecto, .barra-dato, .pasos li::after { opacity: 1 !important; transform: none !important; }
 }
+
+/* ---------- 404.html ---------- */
+.no-encontrada { display: grid; align-content: center; justify-items: start; gap: .5rem; min-height: 100vh; min-height: 100dvh; padding-block: 3rem; }
+.no-encontrada h1 { margin-bottom: 1rem; font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 900; letter-spacing: -.03em; }
+.no-encontrada p { color: var(--texto-2); }
+.no-encontrada .boton { margin-top: 1.5rem; }

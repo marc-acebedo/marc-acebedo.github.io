@@ -1,0 +1,273 @@
+{
+  "pagina": {
+    "titulo": "Marc Acebedo | Data analysis in Barcelona",
+    "descripcion": "I work in logistics, and I use data to understand how a business works."
+  },
+  "comun": {
+    "cv": {
+      "archivo": "assets/CV_Marc_Acebedo_EN_web.pdf",
+      "nombre": "CV_Marc_Acebedo_EN.pdf"
+    },
+    "descargarCv": "Download CV",
+    "porciento": "%"
+  },
+  "barra": {
+    "saltar": "Skip to content",
+    "menu": "Menu",
+    "secciones": "Sections",
+    "trayectoria": "Experience",
+    "proyectos": "Projects",
+    "sobreMi": "About me",
+    "herramientas": "Tools",
+    "contacto": "Contact",
+    "idioma": "Language",
+    "cerrar": "Close"
+  },
+  "hero": {
+    "etiqueta": "Barcelona · SQL, Power BI and Power Platform · 2 published projects",
+    "saludo": "Hi, I'm",
+    "fotoAlt": "Marc Acebedo, smiling, wearing a navy blazer and a white shirt",
+    "frase": "I work in logistics, and I use data to understand how a business works.",
+    "parrafo": "I prepare tenders at DSV and I'm doing a Master's in Data Analytics for Business at UPF Barcelona School of Management. My projects all follow the same path: start with a question, find the data, automate the repetitive parts and explain the results, limitations included.",
+    "verProyectos": "See projects",
+    "datos": "Quick facts",
+    "ingles": "English B2 (C1 speaking)",
+    "lenguas": "Native Spanish & Catalan"
+  },
+  "cifras": {
+    "titulo": "In numbers",
+    "proyectos": "published projects",
+    "ofertas": "job postings analysed",
+    "ejercicios": "exercises",
+    "desde": "Since",
+    "dsv": "at DSV"
+  },
+  "resumen": {
+    "titulo": "30-second summary",
+    "corto": "30-sec summary",
+    "soy": {
+      "titulo": "Who I am",
+      "texto": "Marc Acebedo. I work in logistics and I'm doing a Master's in Data Analytics for Business (UPF-BSM)."
+    },
+    "dsv": {
+      "titulo": "At DSV",
+      "texto": "I prepare tenders and build tools for the team, such as an app that adapts our costs to the format each tender asks for."
+    },
+    "datos": {
+      "titulo": "With data I can",
+      "texto": "Clean and analyse it with Excel, Power Query and SQL, and automate tasks with Power Automate and Apps Script. I'm still learning Python and Power BI in my master's."
+    },
+    "proyectos": {
+      "titulo": "My projects",
+      "ofertas": "Data job market radar",
+      "app": "App to practise SQL and Python"
+    },
+    "busco": {
+      "titulo": "Looking for",
+      "texto": "A data analysis internship from February 2027. It would be my first role in a data team, in Barcelona."
+    }
+  },
+  "ahora": {
+    "titulo": "Right now",
+    "estudio": "Studying",
+    "estudioTexto": "Master's in Data Analytics for Business (UPF-BSM)",
+    "publico": "Just launched",
+    "publicoTexto": "an app to practise SQL and Python, in Spanish and English",
+    "preparo": "Preparing",
+    "preparoTexto": "an analysis of logistics in Spain using World Bank data"
+  },
+  "trayectoria": {
+    "titulo": "Experience",
+    "viaTrabajo": "Work",
+    "viaEstudios": "Studies",
+    "cfgm": {
+      "fecha": "Sep 2020 – Jun 2022",
+      "titulo": "Vocational training in Commercial Activities (CFGM)"
+    },
+    "mediamarkt": {
+      "fecha": "Apr 2022 – Jul 2022",
+      "titulo": "Shop assistant internship",
+      "texto": "Customer service in computers and video games, restocking and stock control."
+    },
+    "cfgs": {
+      "fecha": "Sep 2022 – May 2024",
+      "titulo": "Higher vocational training in International Trade (CFGS)"
+    },
+    "ventas": {
+      "fecha": "Nov 2023 – Sep 2025",
+      "texto": "CRM database management (Microsoft Dynamics), tender requirement analysis and Excel tools for the team."
+    },
+    "grado": {
+      "fecha": "Oct 2024 – May 2026",
+      "titulo": "Bachelor's Degree in Business Management",
+      "texto": "Awarded by London Metropolitan University."
+    },
+    "erasmus": {
+      "fecha": "Sep 2025 – Feb 2026",
+      "titulo": "Erasmus in London",
+      "texto": "A 5-month exchange during my degree."
+    },
+    "licitaciones": {
+      "fecha": "Feb 2026 – present",
+      "lugar": "DSV (logistics), Rubí",
+      "texto": "I prepare tenders for logistics clients: requirement analysis, pricing support and commercial proposals. I automate reporting and tasks with Power Platform, Power Query and Excel. I also collect, clean and structure cost and operational data."
+    },
+    "master": {
+      "fecha": "Sep 2026 – Jul 2027",
+      "titulo": "Master's in Data Analytics for Business",
+      "texto": "Business Intelligence track: SQL (PostgreSQL), Python with pandas, exploratory analysis, Power BI and database design."
+    },
+    "siguiente": {
+      "titulo": "Next: working with data",
+      "texto": "I'm looking for my first role in a data team."
+    }
+  },
+  "proyectos": {
+    "titulo": "Projects",
+    "ofertas": {
+      "titulo": "What companies ask for in junior data jobs in Barcelona",
+      "pregunta": "Which tools do companies actually ask for in junior data job postings in Barcelona?",
+      "hallazgo": "**SQL, Power BI and Python lead**, appearing in 40% to 46% of postings that name tools. SQL goes from **29%** of internships to **75%** of mid/senior roles.",
+      "grafico": "Share of postings asking for each tool, among those that name any",
+      "nivel": {
+        "titulo": "Seniority",
+        "todas": "All",
+        "practicas": "Internships",
+        "junior": "Junior or not stated",
+        "senior": "Mid/senior"
+      },
+      "base": {
+        "todas": "Based on 95 postings that name tools",
+        "practicas": "Based on 34 internship postings: a small sample",
+        "junior": "Based on 45 postings, junior or with no level stated: a small sample",
+        "senior": "Based on only 16 mid/senior postings: read with caution"
+      },
+      "datos": "261 postings · 184 companies · 12 Nov – 21 Dec 2026",
+      "hice1": "An automated pipeline in Google Apps Script that collects postings every day (job alerts and a search API) and removes duplicates.",
+      "hice2": "I use the Gemini API to extract the tools, seniority and location from each posting. Then I score each one with my own rules.",
+      "hice3": "Results go to Google Sheets and a published dashboard.",
+      "limites": "Six weeks of postings, and only 95 name any tools: it's a snapshot, not a trend.",
+      "verDemo": "View dashboard"
+    },
+    "publicado": "Live",
+    "hallazgo": "Finding",
+    "queHice": "What I did",
+    "limites": "Limitations",
+    "herramientas": "Tools",
+    "verCodigo": "View code",
+    "app": {
+      "titulo": "An app to practise SQL and Python with instant feedback",
+      "pregunta": "How can I practise what I'm learning in my master's with exercises that are graded instantly and explain my mistakes?",
+      "resultado": "**50 lessons and 584 exercises**, in Spanish and English, backed by about **5,100 automated tests** that check every exercise is graded correctly in Chrome, Firefox and Safari.",
+      "captura": {
+        "archivo": "assets/app-en.webp",
+        "alt": "An exercise in the app about orders leaving the warehouse late: the SQL query uses >= 20 instead of > 20, and the app warns that the column doesn't have the expected data and compares both results row by row",
+        "pie": "An exercise about slow orders: the app tells you what's wrong and shows the rows that don't match."
+      },
+      "limites": "I built it with Claude Code. I decide the content and structure and review the work; much of the code is written by the AI.",
+      "hice1": "A web app that runs PostgreSQL and Python directly in the browser, with nothing to install.",
+      "hice2": "Lessons with short explanations, exercises where you write the code from scratch, and grading that compares your output with the expected one.",
+      "hice3": "Your progress is saved, and the exercises you struggled with come back for review.",
+      "verDemo": "Try the app"
+    },
+    "resultado": "Result"
+  },
+  "sobreMi": {
+    "titulo": "About me",
+    "entrada": "In the mornings I prepare tenders at DSV; in the afternoons, Monday to Thursday, I'm in class for my master's.",
+    "gusta": {
+      "titulo": "What I enjoy most",
+      "texto": "Spotting something that doesn't quite work, figuring out how to improve it and building it. It rarely works first time."
+    },
+    "ejemplo": {
+      "titulo": "An example: the pricing app",
+      "paso1": "Several cost spreadsheets",
+      "paso1Nota": "raw, depending on the transport mode",
+      "paso2": "The app does the calculations",
+      "paso2Nota": "with Power Apps, Power Automate and macros",
+      "paso3": "The format they ask for",
+      "paso3Nota": "different in every tender",
+      "texto1": "At DSV our costs are spread across several Excel files, depending on the transport mode, and each tender asks for prices in a different format. Every time, we had to work out how to fit one to the other.",
+      "texto2": "I built an app with Power Apps, Power Automate, Excel and macros. It takes the raw Excel files, does the calculations and adapts them to the format required.",
+      "texto3": "The hard part was that conversion: the calculations came out wrong and I had to redo them.",
+      "cierre": "The team uses it today."
+    },
+    "datos": {
+      "titulo": "Why data",
+      "texto": "Building tools like that one, I realised that the part I enjoyed was the data itself: checking it, finding what's wrong and fixing it. I want to do that for a living with better tools, like SQL and Python. That's why I'm doing the master's."
+    },
+    "trabajando": "How I work",
+    "equipo": {
+      "titulo": "Teamwork",
+      "texto": "If a teammate needs a hand, I help out."
+    },
+    "bien": {
+      "titulo": "What I'm good at",
+      "texto": "Public speaking and SQL."
+    },
+    "cuesta": {
+      "titulo": "What I'm working on",
+      "texto": "Python, in my master's and with my own practice app."
+    },
+    "aprendo": {
+      "titulo": "How I learn",
+      "texto": "First, I like someone to show me, on video or in person. Then I practise until it comes naturally."
+    },
+    "ia": {
+      "titulo": "With AI",
+      "texto": "I work with Claude Code and Gemini, and I check what they produce."
+    },
+    "veo": {
+      "titulo": "Where I see myself",
+      "texto": "In a large or international company, with several teams and people to learn from. First I want a solid foundation in SQL, Python and Power BI; after that, I'd like to specialise."
+    },
+    "fuera": {
+      "titulo": "Outside work"
+    },
+    "padel": {
+      "titulo": "Padel",
+      "texto": "I've played on and off since I was a kid. Matches with friends and the odd social tournament. I prefer the left side, but I adapt."
+    },
+    "senderismo": {
+      "titulo": "Hiking",
+      "texto": "When the weather is good, my partner and I pick a hike of a few hours for the weekend."
+    },
+    "cocina": {
+      "titulo": "Cooking",
+      "texto": "Mostly baking. I follow lots of recipes and I think they turn out well."
+    }
+  },
+  "herramientas": {
+    "titulo": "Tools",
+    "trabajo": "Used at work",
+    "aprendiendo": "Learning in my master's and projects",
+    "donde": {
+      "masterApp": "master's and app",
+      "master": "master's",
+      "pipeline": "pipeline",
+      "todos": "pipeline, app and website",
+      "appWeb": "app and website"
+    },
+    "git": "Git & GitHub"
+  },
+  "certificaciones": {
+    "titulo": "Certifications",
+    "claude": {
+      "fecha": "Dec 2026"
+    },
+    "sql": {
+      "fecha": "Nov 2026"
+    },
+    "cambridge": {
+      "nota": "score 177, level B2; C1 in listening and speaking",
+      "fecha": "Jul 2025"
+    }
+  },
+  "contacto": {
+    "titulo": "Let's talk",
+    "texto": "If your team works with data, I'd love to hear about it. I'm looking for a data analysis internship in Barcelona, starting in February 2027. It would be covered by an internship agreement with UPF Barcelona School of Management.",
+    "copiar": "Copy email",
+    "copiado": "Email copied",
+    "copiarAMano": "Couldn't copy: select the email above."
+  }
+}

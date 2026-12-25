@@ -5,35 +5,23 @@
      data-i18n-rico="..."         -> texto con **negritas**
      data-i18n-aria="..."         -> etiqueta para lectores de pantalla
      data-i18n-alt="..."          -> descripción de una imagen
+     data-i18n-src / -href="..."  -> archivo que cambia con el idioma (capturas)
 
    El HTML ya trae los textos en español, así que la página se lee
    aunque falle la carga del JSON o se abra con doble clic. */
 
-// Para activar un idioma: crear su archivo en i18n/ y añadirlo a esta lista.
-const IDIOMAS_LISTOS = ['es'];
-const CLAVE_GUARDADA = 'idioma';
+// La lista de idiomas y el idioma inicial (IDIOMA_INICIAL) se deciden en el <head> de index.html,
+// antes de pintar la página.
 
 let textos = {
   // Mínimo necesario si no se puede leer el JSON
-  barra: { menu: 'Menú', cerrar: 'Cerrar', proximamente: 'Disponible próximamente' },
+  barra: { menu: 'Menú', cerrar: 'Cerrar' },
   contacto: { copiado: 'Correo copiado', copiarAMano: 'No se ha podido copiar: selecciona el correo de arriba.' },
 };
 
 // texto('hero.frase') busca dentro del JSON: textos.hero.frase
 function texto(clave) {
   return clave.split('.').reduce((nivel, parte) => nivel?.[parte], textos);
-}
-
-function leerGuardado() {
-  try { return localStorage.getItem(CLAVE_GUARDADA); } catch { return null; }
-}
-
-// Orden: lo que eligió el visitante, luego su navegador, luego inglés.
-// Mientras el inglés no esté listo, se queda en español.
-function idiomaInicial() {
-  const delNavegador = (navigator.language || '').slice(0, 2).toLowerCase();
-  const candidatos = [leerGuardado(), delNavegador, 'en', 'es'];
-  return candidatos.find((idioma) => IDIOMAS_LISTOS.includes(idioma));
 }
 
 // Escribe un texto convirtiendo **así** en <strong>así</strong>
@@ -68,6 +56,14 @@ function ponerTextos() {
     const valor = texto(el.dataset.i18nAlt);
     if (valor) el.alt = valor;
   });
+  document.querySelectorAll('[data-i18n-src]').forEach((el) => {
+    const valor = texto(el.dataset.i18nSrc);
+    if (valor && el.getAttribute('src') !== valor) el.src = valor;
+  });
+  document.querySelectorAll('[data-i18n-href]').forEach((el) => {
+    const valor = texto(el.dataset.i18nHref);
+    if (valor) el.href = valor;
+  });
   document.querySelectorAll('[data-cv]').forEach((enlace) => {
     enlace.href = texto('comun.cv.archivo');
     enlace.download = texto('comun.cv.nombre');
@@ -84,24 +80,24 @@ async function cambiarIdioma(idioma) {
   document.querySelectorAll('[data-idioma]').forEach((boton) => {
     boton.setAttribute('aria-pressed', String(boton.dataset.idioma === idioma));
   });
+  document.dispatchEvent(new Event('idioma')); // lo escucha js/interfaz.js
 }
 
 document.querySelectorAll('[data-idioma]').forEach((boton) => {
-  const idioma = boton.dataset.idioma;
-  if (!IDIOMAS_LISTOS.includes(idioma)) {
-    boton.disabled = true;
-    boton.title = texto('barra.proximamente');
-    return;
-  }
   boton.addEventListener('click', async () => {
     try {
-      await cambiarIdioma(idioma);
-      localStorage.setItem(CLAVE_GUARDADA, idioma);
-    } catch (error) { console.warn(error); }
+      await cambiarIdioma(boton.dataset.idioma);
+    } catch (error) { console.warn(error); return; }
+    // A partir de aquí manda lo que ha elegido, no el ?lang= del enlace
+    const direccion = new URL(location);
+    direccion.searchParams.delete('lang');
+    history.replaceState(null, '', direccion);
+    try { localStorage.setItem('idioma', boton.dataset.idioma); } catch {}
   });
 });
 
 // Con doble clic (file://) el navegador no deja leer el JSON: se queda el español del HTML
-if (location.protocol !== 'file:') {
-  cambiarIdioma(idiomaInicial()).catch((error) => console.warn(error));
-}
+const textosListos = location.protocol === 'file:'
+  ? Promise.resolve()
+  : cambiarIdioma(IDIOMA_INICIAL).catch((error) => console.warn(error));
+textosListos.then(() => document.documentElement.classList.remove('cargando-idioma'));

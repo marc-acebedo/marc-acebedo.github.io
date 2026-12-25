@@ -6,7 +6,39 @@
   <title>Marc Acebedo | Análisis de datos en Barcelona</title>
   <meta name="description" content="Trabajo en logística y uso los datos para entender cómo funciona un negocio.">
   <meta name="theme-color" content="#1C2230">
+  <link rel="canonical" href="https://marc-acebedo.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icono-180.png">
+
+  <!-- Vista previa al pegar el enlace en LinkedIn, WhatsApp… Las direcciones tienen que ser
+       completas: si cambia el dominio, hay que cambiarlas aquí -->
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://marc-acebedo.github.io/">
+  <meta property="og:site_name" content="Marc Acebedo">
+  <meta property="og:title" content="Marc Acebedo | Análisis de datos en Barcelona">
+  <meta property="og:description" content="Trabajo en logística y uso los datos para entender cómo funciona un negocio.">
+  <meta property="og:image" content="https://marc-acebedo.github.io/assets/vista-previa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Marc Acebedo. Trabajo en logística y uso los datos para entender cómo funciona un negocio.">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="ca_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Para que Google relacione la web con los perfiles de Marc -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Marc Acebedo",
+      "url": "https://marc-acebedo.github.io/",
+      "image": "https://marc-acebedo.github.io/assets/foto-web.jpg",
+      "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" },
+      "worksFor": { "@type": "Organization", "name": "DSV" },
+      "sameAs": ["https://www.linkedin.com/in/marc-acebedo", "https://github.com/marc-acebedo"]
+    }
+  </script>
+
   <link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/estilos.css">
   <script>
@@ -15,9 +47,26 @@
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('con-movimiento');
     }
+
+    // Idioma inicial: el del enlace (?lang=en), el que eligió el visitante, el de su navegador o inglés.
+    // Para añadir un idioma: crear su archivo en i18n/, sumarlo a esta lista y poner su botón.
+    const IDIOMAS = ['es', 'ca', 'en'];
+    const IDIOMA_INICIAL = (() => {
+      let guardado;
+      try { guardado = localStorage.getItem('idioma'); } catch {}
+      const candidatos = [new URLSearchParams(location.search).get('lang'), guardado, ...navigator.languages, 'en'];
+      return candidatos.map((c) => (c || '').slice(0, 2).toLowerCase()).find((c) => IDIOMAS.includes(c));
+    })();
+    // El HTML viene en español: en otro idioma esperamos a tener los textos para que no parpadee
+    // (como mucho un segundo y medio; después se ve igualmente).
+    if (IDIOMA_INICIAL !== 'es' && location.protocol !== 'file:') {
+      document.documentElement.classList.add('cargando-idioma');
+      setTimeout(() => document.documentElement.classList.remove('cargando-idioma'), 1500);
+    }
   </script>
   <script src="js/idiomas.js" defer></script>
   <script src="js/interfaz.js" defer></script>
+  <script src="js/grafico.js" defer></script>
   <script src="js/scroll.js" defer onerror="document.documentElement.classList.remove('con-movimiento')"></script>
 </head>
 <body>
@@ -66,7 +115,7 @@
     <!-- ========== Hero ========== -->
     <section class="hero ancho" id="inicio" aria-labelledby="titulo-hero">
       <div class="hero__principal">
-        <p class="hero__etiqueta" data-i18n="hero.etiqueta">Barcelona · Logística y datos</p>
+        <p class="hero__etiqueta" data-i18n="hero.etiqueta">Barcelona · SQL, Power BI y Power Platform · 2 proyectos publicados</p>
         <h1 class="hero__nombre" id="titulo-hero">
           <span class="hero__saludo" data-i18n="hero.saludo">Hola, soy</span>
           <span class="hero__marc">Marc.</span>
@@ -207,9 +256,6 @@
               <p class="hito__lugar">Sant Cugat Escola Superior de Negocis</p>
               <p data-i18n="trayectoria.grado.texto">Título de London Metropolitan University.</p>
             </div>
-            <!-- FOTO PENDIENTE (graduacion): quitar esta marca cuando existan los dos .webp
-            <a class="hito__foto" href="assets/graduacion-web.webp" data-ampliar aria-haspopup="dialog"><img src="assets/graduacion-mini.webp" width="240" height="240" alt="" data-i18n-alt="trayectoria.foto.graduacion" loading="lazy"></a>
-            FIN FOTO -->
           </li>
           <li class="hito" data-via="estudios" data-hito="erasmus">
             <div class="hito__cuando">
@@ -221,9 +267,6 @@
               <h3 data-i18n="trayectoria.erasmus.titulo">Erasmus en Londres</h3>
               <p data-i18n="trayectoria.erasmus.texto">Intercambio de 5 meses durante el grado.</p>
             </div>
-            <!-- FOTO PENDIENTE (erasmus): quitar esta marca cuando existan los dos .webp
-            <a class="hito__foto" href="assets/erasmus-web.webp" data-ampliar aria-haspopup="dialog"><img src="assets/erasmus-mini.webp" width="240" height="240" alt="" data-i18n-alt="trayectoria.foto.erasmus" loading="lazy"></a>
-            FIN FOTO -->
           </li>
           <li class="hito" data-via="trabajo" data-hito="dsv-licitaciones">
             <div class="hito__cuando">
@@ -281,13 +324,22 @@
 
             <figure class="grafico" id="grafico">
               <figcaption data-i18n="proyectos.ofertas.grafico">Porcentaje de ofertas que piden cada herramienta, entre las que nombran alguna</figcaption>
-              <!-- --v es el valor en %: la barra mide exactamente ese porcentaje del ancho -->
+              <!-- El filtro y los datos de cada nivel están en js/grafico.js; sin JavaScript no aparece -->
+              <fieldset class="filtro" id="filtro-nivel" hidden>
+                <legend data-i18n="proyectos.ofertas.nivel.titulo">Nivel de la oferta</legend>
+                <label><input type="radio" name="nivel" value="todas" checked><span data-i18n="proyectos.ofertas.nivel.todas">Todas</span></label>
+                <label><input type="radio" name="nivel" value="practicas"><span data-i18n="proyectos.ofertas.nivel.practicas">Prácticas</span></label>
+                <label><input type="radio" name="nivel" value="junior"><span data-i18n="proyectos.ofertas.nivel.junior">Junior o sin indicar</span></label>
+                <label><input type="radio" name="nivel" value="senior"><span data-i18n="proyectos.ofertas.nivel.senior">Mid/senior</span></label>
+              </fieldset>
+              <!-- --v es el valor en %. Todas las barras usan la misma escala, así que se pueden comparar entre niveles -->
               <dl>
-                <div style="--v:46"><dt>SQL</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">46</span>&nbsp;%</span></dd></div>
-                <div style="--v:44"><dt>Power BI</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">44</span>&nbsp;%</span></dd></div>
-                <div style="--v:40"><dt>Python</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">40</span>&nbsp;%</span></dd></div>
-                <div style="--v:20" class="grafico__resto"><dt>Excel</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">20</span>&nbsp;%</span></dd></div>
+                <div style="--v:46" data-dato="SQL"><dt>SQL</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">46</span><span data-i18n="comun.porciento">&nbsp;%</span></span></dd></div>
+                <div style="--v:44" data-dato="Power BI"><dt>Power BI</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">44</span><span data-i18n="comun.porciento">&nbsp;%</span></span></dd></div>
+                <div style="--v:40" data-dato="Python"><dt>Python</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">40</span><span data-i18n="comun.porciento">&nbsp;%</span></span></dd></div>
+                <div style="--v:20" data-dato="Excel"><dt>Excel</dt><dd><span class="barra-dato"></span><span class="grafico__valor"><span class="num">20</span><span data-i18n="comun.porciento">&nbsp;%</span></span></dd></div>
               </dl>
+              <p class="grafico__base" id="base-grafico" role="status" data-i18n="proyectos.ofertas.base.todas">Base: 95 ofertas que nombran herramientas</p>
               <p class="grafico__datos" data-i18n="proyectos.ofertas.datos">261 ofertas · 184 empresas · 12&nbsp;nov&nbsp;–&nbsp;21&nbsp;dic&nbsp;2026</p>
             </figure>
           </div>
@@ -296,7 +348,7 @@
             <h4 data-i18n="proyectos.queHice">Qué hice</h4>
             <ul class="lista">
               <li data-i18n="proyectos.ofertas.hice1">Un pipeline automático en Google Apps Script que recoge ofertas cada día (alertas de empleo y una API de búsqueda) y elimina duplicados.</li>
-              <li data-i18n="proyectos.ofertas.hice2">Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación, y las puntúo con reglas propias.</li>
+              <li data-i18n="proyectos.ofertas.hice2">Uso la API de Gemini para extraer de cada oferta las herramientas, el nivel y la ubicación. Después puntúo cada oferta con reglas propias.</li>
               <li data-i18n="proyectos.ofertas.hice3">Los resultados van a Google Sheets y a un dashboard publicado.</li>
             </ul>
             <h4 data-i18n="proyectos.limites">Límites</h4>
@@ -325,8 +377,10 @@
           <div class="proyecto__resultado">
             <h4 data-i18n="proyectos.resultado">Resultado</h4>
             <p class="proyecto__clave" data-i18n-rico="proyectos.app.resultado"><strong>50 temas y 584 ejercicios</strong>, en español e inglés, con unas <strong>5.100 pruebas automáticas</strong> que comprueban que cada ejercicio se corrige bien, probadas en Chrome, Firefox y Safari.</p>
-            <h4 data-i18n="proyectos.limites">Límites</h4>
-            <p data-i18n="proyectos.app.limites">La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.</p>
+            <figure class="captura">
+              <a href="assets/app-es.webp" data-ampliar aria-haspopup="dialog" data-i18n-href="proyectos.app.captura.archivo"><img src="assets/app-es.webp" width="1320" height="1442" loading="lazy" data-i18n-src="proyectos.app.captura.archivo" data-i18n-alt="proyectos.app.captura.alt" alt="Ejercicio de la app sobre pedidos que salen tarde del almacén: la consulta SQL usa &gt;= 20 en lugar de &gt; 20 y la app avisa de que la columna no tiene los datos esperados y compara los dos resultados fila a fila"></a>
+              <figcaption data-i18n="proyectos.app.captura.pie">Un ejercicio de pedidos lentos: la app dice qué falla y enseña las filas que no cuadran.</figcaption>
+            </figure>
           </div>
 
           <div class="proyecto__detalle">
@@ -336,6 +390,8 @@
               <li data-i18n="proyectos.app.hice2">Temas con explicaciones cortas, ejercicios de escribir código desde cero y una corrección que compara tu resultado con el esperado.</li>
               <li data-i18n="proyectos.app.hice3">Progreso guardado y repaso de lo que te costó.</li>
             </ul>
+            <h4 data-i18n="proyectos.limites">Límites</h4>
+            <p data-i18n="proyectos.app.limites">La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.</p>
             <h4 data-i18n="proyectos.herramientas">Herramientas</h4>
             <ul class="fichas-dato">
               <li>SQL (PostgreSQL)</li><li>Python</li><li>JavaScript</li><li>PGlite</li><li>Pyodide</li><li>Claude Code</li><li>Git</li>
@@ -367,7 +423,14 @@
 
         <!-- Destacado: sin clientes, precios ni capturas de DSV -->
         <div class="sobre__fila sobre__panel">
-          <h3 data-i18n="sobreMi.ejemplo.titulo">Un ejemplo: la app para cotizar</h3>
+          <div>
+            <h3 data-i18n="sobreMi.ejemplo.titulo">Un ejemplo: la app para cotizar</h3>
+            <ol class="pasos">
+              <li><strong data-i18n="sobreMi.ejemplo.paso1">Varios Excel de costes</strong> <span data-i18n="sobreMi.ejemplo.paso1Nota">en bruto, según la modalidad</span></li>
+              <li><strong data-i18n="sobreMi.ejemplo.paso2">La app hace los cálculos</strong> <span data-i18n="sobreMi.ejemplo.paso2Nota">con Power Apps, Power Automate y macros</span></li>
+              <li><strong data-i18n="sobreMi.ejemplo.paso3">El formato que piden</strong> <span data-i18n="sobreMi.ejemplo.paso3Nota">distinto en cada licitación</span></li>
+            </ol>
+          </div>
           <div class="sobre__parrafos">
             <p data-i18n="sobreMi.ejemplo.texto1">En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.</p>
             <p data-i18n="sobreMi.ejemplo.texto2">Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.</p>
@@ -393,8 +456,8 @@
               <dd data-i18n="sobreMi.bien.texto">Hablar en público y SQL.</dd>
             </div>
             <div>
-              <dt data-i18n="sobreMi.cuesta.titulo">Me cuesta más</dt>
-              <dd data-i18n="sobreMi.cuesta.texto">Python. Lo estoy reforzando en el máster y con mi app de ejercicios.</dd>
+              <dt data-i18n="sobreMi.cuesta.titulo">Estoy reforzando</dt>
+              <dd data-i18n="sobreMi.cuesta.texto">Python, en el máster y con mi app de ejercicios.</dd>
             </div>
             <div>
               <dt data-i18n="sobreMi.aprendo.titulo">Cómo aprendo</dt>
@@ -490,7 +553,7 @@
         <span class="seccion__numero" aria-hidden="true">05</span>
         <h2 id="titulo-contacto" data-i18n="contacto.titulo">¿Hablamos?</h2>
       </header>
-      <p class="contacto__texto" data-i18n="contacto.texto">Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027.</p>
+      <p class="contacto__texto" data-i18n="contacto.texto">Si tu equipo trabaja con datos, me encantará saber cómo. Busco prácticas en análisis de datos en Barcelona, con incorporación en febrero de 2027. Con convenio de prácticas de la UPF Barcelona School of Management.</p>
       <p class="contacto__correo"><a id="correo" href="mailto:marcaceboix@gmail.com">marcaceboix@gmail.com</a></p>
       <div class="botones">
         <button class="boton boton--principal" id="copiar-correo" type="button" data-i18n="contacto.copiar">Copiar correo</button>
@@ -510,7 +573,7 @@
     </ul>
   </footer>
 
-  <!-- Foto ampliada de un hito: la abre y la cierra js/interfaz.js -->
+  <!-- Captura ampliada: la abre y la cierra js/interfaz.js -->
   <dialog class="visor" id="visor">
     <img alt="">
     <button class="boton" type="button" data-i18n="barra.cerrar">Cerrar</button>
@@ -529,6 +592,10 @@
           <dd data-i18n="resumen.soy.texto">Marc Acebedo. Trabajo en logística y estudio el Máster en Data Analytics for Business (UPF-BSM).</dd>
         </div>
         <div>
+          <dt data-i18n="resumen.busco.titulo">Qué busco</dt>
+          <dd data-i18n="resumen.busco.texto">Busco prácticas en análisis de datos desde febrero de 2027. Sería mi primera experiencia en un equipo de datos, en Barcelona.</dd>
+        </div>
+        <div>
           <dt data-i18n="resumen.dsv.titulo">En DSV</dt>
           <dd data-i18n="resumen.dsv.texto">Preparo licitaciones y monto herramientas para el equipo, como una app que adapta los costes al formato que pide cada una.</dd>
         </div>
@@ -542,10 +609,6 @@
             <a href="https://marc-acebedo.github.io/job-market-analytics-pipeline/" target="_blank" rel="noopener"><span data-i18n="resumen.proyectos.ofertas">Radar de ofertas de datos</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
             <a href="https://marc-acebedo.github.io/sql-python-practice/" target="_blank" rel="noopener"><span data-i18n="resumen.proyectos.app">App para practicar SQL y Python</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
           </dd>
-        </div>
-        <div>
-          <dt data-i18n="resumen.busco.titulo">Qué busco</dt>
-          <dd data-i18n="resumen.busco.texto">Mi primera experiencia en un equipo de datos, en Barcelona.</dd>
         </div>
       </dl>
       <div class="botones">
