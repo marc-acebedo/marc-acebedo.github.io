@@ -34,6 +34,39 @@
     "ingles": "Inglés B2 (C1 oral)",
     "lenguas": "Español y catalán nativos"
   },
+  "cifras": {
+    "titulo": "En cifras",
+    "proyectos": "proyectos publicados",
+    "ofertas": "ofertas analizadas",
+    "ejercicios": "ejercicios",
+    "desde": "Desde",
+    "dsv": "en DSV"
+  },
+  "resumen": {
+    "titulo": "Resumen en 30 segundos",
+    "corto": "Resumen en 30 s",
+    "soy": {
+      "titulo": "Quién soy",
+      "texto": "Marc Acebedo. Trabajo en logística y estudio el Máster en Data Analytics for Business (UPF-BSM)."
+    },
+    "dsv": {
+      "titulo": "En DSV",
+      "texto": "Preparo licitaciones y monto herramientas para el equipo, como una app que adapta los costes al formato que pide cada una."
+    },
+    "datos": {
+      "titulo": "Con datos sé",
+      "texto": "Limpiarlos y analizarlos con Excel, Power Query y SQL, y automatizar tareas con Power Automate y Apps Script. Con Python y Power BI sigo aprendiendo en el máster."
+    },
+    "proyectos": {
+      "titulo": "Mis proyectos",
+      "ofertas": "Radar de ofertas de datos",
+      "app": "App para practicar SQL y Python"
+    },
+    "busco": {
+      "titulo": "Qué busco",
+      "texto": "Mi primera experiencia en un equipo de datos, en Barcelona."
+    }
+  },
   "ahora": {
     "titulo": "Ahora mismo",
     "estudio": "Estudio",

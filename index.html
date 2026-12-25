@@ -26,6 +26,7 @@
   <svg width="0" height="0" class="oculto-svg" aria-hidden="true">
     <symbol id="i-fuera" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></symbol>
     <symbol id="i-abajo" viewBox="0 0 16 16"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></symbol>
   </svg>
 
   <a class="saltar" href="#contenido" data-i18n="barra.saltar">Saltar al contenido</a>
@@ -35,8 +36,13 @@
     <div class="progreso" id="progreso" aria-hidden="true"></div>
     <div class="ancho barra__fila">
       <a class="barra__marca" href="#inicio">Marc Acebedo</a>
+      <div class="barra__acciones">
+        <button class="boton boton--mini barra__resumen" type="button" data-resumen aria-haspopup="dialog" aria-label="Resumen en 30 segundos" data-i18n-aria="resumen.titulo" data-i18n="resumen.corto">Resumen en 30 s</button>
+        <a class="boton boton--mini" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf" aria-label="Descargar CV" data-i18n-aria="comun.descargarCv">CV</a>
+      </div>
       <button class="barra__menu" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu" data-i18n="barra.menu">Menú</button>
       <div class="barra__panel" id="menu">
+        <button class="boton menu__resumen" type="button" data-resumen aria-haspopup="dialog" data-i18n="resumen.titulo">Resumen en 30 segundos</button>
         <nav data-i18n-aria="barra.secciones" aria-label="Secciones">
           <ul class="barra__enlaces">
             <li><a href="#trayectoria" data-i18n="barra.trayectoria">Trayectoria</a></li>
@@ -75,9 +81,31 @@
           <div class="botones">
             <a class="boton boton--principal" href="#proyectos"><span data-i18n="hero.verProyectos">Ver proyectos</span><svg class="icono" aria-hidden="true"><use href="#i-abajo"/></svg></a>
             <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+            <button class="boton" type="button" data-resumen aria-haspopup="dialog" data-i18n="resumen.titulo">Resumen en 30 segundos</button>
           </div>
         </div>
       </div>
+
+
+      <!-- Cifras: si cambian, hay que tocarlas también en las fichas de proyecto -->
+      <dl class="cifras" data-i18n-aria="cifras.titulo" aria-label="En cifras">
+        <div>
+          <dt data-i18n="cifras.proyectos">proyectos publicados</dt>
+          <dd>2</dd>
+        </div>
+        <div>
+          <dt data-i18n="cifras.ofertas">ofertas analizadas</dt>
+          <dd>261</dd>
+        </div>
+        <div>
+          <dt data-i18n="cifras.ejercicios">ejercicios</dt>
+          <dd>584</dd>
+        </div>
+        <div>
+          <dt data-i18n="cifras.dsv">en DSV</dt>
+          <dd><span data-i18n="cifras.desde">Desde</span>&nbsp;2023</dd>
+        </div>
+      </dl>
 
       <div class="ahora">
         <h2 class="ahora__titulo" data-i18n="ahora.titulo">Ahora mismo</h2>
@@ -486,6 +514,45 @@
   <dialog class="visor" id="visor">
     <img alt="">
     <button class="boton" type="button" data-i18n="barra.cerrar">Cerrar</button>
+  </dialog>
+
+  <!-- Resumen en 30 segundos: lo abren los botones con data-resumen (js/interfaz.js) -->
+  <dialog class="resumen" id="resumen" aria-labelledby="titulo-resumen">
+    <div class="resumen__caja">
+      <div class="resumen__cabecera">
+        <h2 id="titulo-resumen" data-i18n="resumen.titulo">Resumen en 30 segundos</h2>
+        <button class="resumen__cerrar" type="button" data-cerrar aria-label="Cerrar" data-i18n-aria="barra.cerrar"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+      </div>
+      <dl class="resumen__lineas">
+        <div>
+          <dt data-i18n="resumen.soy.titulo">Quién soy</dt>
+          <dd data-i18n="resumen.soy.texto">Marc Acebedo. Trabajo en logística y estudio el Máster en Data Analytics for Business (UPF-BSM).</dd>
+        </div>
+        <div>
+          <dt data-i18n="resumen.dsv.titulo">En DSV</dt>
+          <dd data-i18n="resumen.dsv.texto">Preparo licitaciones y monto herramientas para el equipo, como una app que adapta los costes al formato que pide cada una.</dd>
+        </div>
+        <div>
+          <dt data-i18n="resumen.datos.titulo">Con datos sé</dt>
+          <dd data-i18n="resumen.datos.texto">Limpiarlos y analizarlos con Excel, Power Query y SQL, y automatizar tareas con Power Automate y Apps Script. Con Python y Power BI sigo aprendiendo en el máster.</dd>
+        </div>
+        <div>
+          <dt data-i18n="resumen.proyectos.titulo">Mis proyectos</dt>
+          <dd>
+            <a href="https://marc-acebedo.github.io/job-market-analytics-pipeline/" target="_blank" rel="noopener"><span data-i18n="resumen.proyectos.ofertas">Radar de ofertas de datos</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+            <a href="https://marc-acebedo.github.io/sql-python-practice/" target="_blank" rel="noopener"><span data-i18n="resumen.proyectos.app">App para practicar SQL y Python</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+          </dd>
+        </div>
+        <div>
+          <dt data-i18n="resumen.busco.titulo">Qué busco</dt>
+          <dd data-i18n="resumen.busco.texto">Mi primera experiencia en un equipo de datos, en Barcelona.</dd>
+        </div>
+      </dl>
+      <div class="botones">
+        <a class="boton boton--principal" href="#contacto" data-cerrar data-i18n="barra.contacto">Contacto</a>
+        <a class="boton" data-cv href="assets/CV_Marc_Acebedo_ES_web.pdf" download="CV_Marc_Acebedo_ES.pdf"><span data-i18n="comun.descargarCv">Descargar CV</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
+      </div>
+    </div>
   </dialog>
 </body>
 </html>

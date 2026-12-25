@@ -1,4 +1,4 @@
-/* Interfaz: menú del móvil, fotos ampliadas y botón "Copiar correo". */
+/* Interfaz: menú del móvil, resumen, fotos ampliadas y botón "Copiar correo". */
 
 // ---------- Menú del móvil ----------
 const botonMenu = document.getElementById('boton-menu');
@@ -23,6 +23,29 @@ document.addEventListener('keydown', (evento) => {
 });
 document.addEventListener('click', (evento) => {
   if (menuAbierto() && !evento.target.closest('#barra')) abrirMenu(false);
+});
+
+// ---------- Resumen en 30 segundos ----------
+// Igual que el visor de fotos: <dialog> se encarga de Esc, del tabulador y de devolver el foco
+const resumen = document.getElementById('resumen');
+
+document.querySelectorAll('[data-resumen]').forEach((boton) => {
+  boton.addEventListener('click', () => {
+    if (menuAbierto()) {
+      abrirMenu(false);
+      botonMenu.focus(); // el botón del menú deja de verse: al cerrar, el foco vuelve a "Menú"
+    }
+    resumen.showModal();
+    resumen.scrollTop = 0;
+  });
+});
+
+// Cierra al pulsar fuera, pero no al seleccionar texto y soltar el ratón fuera del panel
+let pulsadoFuera = false;
+resumen.addEventListener('pointerdown', (evento) => { pulsadoFuera = evento.target === resumen; });
+resumen.addEventListener('click', (evento) => {
+  const fuera = evento.target === resumen && pulsadoFuera;
+  if (fuera || evento.target.closest('[data-cerrar]')) resumen.close();
 });
 
 // ---------- Fotos ampliadas ----------

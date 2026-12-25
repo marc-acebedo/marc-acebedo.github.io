@@ -1,7 +1,7 @@
 /* =====================================================================
    Web de Marc Acebedo
    Orden: fuentes · variables · base · piezas comunes · barra · hero ·
-   trayectoria · proyectos · resto de secciones · animaciones
+   trayectoria · proyectos · resto de secciones · resumen · animaciones
    ===================================================================== */
 
 /* ---------- Fuentes (guardadas en /fonts, sin llamadas a terceros) ---------- */
@@ -107,12 +107,22 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ---------- Barra superior ---------- */
 .barra { position: sticky; top: 0; z-index: 20; background: var(--fondo); border-bottom: 1px solid var(--superficie); }
-.barra__fila { display: flex; align-items: center; justify-content: space-between; min-height: var(--alto-barra); }
+.barra__fila { display: flex; align-items: center; gap: .5rem; min-height: var(--alto-barra); }
 .barra__marca { font-weight: 800; font-size: 1.125rem; text-decoration: none; }
 .barra__menu { padding: .5rem .9rem; border: 2px solid var(--linea); border-radius: 8px; font-weight: 600; line-height: 1.4; }
 .barra__enlaces a { text-decoration: none; color: var(--texto-2); font-weight: 500; }
 .barra__enlaces a:hover { color: var(--texto); }
 .barra__enlaces a[aria-current] { color: var(--texto); box-shadow: 0 2px 0 var(--acento); }
+
+.barra__acciones { display: flex; gap: .5rem; margin-left: auto; }
+.boton--mini { min-height: 2.75rem; padding: .4rem .8rem; font-size: .9375rem; white-space: nowrap; }
+.barra__resumen { border-color: var(--acento); }
+.barra__resumen:hover { border-color: #EBBD74; }
+@media (max-width: 479px) {
+  /* No cabe todo en la barra: el resumen pasa al menú */
+  .barra__resumen { display: none; }
+}
+@media (min-width: 480px) { .menu__resumen { display: none; } }
 
 .progreso {
   position: absolute; left: 0; bottom: -2px; width: 100%; height: 3px;
@@ -125,7 +135,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .idiomas button[aria-pressed="true"] { color: var(--texto); background: var(--superficie); }
 .idiomas button:disabled { cursor: not-allowed; opacity: .6; }
 
-@media (max-width: 899px) {
+@media (max-width: 1199px) {
   .barra__panel {
     position: absolute; inset: 100% 0 auto; padding: 1rem var(--margen) 1.5rem;
     background: var(--fondo); border-bottom: 1px solid var(--linea);
@@ -134,13 +144,15 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     transition: opacity .15s, visibility .15s;
   }
   .barra__panel.abierto { visibility: visible; opacity: 1; }
+  .menu__resumen { width: 100%; margin-bottom: .75rem; }
   .barra__enlaces a { display: inline-block; padding: .6rem 0; font-size: 1.375rem; font-weight: 600; line-height: 1.3; }
   .idiomas { margin-top: 1rem; margin-left: -.5rem; }
 }
-@media (min-width: 900px) {
+@media (min-width: 1200px) {
   .barra__menu { display: none; }
-  .barra__panel { display: flex; align-items: center; gap: 2rem; }
-  .barra__enlaces { display: flex; gap: 1.75rem; }
+  .barra__panel { display: flex; align-items: center; gap: 1.25rem; margin-left: auto; }
+  .barra__acciones { margin-left: 1.25rem; }
+  .barra__enlaces { display: flex; gap: 1.5rem; }
   .barra__enlaces a { padding: .35rem 0; }
 }
 
@@ -169,8 +181,22 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   /* En pequeño se acerca a la cara */
   .hero__foto img { transform: scale(1.55); transform-origin: 56% 14%; }
 }
+@media (max-width: 359px) { .hero__foto { width: 5.25rem; } }
 
-.ahora { margin-top: clamp(3rem, 6vw, 4.5rem); padding-top: 1.75rem; border-top: 1px solid var(--linea); }
+/* Franja de cifras. En el HTML va primero la etiqueta (dt) y aquí se pone debajo del número */
+.cifras {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem;
+  margin-top: clamp(2rem, 3.5vw, 2.75rem); padding-top: 1.25rem;
+  border-top: 1px solid var(--linea);
+}
+.cifras > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.cifras dt { color: var(--texto-2); font-size: .9375rem; line-height: 1.4; }
+.cifras dd { font: 600 clamp(2.25rem, 4.6vw, 3.5rem)/1.1 var(--mono); letter-spacing: -.04em; white-space: nowrap; }
+.cifras dd { word-spacing: -.35em; } /* el espacio de la mono es muy ancho */
+.cifras dd span { font: 500 .9375rem/1 var(--sans); letter-spacing: 0; color: var(--texto-2); }
+@media (min-width: 700px) { .cifras { grid-template-columns: repeat(4, auto); justify-content: space-between; } }
+
+.ahora { margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.75rem; border-top: 1px solid var(--linea); }
 .ahora__titulo { margin-bottom: 1.25rem; font-size: 1.25rem; }
 .ahora__lista { display: grid; gap: 1.25rem; }
 .ahora__lista dt { color: var(--texto-2); }
@@ -182,7 +208,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .hero__foto { width: 10rem; }
 }
 @media (max-width: 479px) {
-  /* Los dos botones del hero, en una sola fila */
+  /* Los dos primeros botones, en una fila; el resumen, debajo a todo el ancho */
   .hero .botones { gap: .5rem; }
   .hero .boton { flex: 1 1 auto; padding-inline: .7rem; }
 }
@@ -260,7 +286,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .visor::backdrop { background: rgb(18 22 32 / .88); }
 .visor img { display: block; max-width: min(92vw, 60rem); max-height: 80vh; border-radius: 12px; }
 .visor .boton { display: flex; margin: 1rem auto 0; background: var(--fondo); }
-html:has(.visor[open]) { overflow: hidden; scrollbar-gutter: stable; }
+html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 
 /* Las líneas: una copia gris debajo y otra en color que se destapa con el scroll */
 .ruta__lineas, .ruta__relleno, .ruta__relleno > div {
@@ -405,6 +431,30 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 .pie ul { display: flex; gap: 1.5rem; }
 .pie a:hover { color: var(--texto); }
 
+/* ---------- Resumen en 30 segundos ---------- */
+.resumen {
+  width: min(42rem, 100% - 2rem); max-width: none; max-height: calc(100dvh - 2rem);
+  margin: auto; padding: 0; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--superficie); color: var(--texto); border: 1px solid var(--linea); border-radius: 14px;
+}
+.resumen::backdrop { background: rgb(18 22 32 / .8); }
+.resumen__caja { padding: clamp(1.25rem, 4vw, 2.25rem); }
+.resumen__cabecera { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .75rem; }
+.resumen h2 { font-size: clamp(1.375rem, 3vw, 1.75rem); font-weight: 800; letter-spacing: -.01em; }
+.resumen__cerrar { display: grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; margin-right: -.6rem; border-radius: 8px; color: var(--texto-2); }
+.resumen__cerrar:hover { color: var(--texto); background: var(--linea); }
+.resumen__lineas > div { padding-block: clamp(.55rem, 1.6vw, .8rem); border-top: 1px solid var(--linea); }
+.resumen__lineas dt { font-weight: 700; color: var(--acento); line-height: 1.5; }
+.resumen__lineas dd { line-height: 1.5; }
+.resumen__lineas a { display: block; width: fit-content; text-underline-offset: .25em; text-decoration-color: var(--texto-2); }
+.resumen__lineas a + a { margin-top: .4rem; }
+.resumen__lineas a:hover { text-decoration-color: currentColor; }
+.resumen__lineas .icono { width: .8em; height: .8em; margin-left: .35em; color: var(--texto-2); }
+.resumen .botones { margin-top: 1rem; }
+.resumen .boton:not(.boton--principal) { border-color: #4C5978; }
+.resumen .boton:not(.boton--principal):hover { border-color: var(--texto-2); }
+@media (min-width: 600px) { .resumen__lineas > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; } }
+
 /* ---------- Animaciones ----------
    Todo cuelga de .con-movimiento, que el <head> solo pone si el visitante
    no ha pedido reducir el movimiento. Únicamente se animan transform y opacity. */
@@ -436,6 +486,9 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 .con-movimiento .grafico dl > div:nth-child(2) .barra-dato { transition-delay: .08s; }
 .con-movimiento .grafico dl > div:nth-child(3) .barra-dato { transition-delay: .16s; }
 .con-movimiento .grafico dl > div:nth-child(4) .barra-dato { transition-delay: .24s; }
+
+.con-movimiento .resumen[open], .con-movimiento .resumen[open]::backdrop { animation: aparecer .2s ease-out; }
+@keyframes aparecer { from { opacity: 0; } }
 
 @media print {
   .barra { position: static; }
