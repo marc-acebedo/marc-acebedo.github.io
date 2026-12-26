@@ -36,11 +36,10 @@
   },
   "cifras": {
     "titulo": "En cifras",
-    "proyectos": "proyectos publicados",
-    "ofertas": "ofertas analizadas",
-    "ejercicios": "ejercicios",
     "desde": "Desde",
-    "dsv": "en DSV"
+    "dsv": "en DSV, preparando licitaciones",
+    "ofertas": "ofertas de datos de Barcelona analizadas con mi radar",
+    "ejercicios": "ejercicios en mi app de SQL y Python"
   },
   "resumen": {
     "titulo": "Resumen en 30 segundos",
@@ -199,42 +198,19 @@
     "trabajando": "Cómo soy trabajando",
     "equipo": {
       "titulo": "En equipo",
-      "texto": "Si alguien del equipo necesita una mano, se la echo."
-    },
-    "bien": {
-      "titulo": "Se me da bien",
-      "texto": "Hablar en público y SQL."
-    },
-    "cuesta": {
-      "titulo": "Estoy reforzando",
-      "texto": "Python, en el máster y con mi app de ejercicios."
+      "texto": "Si a alguien del equipo le hace falta una mano, se la echo."
     },
     "aprendo": {
       "titulo": "Cómo aprendo",
-      "texto": "Primero, que alguien me lo enseñe, en vídeo o en persona. Después practico hasta que me sale con fluidez."
+      "texto": "Primero, que alguien me lo enseñe, en vídeo o en persona; luego lo practico hasta que me sale solo. Por eso me hice una app de ejercicios para el máster."
     },
-    "ia": {
-      "titulo": "Con la IA",
-      "texto": "Trabajo con Claude Code y Gemini, y compruebo lo que hacen."
-    },
-    "veo": {
-      "titulo": "Dónde me veo",
-      "texto": "En una empresa grande o internacional, con varios equipos y gente de la que aprender. Primero quiero una base sólida en SQL, Python y Power BI; después, especializarme."
+    "python": {
+      "titulo": "Python y la IA",
+      "texto": "Python es lo que más estoy reforzando ahora. Trabajo a menudo con IA, con Claude Code y Gemini, y reviso siempre lo que hace."
     },
     "fuera": {
-      "titulo": "Fuera del trabajo"
-    },
-    "padel": {
-      "titulo": "Pádel",
-      "texto": "Juego desde pequeño, a temporadas. Partidos con amigos y alguna americana. Prefiero la izquierda, pero me adapto."
-    },
-    "senderismo": {
-      "titulo": "Senderismo",
-      "texto": "Cuando hace bueno, mi pareja y yo buscamos una ruta de varias horas para el finde."
-    },
-    "cocina": {
-      "titulo": "Cocina",
-      "texto": "Sobre todo repostería. Sigo muchas recetas y creo que me quedan bien."
+      "titulo": "Fuera del trabajo",
+      "texto": "Me gusta el pádel desde pequeño. Hoy en día juego de vez en cuando con mis amigos y, algún fin de semana, alguna americana. Cuando hace buen tiempo, mi pareja y yo nos vamos a hacer rutas de senderismo: disfrutamos de la naturaleza y de la tranquilidad. Otra afición que tengo es la cocina: me encanta pasarme horas cocinando, sobre todo para los demás, y lo que más disfruto es la repostería."
     }
   },
   "herramientas": {

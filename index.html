@@ -136,25 +136,12 @@
       </div>
 
 
-      <!-- Cifras: si cambian, hay que tocarlas también en las fichas de proyecto -->
-      <dl class="cifras" data-i18n-aria="cifras.titulo" aria-label="En cifras">
-        <div>
-          <dt data-i18n="cifras.proyectos">proyectos publicados</dt>
-          <dd>2</dd>
-        </div>
-        <div>
-          <dt data-i18n="cifras.ofertas">ofertas analizadas</dt>
-          <dd>261</dd>
-        </div>
-        <div>
-          <dt data-i18n="cifras.ejercicios">ejercicios</dt>
-          <dd>584</dd>
-        </div>
-        <div>
-          <dt data-i18n="cifras.dsv">en DSV</dt>
-          <dd><span data-i18n="cifras.desde">Desde</span>&nbsp;2023</dd>
-        </div>
-      </dl>
+      <!-- Cifras: si cambian, hay que tocarlas también en las fichas de proyecto. Cada una lleva a su sección -->
+      <ul class="cifras" data-i18n-aria="cifras.titulo" aria-label="En cifras">
+        <li><a href="#trayectoria"><strong><small data-i18n="cifras.desde">Desde</small> 2023</strong> <span data-i18n="cifras.dsv">en DSV, preparando licitaciones</span></a></li>
+        <li><a href="#radar"><strong>261</strong> <span data-i18n="cifras.ofertas">ofertas de datos de Barcelona analizadas con mi radar</span></a></li>
+        <li><a href="#app"><strong>584</strong> <span data-i18n="cifras.ejercicios">ejercicios en mi app de SQL y Python</span></a></li>
+      </ul>
 
       <div class="ahora">
         <h2 class="ahora__titulo" data-i18n="ahora.titulo">Ahora mismo</h2>
@@ -310,7 +297,7 @@
         <h2 id="titulo-proyectos" data-i18n="proyectos.titulo">Proyectos</h2>
       </header>
 
-      <article class="proyecto" aria-labelledby="titulo-p1">
+      <article class="proyecto" id="radar" aria-labelledby="titulo-p1">
         <div class="proyecto__cabecera">
           <h3 id="titulo-p1" data-i18n="proyectos.ofertas.titulo">Qué piden las empresas en las ofertas de datos junior de Barcelona</h3>
           <p class="estado" data-i18n="proyectos.publicado">Publicado</p>
@@ -366,7 +353,7 @@
         </div>
       </article>
 
-      <article class="proyecto" aria-labelledby="titulo-p2">
+      <article class="proyecto" id="app" aria-labelledby="titulo-p2">
         <div class="proyecto__cabecera">
           <h3 id="titulo-p2" data-i18n="proyectos.app.titulo">Una app para practicar SQL y Python con corrección automática</h3>
           <p class="estado" data-i18n="proyectos.publicado">Publicado</p>
@@ -449,48 +436,22 @@
           <dl class="rasgos">
             <div>
               <dt data-i18n="sobreMi.equipo.titulo">En equipo</dt>
-              <dd data-i18n="sobreMi.equipo.texto">Si alguien del equipo necesita una mano, se la echo.</dd>
-            </div>
-            <div>
-              <dt data-i18n="sobreMi.bien.titulo">Se me da bien</dt>
-              <dd data-i18n="sobreMi.bien.texto">Hablar en público y SQL.</dd>
-            </div>
-            <div>
-              <dt data-i18n="sobreMi.cuesta.titulo">Estoy reforzando</dt>
-              <dd data-i18n="sobreMi.cuesta.texto">Python, en el máster y con mi app de ejercicios.</dd>
+              <dd data-i18n="sobreMi.equipo.texto">Si a alguien del equipo le hace falta una mano, se la echo.</dd>
             </div>
             <div>
               <dt data-i18n="sobreMi.aprendo.titulo">Cómo aprendo</dt>
-              <dd data-i18n="sobreMi.aprendo.texto">Primero, que alguien me lo enseñe, en vídeo o en persona. Después practico hasta que me sale con fluidez.</dd>
+              <dd data-i18n="sobreMi.aprendo.texto">Primero, que alguien me lo enseñe, en vídeo o en persona; luego lo practico hasta que me sale solo. Por eso me hice una app de ejercicios para el máster.</dd>
             </div>
             <div>
-              <dt data-i18n="sobreMi.ia.titulo">Con la IA</dt>
-              <dd data-i18n="sobreMi.ia.texto">Trabajo con Claude Code y Gemini, y compruebo lo que hacen.</dd>
+              <dt data-i18n="sobreMi.python.titulo">Python y la IA</dt>
+              <dd data-i18n="sobreMi.python.texto">Python es lo que más estoy reforzando ahora. Trabajo a menudo con IA, con Claude Code y Gemini, y reviso siempre lo que hace.</dd>
             </div>
           </dl>
-        </div>
-
-        <div class="sobre__fila">
-          <h3 data-i18n="sobreMi.veo.titulo">Dónde me veo</h3>
-          <p data-i18n="sobreMi.veo.texto">En una empresa grande o internacional, con varios equipos y gente de la que aprender. Primero quiero una base sólida en SQL, Python y Power BI; después, especializarme.</p>
         </div>
 
         <div class="sobre__fila">
           <h3 data-i18n="sobreMi.fuera.titulo">Fuera del trabajo</h3>
-          <dl class="rasgos">
-            <div>
-              <dt data-i18n="sobreMi.padel.titulo">Pádel</dt>
-              <dd data-i18n="sobreMi.padel.texto">Juego desde pequeño, a temporadas. Partidos con amigos y alguna americana. Prefiero la izquierda, pero me adapto.</dd>
-            </div>
-            <div>
-              <dt data-i18n="sobreMi.senderismo.titulo">Senderismo</dt>
-              <dd data-i18n="sobreMi.senderismo.texto">Cuando hace bueno, mi pareja y yo buscamos una ruta de varias horas para el finde.</dd>
-            </div>
-            <div>
-              <dt data-i18n="sobreMi.cocina.titulo">Cocina</dt>
-              <dd data-i18n="sobreMi.cocina.texto">Sobre todo repostería. Sigo muchas recetas y creo que me quedan bien.</dd>
-            </div>
-          </dl>
+          <p class="sobre__cercano" data-i18n="sobreMi.fuera.texto">Me gusta el pádel desde pequeño. Hoy en día juego de vez en cuando con mis amigos y, algún fin de semana, alguna americana. Cuando hace buen tiempo, mi pareja y yo nos vamos a hacer rutas de senderismo: disfrutamos de la naturaleza y de la tranquilidad. Otra afición que tengo es la cocina: me encanta pasarme horas cocinando, sobre todo para los demás, y lo que más disfruto es la repostería.</p>
         </div>
       </div>
     </section>

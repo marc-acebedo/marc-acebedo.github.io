@@ -159,7 +159,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* ---------- Hero ---------- */
 .hero { padding-top: clamp(2rem, 6vh, 4.5rem); }
 .hero__principal { display: grid; grid-template-columns: 1fr auto; column-gap: 1rem; }
-.hero__etiqueta { grid-column: 1 / -1; margin-bottom: 1.75rem; color: var(--texto-2); font-weight: 500; }
+.hero__etiqueta { grid-column: 1 / -1; text-wrap: balance; margin-bottom: 1.75rem; color: var(--texto-2); font-weight: 500; }
 .hero__nombre { align-self: end; font-weight: 800; }
 .hero__saludo { display: block; font-size: clamp(1.375rem, 3vw, 2.25rem); font-weight: 600; color: var(--texto-2); }
 .hero__marc { display: block; font-size: clamp(4.5rem, 14vw, 10.5rem); font-weight: 900; line-height: .95; letter-spacing: -.045em; margin-left: -.05em; }
@@ -183,18 +183,21 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 @media (max-width: 359px) { .hero__foto { width: 5.25rem; } }
 
-/* Franja de cifras. En el HTML va primero la etiqueta (dt) y aquí se pone debajo del número */
+/* Franja de cifras: cada una es un enlace a su sección */
 .cifras {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem;
+  display: grid; gap: 1.1rem;
   margin-top: clamp(2rem, 3.5vw, 2.75rem); padding-top: 1.25rem;
   border-top: 1px solid var(--linea);
 }
-.cifras > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
-.cifras dt { color: var(--texto-2); font-size: .9375rem; line-height: 1.4; }
-.cifras dd { font: 600 clamp(2.25rem, 4.6vw, 3.5rem)/1.1 var(--mono); letter-spacing: -.04em; white-space: nowrap; }
-.cifras dd { word-spacing: -.35em; } /* el espacio de la mono es muy ancho */
-.cifras dd span { font: 500 .9375rem/1 var(--sans); letter-spacing: 0; word-spacing: 0; color: var(--texto-2); }
-@media (min-width: 700px) { .cifras { grid-template-columns: repeat(4, auto); justify-content: space-between; } }
+.cifras a { display: block; border-radius: 6px; text-decoration: none; }
+.cifras strong { font: 600 clamp(2.25rem, 4.6vw, 3.5rem)/1.1 var(--mono); letter-spacing: -.04em; word-spacing: -.35em; white-space: nowrap; } /* el espacio de la mono es muy ancho */
+.cifras small { font: 500 .9375rem/1.2 var(--sans); letter-spacing: 0; word-spacing: 0; color: var(--texto-2); }
+.cifras span { display: block; margin-top: .2rem; color: var(--texto-2); font-size: .9375rem; line-height: 1.4; text-decoration: underline; text-decoration-color: var(--linea); text-underline-offset: .25em; text-wrap: balance; transition: color .15s; }
+.cifras a:hover span { color: var(--texto); text-decoration-color: var(--acento); }
+@media (min-width: 700px) {
+  .cifras { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .cifras span { max-width: 28ch; margin-top: .35rem; }
+}
 
 .ahora { margin-top: clamp(2rem, 4vw, 3rem); padding-top: 1.75rem; border-top: 1px solid var(--linea); }
 .ahora__titulo { margin-bottom: 1.25rem; font-size: 1.25rem; }
@@ -393,16 +396,22 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .sobre__panel { --aire: clamp(1.5rem, 4.5vw, 3.5rem); padding: var(--aire); background: var(--superficie); border-radius: 14px; }
 .sobre__parrafos { display: grid; gap: .9rem; }
 .sobre .sobre__cierre { margin-top: .35rem; font-size: clamp(1.1875rem, 2vw, 1.4375rem); font-weight: 800; color: var(--acento); }
-.rasgos { display: grid; gap: 1.5rem 2.5rem; }
+.rasgos { display: grid; gap: 1.5rem; }
 .rasgos dt { font-size: 1.125rem; font-weight: 700; line-height: 1.3; }
-.rasgos dd { max-width: 44ch; margin-top: .3rem; color: var(--texto-2); line-height: 1.5; text-wrap: balance; }
+.rasgos dd { max-width: 58ch; margin-top: .3rem; color: var(--texto-2); }
+/* Fuera del trabajo: más grande y claro, como si lo contara */
+.sobre .sobre__cercano { max-width: 54ch; font-size: clamp(1.125rem, 1.7vw, 1.3125rem); line-height: 1.65; color: var(--texto); }
 @media (max-width: 599px) { .sobre__panel { margin-inline: -.5rem; } }
-@media (min-width: 700px) { .rasgos { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 700px) {
+  .rasgos > div { display: grid; grid-template-columns: 9.5rem 1fr; column-gap: 1.5rem; align-items: baseline; }
+  .rasgos dd { margin-top: 0; }
+}
 @media (min-width: 900px) {
   .sobre__fila { display: grid; grid-template-columns: 1fr 2fr; column-gap: 4rem; align-items: baseline; }
   /* La columna de texto del panel, alineada con las de fuera */
   .sobre__panel { grid-template-columns: calc((100% + 2 * var(--aire) - 4rem) / 3 - var(--aire)) 1fr; }
   .sobre h3 { margin-bottom: 0; }
+  .pasos { margin-bottom: 0; }
 }
 
 /* Los tres pasos de la app de DSV, con el mismo dibujo que la línea de tiempo */

@@ -36,11 +36,10 @@
   },
   "cifras": {
     "titulo": "En xifres",
-    "proyectos": "projectes publicats",
-    "ofertas": "ofertes analitzades",
-    "ejercicios": "exercicis",
     "desde": "Des del",
-    "dsv": "a DSV"
+    "dsv": "a DSV, preparant licitacions",
+    "ofertas": "ofertes de dades de Barcelona analitzades amb el meu radar",
+    "ejercicios": "exercicis a la meva app de SQL i Python"
   },
   "resumen": {
     "titulo": "Resum en 30 segons",
@@ -201,40 +200,17 @@
       "titulo": "En equip",
       "texto": "Si algú de l'equip necessita un cop de mà, l'hi dono."
     },
-    "bien": {
-      "titulo": "Em surt bé",
-      "texto": "Parlar en públic i SQL."
-    },
-    "cuesta": {
-      "titulo": "Estic reforçant",
-      "texto": "Python, al màster i amb la meva app d'exercicis."
-    },
     "aprendo": {
       "titulo": "Com aprenc",
-      "texto": "Primer, que algú m'ho ensenyi, en vídeo o en persona. Després practico fins que em surt amb fluïdesa."
+      "texto": "Primer, que algú m'ho ensenyi, en vídeo o en persona; després ho practico fins que em surt sol. Per això em vaig fer una app d'exercicis per al màster."
     },
-    "ia": {
-      "titulo": "Amb la IA",
-      "texto": "Treballo amb Claude Code i Gemini, i comprovo el que fan."
-    },
-    "veo": {
-      "titulo": "On em veig",
-      "texto": "En una empresa gran o internacional, amb diversos equips i gent de qui aprendre. Primer vull una base sòlida en SQL, Python i Power BI; després, especialitzar-me."
+    "python": {
+      "titulo": "Python i la IA",
+      "texto": "Python és el que més estic reforçant ara. Treballo sovint amb IA, amb Claude Code i Gemini, i sempre reviso el que fa."
     },
     "fuera": {
-      "titulo": "Fora de la feina"
-    },
-    "padel": {
-      "titulo": "Pàdel",
-      "texto": "Hi jugo des de petit, a temporades. Partits amb amics i alguna americana. Prefereixo l'esquerra, però m'adapto."
-    },
-    "senderismo": {
-      "titulo": "Senderisme",
-      "texto": "Quan fa bon temps, la meva parella i jo busquem una ruta de diverses hores per al cap de setmana."
-    },
-    "cocina": {
-      "titulo": "Cuina",
-      "texto": "Sobretot rebosteria. Segueixo moltes receptes i crec que em queden bé."
+      "titulo": "Fora de la feina",
+      "texto": "El pàdel m'agrada des de petit. Ara hi jugo de tant en tant amb els amics i, algun cap de setmana, faig alguna americana. Quan fa bon temps, la meva parella i jo anem a fer rutes de senderisme i gaudim de la natura i de la tranquil·litat. També m'agrada molt la cuina: m'encanta passar-me hores cuinant, sobretot per als altres, i el que més m'agrada fer és rebosteria."
     }
   },
   "herramientas": {

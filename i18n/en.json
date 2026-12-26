@@ -36,11 +36,10 @@
   },
   "cifras": {
     "titulo": "In numbers",
-    "proyectos": "published projects",
-    "ofertas": "job postings analysed",
-    "ejercicios": "exercises",
     "desde": "Since",
-    "dsv": "at DSV"
+    "dsv": "at DSV, preparing tenders",
+    "ofertas": "data job postings in Barcelona analysed with my radar",
+    "ejercicios": "exercises in my SQL and Python app"
   },
   "resumen": {
     "titulo": "30-second summary",
@@ -201,40 +200,17 @@
       "titulo": "Teamwork",
       "texto": "If a teammate needs a hand, I help out."
     },
-    "bien": {
-      "titulo": "What I'm good at",
-      "texto": "Public speaking and SQL."
-    },
-    "cuesta": {
-      "titulo": "What I'm working on",
-      "texto": "Python, in my master's and with my own practice app."
-    },
     "aprendo": {
       "titulo": "How I learn",
-      "texto": "First, I like someone to show me, on video or in person. Then I practise until it comes naturally."
+      "texto": "First, I like someone to show me, on video or in person; then I practise until it comes naturally. That's why I built myself a practice app for my master's."
     },
-    "ia": {
-      "titulo": "With AI",
-      "texto": "I work with Claude Code and Gemini, and I check what they produce."
-    },
-    "veo": {
-      "titulo": "Where I see myself",
-      "texto": "In a large or international company, with several teams and people to learn from. First I want a solid foundation in SQL, Python and Power BI; after that, I'd like to specialise."
+    "python": {
+      "titulo": "Python and AI",
+      "texto": "Python is what I'm working on most right now. I often work with AI (Claude Code and Gemini), and I always check what it does."
     },
     "fuera": {
-      "titulo": "Outside work"
-    },
-    "padel": {
-      "titulo": "Padel",
-      "texto": "I've played on and off since I was a kid. Matches with friends and the odd social tournament. I prefer the left side, but I adapt."
-    },
-    "senderismo": {
-      "titulo": "Hiking",
-      "texto": "When the weather is good, my partner and I pick a hike of a few hours for the weekend."
-    },
-    "cocina": {
-      "titulo": "Cooking",
-      "texto": "Mostly baking. I follow lots of recipes and I think they turn out well."
+      "titulo": "Outside work",
+      "texto": "I've loved padel since I was a kid. These days I play now and then with friends, and the odd social tournament at the weekend. When the weather's good, my partner and I go hiking and enjoy being out in nature, away from the noise. I'm also really into cooking: I love spending hours in the kitchen, especially when it's for other people, and baking is what I enjoy most."
     }
   },
   "herramientas": {
