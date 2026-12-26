@@ -222,7 +222,11 @@
       "todos": "pipeline, app i web",
       "appWeb": "app i web"
     },
-    "git": "Git i GitHub"
+    "git": "Git i GitHub",
+    "idiomas": {
+      "titulo": "Idiomes",
+      "texto": "Castellà i català natius, anglès B2 (C1 oral)"
+    }
   },
   "certificaciones": {
     "titulo": "Certificacions",

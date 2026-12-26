@@ -432,11 +432,12 @@ a.certificados__que .icono { width: .8em; height: .8em; margin-left: .35em; colo
 .certificados__quien { grid-row: 2; grid-column: 1 / -1; font-size: .9375rem; }
 .certificados__quien span::before { content: " · "; }
 .certificados__fecha { font: 500 .875rem/1.4 var(--mono); }
+.lenguas p { padding: .45rem 0; border-top: 1px solid var(--superficie); font-weight: 500; }
 @media (min-width: 700px) {
   .equipaje { grid-template-columns: 1fr 1fr; }
   .equipaje h3 { display: flex; align-items: end; min-height: 2.9em; }
-  .certificados { grid-column: 1 / -1; }
-  .equipaje .certificados h3 { min-height: 0; }
+  .certificados, .lenguas { grid-column: 1 / -1; }
+  .equipaje .certificados h3, .equipaje .lenguas h3 { min-height: 0; }
   .certificados li { grid-template-columns: 11rem 1fr auto; }
   .certificados__quien { grid-row: auto; grid-column: auto; }
 }
