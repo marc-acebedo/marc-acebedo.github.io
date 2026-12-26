@@ -29,10 +29,7 @@
     "fotoAlt": "Marc Acebedo, somrient, amb americana blau marí i camisa blanca",
     "frase": "Treballo en logística i faig servir les dades per entendre com funciona un negoci.",
     "parrafo": "Preparo licitacions a DSV i estudio el Màster en Data Analytics for Business a la UPF Barcelona School of Management. En els meus projectes segueixo el mateix camí: plantejar-me una pregunta, buscar les dades, automatitzar el que és repetitiu i explicar què en surt, amb els seus límits.",
-    "verProyectos": "Veure projectes",
-    "datos": "Dades ràpides",
-    "ingles": "Anglès B2 (C1 oral)",
-    "lenguas": "Castellà i català natius"
+    "verProyectos": "Veure projectes"
   },
   "cifras": {
     "titulo": "En xifres",
@@ -65,15 +62,6 @@
       "titulo": "Què busco",
       "texto": "Busco pràctiques en anàlisi de dades a partir del febrer de 2027. Seria la meva primera experiència en un equip de dades, a Barcelona."
     }
-  },
-  "ahora": {
-    "titulo": "Ara mateix",
-    "estudio": "Estudio",
-    "estudioTexto": "Màster en Data Analytics for Business (UPF-BSM)",
-    "publico": "Acabo de publicar",
-    "publicoTexto": "una app per practicar SQL i Python, en castellà i anglès",
-    "preparo": "Preparo",
-    "preparoTexto": "una anàlisi amb dades del Banc Mundial sobre la logística a Espanya"
   },
   "trayectoria": {
     "titulo": "Trajectòria",
@@ -123,6 +111,22 @@
   },
   "proyectos": {
     "titulo": "Projectes",
+    "cotizacion": {
+      "titulo": "Eina de cotització · DSV",
+      "estado": "En ús a l'empresa",
+      "pregunta": "Com es pot deixar de refer a mà els preus de cada licitació?",
+      "resultado": "Avui la fa servir l'equip.",
+      "paso1": "Diversos Excel de costos",
+      "paso1Nota": "en brut, segons la modalitat",
+      "paso2": "L'app fa els càlculs",
+      "paso2Nota": "amb Power Apps, Power Automate i macros",
+      "paso3": "El format que demanen",
+      "paso3Nota": "diferent a cada licitació",
+      "contexto": "Els costos són en diversos Excel, segons la modalitat, i cada licitació demana els preus en un format diferent.",
+      "hice": "Una app amb Power Apps, Power Automate, Excel i macros que agafa els Excel en brut, fa els càlculs i els adapta al format que demana cada licitació.",
+      "dificil": "La conversió: els càlculs sortien malament i els vaig haver de refer.",
+      "nota": "Sense dades ni captures: és una eina interna."
+    },
     "ofertas": {
       "titulo": "Què demanen les empreses a les ofertes de dades junior de Barcelona",
       "pregunta": "Quines eines demanen de debò les empreses a les ofertes de dades per a perfils junior a Barcelona?",
@@ -169,31 +173,25 @@
       "hice3": "Progrés desat i repàs del que et va costar.",
       "verDemo": "Provar l'app"
     },
-    "resultado": "Resultat"
+    "resultado": "Resultat",
+    "contexto": "Context",
+    "dificil": "El més difícil",
+    "proximo": {
+      "estado": "Pròximament",
+      "titulo": "Logística a Espanya amb dades del Banc Mundial · SQL i Power BI"
+    }
   },
   "sobreMi": {
     "titulo": "Sobre mi",
-    "entrada": "Al matí preparo licitacions a DSV; a la tarda, de dilluns a dijous, vaig al màster.",
     "gusta": {
       "titulo": "El que més m'agrada",
       "texto": "Veure alguna cosa que no acaba de funcionar, pensar com millorar-la i posar-me a muntar-la. A la primera no sol sortir."
     },
-    "ejemplo": {
-      "titulo": "Un exemple: l'app per cotitzar",
-      "paso1": "Diversos Excel de costos",
-      "paso1Nota": "en brut, segons la modalitat",
-      "paso2": "L'app fa els càlculs",
-      "paso2Nota": "amb Power Apps, Power Automate i macros",
-      "paso3": "El format que demanen",
-      "paso3Nota": "diferent a cada licitació",
-      "texto1": "A DSV tenim els costos en diversos Excel, segons la modalitat, i cada licitació demana els preus en un format diferent. Calia pensar cada vegada com encaixar una cosa amb l'altra.",
-      "texto2": "Vaig muntar una app amb Power Apps, Power Automate, Excel i macros. Agafa els Excel en brut, fa els càlculs i els adapta al format que demanen.",
-      "texto3": "El més difícil va ser justament aquesta conversió: els càlculs sortien malament i els vaig haver de refer.",
-      "cierre": "Avui la fa servir l'equip."
-    },
     "datos": {
       "titulo": "Per què les dades",
-      "texto": "Muntant eines com aquesta vaig veure que el que m'agradava era el que hi ha a dins: revisar les dades, trobar què falla i buscar-hi solució. M'hi vull dedicar amb eines millors, com SQL i Python. Per això faig el màster."
+      "antes": "Muntant",
+      "enlace": "l'eina de cotització de DSV",
+      "despues": "vaig veure que el que m'agradava era el que hi ha a dins: revisar les dades, trobar què falla i buscar-hi solució. M'hi vull dedicar amb eines millors, com SQL i Python. Per això faig el màster."
     },
     "trabajando": "Com soc treballant",
     "equipo": {

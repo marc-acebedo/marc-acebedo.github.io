@@ -135,39 +135,11 @@
         </div>
       </div>
 
-
       <!-- Cifras: si cambian, hay que tocarlas también en las fichas de proyecto. Cada una lleva a su sección -->
       <ul class="cifras" data-i18n-aria="cifras.titulo" aria-label="En cifras">
         <li><a href="#trayectoria"><strong><small data-i18n="cifras.desde">Desde</small> 2023</strong> <span data-i18n="cifras.dsv">en DSV, entre ventas y licitaciones</span></a></li>
         <li><a href="#radar"><strong>261</strong> <span data-i18n="cifras.ofertas">ofertas de datos de Barcelona analizadas con mi radar</span></a></li>
         <li><a href="#app"><strong>584</strong> <span data-i18n="cifras.ejercicios">ejercicios en mi app de SQL y Python</span></a></li>
-      </ul>
-
-      <div class="ahora">
-        <h2 class="ahora__titulo" data-i18n="ahora.titulo">Ahora mismo</h2>
-        <dl class="ahora__lista">
-          <div>
-            <dt data-i18n="ahora.estudio">Estudio</dt>
-            <dd data-i18n="ahora.estudioTexto">Máster en Data Analytics for Business (UPF-BSM)</dd>
-          </div>
-          <div>
-            <dt data-i18n="ahora.publico">Acabo de publicar</dt>
-            <dd data-i18n="ahora.publicoTexto">una app para practicar SQL y Python, en español e inglés</dd>
-          </div>
-          <div>
-            <dt data-i18n="ahora.preparo">Preparo</dt>
-            <dd data-i18n="ahora.preparoTexto">un análisis con datos del Banco Mundial sobre la logística en España</dd>
-          </div>
-        </dl>
-      </div>
-
-      <ul class="fichas-dato" data-i18n-aria="hero.datos" aria-label="Datos rápidos">
-        <li>SQL</li>
-        <li>Python</li>
-        <li>Power BI</li>
-        <li>Power Platform</li>
-        <li data-i18n="hero.ingles">Inglés B2 (C1 oral)</li>
-        <li data-i18n="hero.lenguas">Español y catalán nativos</li>
       </ul>
     </section>
 
@@ -297,6 +269,38 @@
         <h2 id="titulo-proyectos" data-i18n="proyectos.titulo">Proyectos</h2>
       </header>
 
+      <!-- Herramienta interna de DSV: nunca clientes, precios ni capturas -->
+      <article class="proyecto" id="cotizacion" aria-labelledby="titulo-p0">
+        <div class="proyecto__cabecera">
+          <h3 id="titulo-p0" data-i18n="proyectos.cotizacion.titulo">Herramienta de cotización · DSV</h3>
+          <p class="estado" data-i18n="proyectos.cotizacion.estado">En uso en la empresa</p>
+        </div>
+        <p class="proyecto__pregunta" data-i18n="proyectos.cotizacion.pregunta">¿Cómo dejar de rehacer a mano los precios de cada licitación?</p>
+
+        <div class="proyecto__cuerpo">
+          <div class="proyecto__resultado">
+            <h4 data-i18n="proyectos.resultado">Resultado</h4>
+            <p class="proyecto__clave"><strong data-i18n="proyectos.cotizacion.resultado">Hoy la usa el equipo.</strong></p>
+            <ol class="pasos">
+              <li><strong data-i18n="proyectos.cotizacion.paso1">Varios Excel de costes</strong> <span data-i18n="proyectos.cotizacion.paso1Nota">en bruto, según la modalidad</span></li>
+              <li><strong data-i18n="proyectos.cotizacion.paso2">La app hace los cálculos</strong> <span data-i18n="proyectos.cotizacion.paso2Nota">con Power Apps, Power Automate y macros</span></li>
+              <li><strong data-i18n="proyectos.cotizacion.paso3">El formato que piden</strong> <span data-i18n="proyectos.cotizacion.paso3Nota">distinto en cada licitación</span></li>
+            </ol>
+          </div>
+
+          <div class="proyecto__detalle">
+            <h4 data-i18n="proyectos.contexto">Contexto</h4>
+            <p data-i18n="proyectos.cotizacion.contexto">Los costes están en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto.</p>
+            <h4 data-i18n="proyectos.queHice">Qué hice</h4>
+            <p data-i18n="proyectos.cotizacion.hice">Una app con Power Apps, Power Automate, Excel y macros que coge los Excel en bruto, hace los cálculos y los adapta al formato que pide cada licitación.</p>
+            <h4 data-i18n="proyectos.dificil">Lo difícil</h4>
+            <p data-i18n="proyectos.cotizacion.dificil">La conversión: los cálculos salían mal y tuve que rehacerlos.</p>
+          </div>
+        </div>
+
+        <p class="proyecto__nota" data-i18n="proyectos.cotizacion.nota">Sin datos ni capturas: es una herramienta interna.</p>
+      </article>
+
       <article class="proyecto" id="radar" aria-labelledby="titulo-p1">
         <div class="proyecto__cabecera">
           <h3 id="titulo-p1" data-i18n="proyectos.ofertas.titulo">Qué piden las empresas en las ofertas de datos junior de Barcelona</h3>
@@ -391,6 +395,11 @@
           <a class="boton" href="https://github.com/marc-acebedo/sql-python-practice" target="_blank" rel="noopener"><span data-i18n="proyectos.verCodigo">Ver código</span><svg class="icono" aria-hidden="true"><use href="#i-fuera"/></svg></a>
         </div>
       </article>
+
+      <article class="proyecto proyecto--proximo">
+        <p class="estado" data-i18n="proyectos.proximo.estado">Próximamente</p>
+        <h3 data-i18n="proyectos.proximo.titulo">Logística en España con datos del Banco Mundial · SQL y Power BI</h3>
+      </article>
     </section>
 
     <!-- ========== 03 Sobre mí ========== -->
@@ -401,34 +410,14 @@
       </header>
 
       <div class="sobre">
-        <p class="sobre__entrada" data-i18n="sobreMi.entrada">Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, voy al máster.</p>
-
         <div class="sobre__fila">
           <h3 data-i18n="sobreMi.gusta.titulo">Lo que más me gusta</h3>
           <p data-i18n="sobreMi.gusta.texto">Ver algo que no acaba de funcionar, pensar cómo mejorarlo y ponerme a montarlo. A la primera no suele salir.</p>
         </div>
 
-        <!-- Destacado: sin clientes, precios ni capturas de DSV -->
-        <div class="sobre__fila sobre__panel">
-          <div>
-            <h3 data-i18n="sobreMi.ejemplo.titulo">Un ejemplo: la app para cotizar</h3>
-            <ol class="pasos">
-              <li><strong data-i18n="sobreMi.ejemplo.paso1">Varios Excel de costes</strong> <span data-i18n="sobreMi.ejemplo.paso1Nota">en bruto, según la modalidad</span></li>
-              <li><strong data-i18n="sobreMi.ejemplo.paso2">La app hace los cálculos</strong> <span data-i18n="sobreMi.ejemplo.paso2Nota">con Power Apps, Power Automate y macros</span></li>
-              <li><strong data-i18n="sobreMi.ejemplo.paso3">El formato que piden</strong> <span data-i18n="sobreMi.ejemplo.paso3Nota">distinto en cada licitación</span></li>
-            </ol>
-          </div>
-          <div class="sobre__parrafos">
-            <p data-i18n="sobreMi.ejemplo.texto1">En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.</p>
-            <p data-i18n="sobreMi.ejemplo.texto2">Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.</p>
-            <p data-i18n="sobreMi.ejemplo.texto3">Lo difícil fue justo esa conversión: los cálculos salían mal y me tocó rehacerlos.</p>
-            <p class="sobre__cierre" data-i18n="sobreMi.ejemplo.cierre">Hoy la usa el equipo.</p>
-          </div>
-        </div>
-
         <div class="sobre__fila">
           <h3 data-i18n="sobreMi.datos.titulo">Por qué los datos</h3>
-          <p data-i18n="sobreMi.datos.texto">Montando herramientas como esa vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster.</p>
+          <p><span data-i18n="sobreMi.datos.antes">Montando</span> <a href="#cotizacion" data-i18n="sobreMi.datos.enlace">la herramienta de cotización de DSV</a> <span data-i18n="sobreMi.datos.despues">vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster.</span></p>
         </div>
 
         <div class="sobre__fila">

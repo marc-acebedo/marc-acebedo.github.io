@@ -68,6 +68,11 @@ document.querySelectorAll('[data-ampliar]').forEach((miniatura) => {
     visor.showModal();
   });
 });
+// La captura no compite con la portada (loading="lazy"), pero en cuanto acaba de cargar la página
+// se descarga ya: así nunca se ve el hueco al bajar deprisa ni en una captura de página completa
+addEventListener('load', () => textosListos.then(() => {
+  document.querySelectorAll('.captura img').forEach((imagen) => { imagen.loading = 'eager'; });
+}));
 visor.addEventListener('click', (evento) => {
   if (evento.target !== imagenVisor) visor.close(); // fuera de la imagen o en "Cerrar"
 });

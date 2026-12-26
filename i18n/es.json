@@ -29,10 +29,7 @@
     "fotoAlt": "Marc Acebedo, sonriente, con americana azul marino y camisa blanca",
     "frase": "Trabajo en logística y uso los datos para entender cómo funciona un negocio.",
     "parrafo": "Preparo licitaciones en DSV y estudio el Máster en Data Analytics for Business en la UPF Barcelona School of Management. En mis proyectos sigo el mismo camino: hacerme una pregunta, buscar los datos, automatizar lo repetitivo y contar lo que sale, con sus límites.",
-    "verProyectos": "Ver proyectos",
-    "datos": "Datos rápidos",
-    "ingles": "Inglés B2 (C1 oral)",
-    "lenguas": "Español y catalán nativos"
+    "verProyectos": "Ver proyectos"
   },
   "cifras": {
     "titulo": "En cifras",
@@ -65,15 +62,6 @@
       "titulo": "Qué busco",
       "texto": "Busco prácticas en análisis de datos desde febrero de 2027. Sería mi primera experiencia en un equipo de datos, en Barcelona."
     }
-  },
-  "ahora": {
-    "titulo": "Ahora mismo",
-    "estudio": "Estudio",
-    "estudioTexto": "Máster en Data Analytics for Business (UPF-BSM)",
-    "publico": "Acabo de publicar",
-    "publicoTexto": "una app para practicar SQL y Python, en español e inglés",
-    "preparo": "Preparo",
-    "preparoTexto": "un análisis con datos del Banco Mundial sobre la logística en España"
   },
   "trayectoria": {
     "titulo": "Trayectoria",
@@ -123,6 +111,22 @@
   },
   "proyectos": {
     "titulo": "Proyectos",
+    "cotizacion": {
+      "titulo": "Herramienta de cotización · DSV",
+      "estado": "En uso en la empresa",
+      "pregunta": "¿Cómo dejar de rehacer a mano los precios de cada licitación?",
+      "resultado": "Hoy la usa el equipo.",
+      "paso1": "Varios Excel de costes",
+      "paso1Nota": "en bruto, según la modalidad",
+      "paso2": "La app hace los cálculos",
+      "paso2Nota": "con Power Apps, Power Automate y macros",
+      "paso3": "El formato que piden",
+      "paso3Nota": "distinto en cada licitación",
+      "contexto": "Los costes están en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto.",
+      "hice": "Una app con Power Apps, Power Automate, Excel y macros que coge los Excel en bruto, hace los cálculos y los adapta al formato que pide cada licitación.",
+      "dificil": "La conversión: los cálculos salían mal y tuve que rehacerlos.",
+      "nota": "Sin datos ni capturas: es una herramienta interna."
+    },
     "ofertas": {
       "titulo": "Qué piden las empresas en las ofertas de datos junior de Barcelona",
       "pregunta": "¿Qué herramientas piden de verdad las empresas en las ofertas de datos para perfiles junior en Barcelona?",
@@ -169,31 +173,25 @@
       "hice3": "Progreso guardado y repaso de lo que te costó.",
       "verDemo": "Probar la app"
     },
-    "resultado": "Resultado"
+    "resultado": "Resultado",
+    "contexto": "Contexto",
+    "dificil": "Lo difícil",
+    "proximo": {
+      "estado": "Próximamente",
+      "titulo": "Logística en España con datos del Banco Mundial · SQL y Power BI"
+    }
   },
   "sobreMi": {
     "titulo": "Sobre mí",
-    "entrada": "Por la mañana preparo licitaciones en DSV; por la tarde, de lunes a jueves, voy al máster.",
     "gusta": {
       "titulo": "Lo que más me gusta",
       "texto": "Ver algo que no acaba de funcionar, pensar cómo mejorarlo y ponerme a montarlo. A la primera no suele salir."
     },
-    "ejemplo": {
-      "titulo": "Un ejemplo: la app para cotizar",
-      "paso1": "Varios Excel de costes",
-      "paso1Nota": "en bruto, según la modalidad",
-      "paso2": "La app hace los cálculos",
-      "paso2Nota": "con Power Apps, Power Automate y macros",
-      "paso3": "El formato que piden",
-      "paso3Nota": "distinto en cada licitación",
-      "texto1": "En DSV tenemos los costes en varios Excel, según la modalidad, y cada licitación pide los precios en un formato distinto. Había que pensar cada vez cómo encajar una cosa con la otra.",
-      "texto2": "Monté una app con Power Apps, Power Automate, Excel y macros. Coge los Excel en bruto, hace los cálculos y los adapta al formato que piden.",
-      "texto3": "Lo difícil fue justo esa conversión: los cálculos salían mal y me tocó rehacerlos.",
-      "cierre": "Hoy la usa el equipo."
-    },
     "datos": {
       "titulo": "Por qué los datos",
-      "texto": "Montando herramientas como esa vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster."
+      "antes": "Montando",
+      "enlace": "la herramienta de cotización de DSV",
+      "despues": "vi que lo que me gustaba era lo de dentro: revisar los datos, encontrar qué falla y buscarle solución. Quiero dedicarme a eso con mejores herramientas, como SQL y Python. Por eso hago el máster."
     },
     "trabajando": "Cómo soy trabajando",
     "equipo": {

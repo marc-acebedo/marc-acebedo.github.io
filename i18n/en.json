@@ -29,10 +29,7 @@
     "fotoAlt": "Marc Acebedo, smiling, wearing a navy blazer and a white shirt",
     "frase": "I work in logistics, and I use data to understand how a business works.",
     "parrafo": "I prepare tenders at DSV and I'm doing a Master's in Data Analytics for Business at UPF Barcelona School of Management. My projects all follow the same path: start with a question, find the data, automate the repetitive parts and explain the results, limitations included.",
-    "verProyectos": "See projects",
-    "datos": "Quick facts",
-    "ingles": "English B2 (C1 speaking)",
-    "lenguas": "Native Spanish & Catalan"
+    "verProyectos": "See projects"
   },
   "cifras": {
     "titulo": "In numbers",
@@ -65,15 +62,6 @@
       "titulo": "Looking for",
       "texto": "A data analysis internship from February 2027. It would be my first role in a data team, in Barcelona."
     }
-  },
-  "ahora": {
-    "titulo": "Right now",
-    "estudio": "Studying",
-    "estudioTexto": "Master's in Data Analytics for Business (UPF-BSM)",
-    "publico": "Just launched",
-    "publicoTexto": "an app to practise SQL and Python, in Spanish and English",
-    "preparo": "Preparing",
-    "preparoTexto": "an analysis of logistics in Spain using World Bank data"
   },
   "trayectoria": {
     "titulo": "Experience",
@@ -123,6 +111,22 @@
   },
   "proyectos": {
     "titulo": "Projects",
+    "cotizacion": {
+      "titulo": "Pricing tool · DSV",
+      "estado": "In use at the company",
+      "pregunta": "How do you stop reworking prices by hand for every tender?",
+      "resultado": "The team uses it today.",
+      "paso1": "Several cost spreadsheets",
+      "paso1Nota": "raw, depending on the transport mode",
+      "paso2": "The app does the calculations",
+      "paso2Nota": "with Power Apps, Power Automate and macros",
+      "paso3": "The format they ask for",
+      "paso3Nota": "different in every tender",
+      "contexto": "Costs are spread across several Excel files, depending on the transport mode, and each tender asks for prices in a different format.",
+      "hice": "An app built with Power Apps, Power Automate, Excel and macros. It takes the raw Excel files, does the calculations and adapts them to the format each tender asks for.",
+      "dificil": "The conversion: the calculations came out wrong and I had to redo them.",
+      "nota": "No data or screenshots: it's an internal tool."
+    },
     "ofertas": {
       "titulo": "What companies ask for in junior data jobs in Barcelona",
       "pregunta": "Which tools do companies actually ask for in junior data job postings in Barcelona?",
@@ -169,31 +173,25 @@
       "hice3": "Your progress is saved, and the exercises you struggled with come back for review.",
       "verDemo": "Try the app"
     },
-    "resultado": "Result"
+    "resultado": "Result",
+    "contexto": "Context",
+    "dificil": "The hard part",
+    "proximo": {
+      "estado": "Coming soon",
+      "titulo": "Logistics in Spain with World Bank data · SQL and Power BI"
+    }
   },
   "sobreMi": {
     "titulo": "About me",
-    "entrada": "In the mornings I prepare tenders at DSV; in the afternoons, Monday to Thursday, I'm in class for my master's.",
     "gusta": {
       "titulo": "What I enjoy most",
       "texto": "Spotting something that doesn't quite work, figuring out how to improve it and building it. It rarely works first time."
     },
-    "ejemplo": {
-      "titulo": "An example: the pricing app",
-      "paso1": "Several cost spreadsheets",
-      "paso1Nota": "raw, depending on the transport mode",
-      "paso2": "The app does the calculations",
-      "paso2Nota": "with Power Apps, Power Automate and macros",
-      "paso3": "The format they ask for",
-      "paso3Nota": "different in every tender",
-      "texto1": "At DSV our costs are spread across several Excel files, depending on the transport mode, and each tender asks for prices in a different format. Every time, we had to work out how to fit one to the other.",
-      "texto2": "I built an app with Power Apps, Power Automate, Excel and macros. It takes the raw Excel files, does the calculations and adapts them to the format required.",
-      "texto3": "The hard part was that conversion: the calculations came out wrong and I had to redo them.",
-      "cierre": "The team uses it today."
-    },
     "datos": {
       "titulo": "Why data",
-      "texto": "Building tools like that one, I realised that the part I enjoyed was the data itself: checking it, finding what's wrong and fixing it. I want to do that for a living with better tools, like SQL and Python. That's why I'm doing the master's."
+      "antes": "Building",
+      "enlace": "the pricing tool at DSV",
+      "despues": "made me realise that the part I enjoyed was the data itself: checking it, finding what's wrong and fixing it. I want to do that for a living with better tools, like SQL and Python. That's why I'm doing the master's."
     },
     "trabajando": "How I work",
     "equipo": {
