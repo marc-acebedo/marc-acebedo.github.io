@@ -1,8 +1,8 @@
-# marc-acebedo.github.io
+# marcacebedo.com
 
 My personal website: who I am, my experience and my data projects, in Spanish, Catalan and English.
 
-**Live:** https://marc-acebedo.github.io/ · [English](https://marc-acebedo.github.io/en/) · [Catalan](https://marc-acebedo.github.io/ca/)
+**Live:** https://marcacebedo.com/ · [English](https://marcacebedo.com/en/) · [Catalan](https://marcacebedo.com/ca/)
 
 ## How it works
 
