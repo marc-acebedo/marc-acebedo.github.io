@@ -167,7 +167,7 @@
         "alt": "An exercise in the app about orders leaving the warehouse late: the SQL query uses >= 20 instead of > 20, and the app warns that the column doesn't have the expected data and compares both results row by row",
         "pie": "An exercise about slow orders: the app tells you what's wrong and shows the rows that don't match."
       },
-      "limites": "I built it with Claude Code. I decide the content and structure and review the work; much of the code is written by the AI.",
+      "limites": "I built it with Claude Code. I decide the content and structure and review the work; the code is written by the AI.",
       "hice1": "A web app that runs PostgreSQL and Python directly in the browser, with nothing to install.",
       "hice2": "Lessons with short explanations, exercises where you write the code from scratch, and grading that compares your output with the expected one.",
       "hice3": "Your progress is saved, and the exercises you struggled with come back for review.",

@@ -167,7 +167,7 @@
         "alt": "Ejercicio de la app sobre pedidos que salen tarde del almacén: la consulta SQL usa >= 20 en lugar de > 20 y la app avisa de que la columna no tiene los datos esperados y compara los dos resultados fila a fila",
         "pie": "Un ejercicio de pedidos lentos: la app dice qué falla y enseña las filas que no cuadran."
       },
-      "limites": "La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; gran parte del código lo escribe la IA.",
+      "limites": "La he construido con Claude Code. Yo decido el contenido, la estructura y la revisión; el código lo escribe la IA.",
       "hice1": "Una web que ejecuta PostgreSQL y Python directamente en el navegador, sin instalar nada.",
       "hice2": "Temas con explicaciones cortas, ejercicios de escribir código desde cero y una corrección que compara tu resultado con el esperado.",
       "hice3": "Progreso guardado y repaso de lo que te costó.",

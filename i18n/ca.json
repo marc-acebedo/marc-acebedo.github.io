@@ -167,7 +167,7 @@
         "alt": "Exercici de l'app sobre comandes que surten tard del magatzem: la consulta SQL fa servir >= 20 en lloc de > 20 i l'app avisa que la columna no té les dades esperades i compara els dos resultats fila a fila",
         "pie": "Un exercici de comandes lentes: l'app diu què falla i ensenya les files que no quadren."
       },
-      "limites": "L'he construïda amb Claude Code. Jo decideixo el contingut, l'estructura i la revisió; bona part del codi l'escriu la IA.",
+      "limites": "L'he construïda amb Claude Code. Jo decideixo el contingut, l'estructura i la revisió; el codi l'escriu la IA.",
       "hice1": "Una web que executa PostgreSQL i Python directament al navegador, sense instal·lar res.",
       "hice2": "Temes amb explicacions curtes, exercicis d'escriure codi des de zero i una correcció que compara el teu resultat amb l'esperat.",
       "hice3": "Progrés desat i repàs del que et va costar.",
